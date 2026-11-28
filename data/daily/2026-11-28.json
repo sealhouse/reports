@@ -8,10 +8,10 @@
     "to": "2026-11-29T00:00:00Z"
   },
   "run": {
-    "id": "46178834769",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46178834769",
+    "id": "46189286909",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46189286909",
     "ci": "679b25cf0928fa0f5a3b70b23a8593eff3cff2f6",
-    "collected_at": "2026-11-28T19:00:48Z"
+    "collected_at": "2026-11-28T21:01:14Z"
   },
   "syncs": [
     {
@@ -730,7 +730,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-11-28T19:00:48Z",
+    "at": "2026-11-28T21:01:14Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.35",
     "behind": [
       {
@@ -1651,6 +1651,15 @@
         ]
       }
     ],
-    "open_prs": []
+    "open_prs": [
+      {
+        "repo": "secure-sign-pqc-operator",
+        "pr": 39,
+        "title": "Build the trusted root from every component's entries",
+        "author": "knrc",
+        "opened_at": "2026-11-28T20:07:12Z",
+        "kind": "other"
+      }
+    ]
   }
 }
