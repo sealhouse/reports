@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-29",
-  "last_collected_at": "2026-11-29T10:01:06Z",
-  "last_attempt_at": "2026-11-29T10:01:06Z",
+  "last_collected_at": "2026-11-29T11:01:14Z",
+  "last_attempt_at": "2026-11-29T11:01:14Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -189,7 +189,7 @@
       "date": "2026-11-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46250118419",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46255034116",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -813,7 +813,7 @@
     },
     {
       "date": "2026-11-29",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/sealhouse/ci/actions/runs/46244078626",
       "jobs": {
         "changes": "success",
@@ -825,8 +825,9 @@
         "microshift (4.22)": "success",
         "microshift (5.0)": "success",
         "rebuild": "skipped",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success",
         "watch": "success"
       }
@@ -931,6 +932,16 @@
       "heap_mib": "12.9",
       "sys_mib": "29.8",
       "kills": "16",
+      "result": "pass"
+    },
+    {
+      "date": "2026-11-29T10:10:38Z",
+      "commit": "f04e0daaf08d",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.36",
+      "goroutines": "157.5",
+      "heap_mib": "13.4",
+      "sys_mib": "30.1",
+      "kills": "15",
       "result": "pass"
     }
   ],
@@ -1624,7 +1635,7 @@
       "date": "2026-11-29",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 1.93
+      "age_hours": 2.93
     },
     {
       "date": "2026-11-29",
