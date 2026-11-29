@@ -8,10 +8,10 @@
     "to": "2026-11-30T00:00:00Z"
   },
   "run": {
-    "id": "46303987859",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46303987859",
+    "id": "46320849260",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46320849260",
     "ci": "f441a3ebcde92885de60158e406d8c68c1553f5d",
-    "collected_at": "2026-11-29T20:01:23Z"
+    "collected_at": "2026-11-29T23:01:19Z"
   },
   "syncs": [],
   "images": [
@@ -186,6 +186,18 @@
       "merged": true,
       "approved_by": [],
       "hands_off": true
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 42,
+      "title": "Deploy the Rekor identity log with an ML-DSA-44 checkpoint key, on by…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-29T22:28:37Z",
+      "closed_at": "2026-11-29T22:48:10Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
     },
     {
       "repo": "sigstore",
@@ -1252,6 +1264,19 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 46319794629,
+      "event": "push",
+      "branch": "main",
+      "sha": "0f03aac281cd308d630e6014574e8e5081efaa9c",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-29T22:48:13Z",
+      "updated_at": "2026-11-29T22:48:16Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46319794629"
     }
   ],
   "nightly": [
@@ -1434,7 +1459,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-11-29T20:01:23Z",
+    "at": "2026-11-29T23:01:19Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.38",
     "behind": [
       {
