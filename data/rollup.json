@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-29",
-  "last_collected_at": "2026-11-29T19:01:20Z",
-  "last_attempt_at": "2026-11-29T19:01:20Z",
+  "last_collected_at": "2026-11-29T20:01:23Z",
+  "last_attempt_at": "2026-11-29T20:01:23Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -189,15 +189,15 @@
       "date": "2026-11-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46298362990",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46303987859",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 5,
-      "alphas": 0,
-      "prs": 12,
-      "hands_off": 11,
-      "runs": 37,
+      "alphas": 2,
+      "prs": 13,
+      "hands_off": 12,
+      "runs": 43,
       "runs_failed": 0
     }
   ],
@@ -438,6 +438,35 @@
       "at": "2026-11-28T23:48:46Z",
       "operator_commit": "f04e0daaf08d4833671c23d3e84dbb0d879db53b",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.37",
+      "at": "2026-11-29T19:06:41Z",
+      "operator_commit": "3d276eb3b4980efacac465b370c0e266e5dec56a",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.38",
+      "at": "2026-11-29T19:30:53Z",
+      "operator_commit": "0dd79c0852245db43238c5c455c64fd668bf9df6",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "b14fd77e4fcd3d2f72b688ce518f71aef2bd8ff8",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-11-29T18:29:39Z",
+          "bump_at": "2026-11-29T19:03:41Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.57,
+            "bump_to_alpha": 0.45
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -1635,7 +1664,7 @@
       "date": "2026-11-29",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 10.94
+      "age_hours": 11.94
     },
     {
       "date": "2026-11-29",
@@ -1686,16 +1715,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 41,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main b14fd77e4fcd",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-11-29T18:30:12Z",
-      "kind": "bump"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -2633,5 +2653,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.36"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.38"
 }

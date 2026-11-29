@@ -8,10 +8,10 @@
     "to": "2026-11-30T00:00:00Z"
   },
   "run": {
-    "id": "46298362990",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46298362990",
+    "id": "46303987859",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46303987859",
     "ci": "f441a3ebcde92885de60158e406d8c68c1553f5d",
-    "collected_at": "2026-11-29T19:01:20Z"
+    "collected_at": "2026-11-29T20:01:23Z"
   },
   "syncs": [],
   "images": [
@@ -176,6 +176,18 @@
       "hands_off": true
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 41,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main b14fd77e4fcd",
+      "kind": "bump",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-11-29T18:30:12Z",
+      "closed_at": "2026-11-29T19:03:43Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "sigstore",
       "pr": 30,
       "title": "UPSTREAM: <drop>: Pin ci f441a3ebcde9",
@@ -212,7 +224,29 @@
       "hands_off": true
     }
   ],
-  "alphas": [],
+  "alphas": [
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.37",
+      "at": "2026-11-29T19:06:41Z",
+      "operator_commit": "3d276eb3b4980efacac465b370c0e266e5dec56a",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.38",
+      "at": "2026-11-29T19:30:53Z",
+      "operator_commit": "0dd79c0852245db43238c5c455c64fd668bf9df6",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "b14fd77e4fcd3d2f72b688ce518f71aef2bd8ff8",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-11-29T18:29:39Z",
+          "bump_at": "2026-11-29T19:03:41Z"
+        }
+      ]
+    }
+  ],
   "runs": [
     {
       "repo": "ci",
@@ -1014,11 +1048,24 @@
       "event": "push",
       "branch": "main",
       "sha": "3d276eb3b4980efacac465b370c0e266e5dec56a",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-11-29T18:41:45Z",
-      "updated_at": "2026-11-29T18:41:49Z",
-      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46296688098"
+      "updated_at": "2026-11-29T19:06:30Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46296688098",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
     },
     {
       "repo": "ci",
@@ -1072,6 +1119,132 @@
       "created_at": "2026-11-29T18:46:25Z",
       "updated_at": "2026-11-29T18:46:49Z",
       "url": "https://github.com/sealhouse/ci/actions/runs/46297120975",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46298691568,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:03:25Z",
+      "updated_at": "2026-11-29T19:03:47Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46298691568",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 46298725928,
+      "event": "push",
+      "branch": "main",
+      "sha": "0dd79c0852245db43238c5c455c64fd668bf9df6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:03:46Z",
+      "updated_at": "2026-11-29T19:30:48Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46298725928",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 46298989983,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:06:24Z",
+      "updated_at": "2026-11-29T19:06:46Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46298989983",
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46298993679,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:06:26Z",
+      "updated_at": "2026-11-29T19:06:43Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46298993679",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 46301290857,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:30:41Z",
+      "updated_at": "2026-11-29T19:30:58Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46301290857",
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46301294185,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T19:30:44Z",
+      "updated_at": "2026-11-29T19:30:58Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46301294185",
       "steps": {
         "update / Set up job": "success",
         "update / Scripts": "success",
@@ -1261,8 +1434,8 @@
     }
   ],
   "snapshot": {
-    "at": "2026-11-29T19:01:20Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.36",
+    "at": "2026-11-29T20:01:23Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.38",
     "behind": [
       {
         "repo": "cosign",
@@ -2252,15 +2425,6 @@
         ]
       }
     ],
-    "open_prs": [
-      {
-        "repo": "secure-sign-pqc-operator",
-        "pr": 41,
-        "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main b14fd77e4fcd",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-11-29T18:30:12Z",
-        "kind": "bump"
-      }
-    ]
+    "open_prs": []
   }
 }
