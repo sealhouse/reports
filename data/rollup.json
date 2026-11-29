@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-28",
-  "last_collected_at": "2026-11-28T21:01:14Z",
-  "last_attempt_at": "2026-11-28T21:01:14Z",
+  "last_collected_at": "2026-11-29T00:00:56Z",
+  "last_attempt_at": "2026-11-29T00:00:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -173,16 +173,16 @@
     {
       "date": "2026-11-28",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46189286909",
+      "partial": false,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46204248663",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 0,
-      "alphas": 1,
-      "prs": 2,
+      "alphas": 2,
+      "prs": 3,
       "hands_off": 1,
-      "runs": 17,
+      "runs": 20,
       "runs_failed": 0
     }
   ],
@@ -416,6 +416,12 @@
       "csv": "secure-sign-pqc-operator.v0.1.0-alpha.35",
       "at": "2026-11-28T16:50:37Z",
       "operator_commit": "a40d3d9e9351ff8c22823e8eba0e59c32aea7da1",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.36",
+      "at": "2026-11-28T23:48:46Z",
+      "operator_commit": "f04e0daaf08d4833671c23d3e84dbb0d879db53b",
       "components": []
     }
   ],
@@ -1533,8 +1539,8 @@
     {
       "date": "2026-11-28",
       "repo": "go-tuf",
-      "behind": 0,
-      "age_hours": null
+      "behind": 3,
+      "age_hours": 13.39
     },
     {
       "date": "2026-11-28",
@@ -1565,18 +1571,69 @@
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
-    }
-  ],
-  "open_prs": [
+    },
     {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 39,
-      "title": "Build the trusted root from every component's entries",
-      "author": "knrc",
-      "opened_at": "2026-11-28T20:07:12Z",
-      "kind": "other"
+      "date": "2026-11-29",
+      "repo": "cosign",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "dex",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-29",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
     }
   ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -2444,5 +2501,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.35"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.36"
 }

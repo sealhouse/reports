@@ -2,16 +2,16 @@
   "schema": 1,
   "date": "2026-11-28",
   "status": "ok",
-  "partial": true,
+  "partial": false,
   "window": {
     "from": "2026-11-28T00:00:00Z",
     "to": "2026-11-29T00:00:00Z"
   },
   "run": {
-    "id": "46189286909",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46189286909",
+    "id": "46204248663",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46204248663",
     "ci": "679b25cf0928fa0f5a3b70b23a8593eff3cff2f6",
-    "collected_at": "2026-11-28T21:01:14Z"
+    "collected_at": "2026-11-29T00:00:56Z"
   },
   "syncs": [
     {
@@ -54,6 +54,18 @@
       "merged": true,
       "approved_by": [],
       "hands_off": false
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 39,
+      "title": "Build the trusted root from every component's entries",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-28T20:07:12Z",
+      "closed_at": "2026-11-28T23:24:37Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
     }
   ],
   "alphas": [
@@ -61,6 +73,12 @@
       "csv": "secure-sign-pqc-operator.v0.1.0-alpha.35",
       "at": "2026-11-28T16:50:37Z",
       "operator_commit": "a40d3d9e9351ff8c22823e8eba0e59c32aea7da1",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.36",
+      "at": "2026-11-28T23:48:46Z",
+      "operator_commit": "f04e0daaf08d4833671c23d3e84dbb0d879db53b",
       "components": []
     }
   ],
@@ -532,6 +550,72 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 46201466844,
+      "event": "push",
+      "branch": "main",
+      "sha": "f04e0daaf08d4833671c23d3e84dbb0d879db53b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-28T23:24:40Z",
+      "updated_at": "2026-11-28T23:48:37Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46201466844",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 46203362902,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "679b25cf0928fa0f5a3b70b23a8593eff3cff2f6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-28T23:48:32Z",
+      "updated_at": "2026-11-28T23:48:50Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46203362902",
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46203365182,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "679b25cf0928fa0f5a3b70b23a8593eff3cff2f6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-28T23:48:34Z",
+      "updated_at": "2026-11-28T23:48:48Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46203365182",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -730,8 +814,8 @@
     }
   ],
   "snapshot": {
-    "at": "2026-11-28T21:01:14Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.35",
+    "at": "2026-11-29T00:00:56Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.36",
     "behind": [
       {
         "repo": "cosign",
@@ -1651,15 +1735,6 @@
         ]
       }
     ],
-    "open_prs": [
-      {
-        "repo": "secure-sign-pqc-operator",
-        "pr": 39,
-        "title": "Build the trusted root from every component's entries",
-        "author": "knrc",
-        "opened_at": "2026-11-28T20:07:12Z",
-        "kind": "other"
-      }
-    ]
+    "open_prs": []
   }
 }
