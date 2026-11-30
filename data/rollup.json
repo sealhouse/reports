@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T13:00:50Z",
-  "last_attempt_at": "2026-11-30T13:00:50Z",
+  "last_collected_at": "2026-11-30T15:01:56Z",
+  "last_attempt_at": "2026-11-30T15:01:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,15 +204,15 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46424001662",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46445223381",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
-      "images": 0,
+      "images": 4,
       "alphas": 1,
-      "prs": 1,
-      "hands_off": 1,
-      "runs": 16,
+      "prs": 13,
+      "hands_off": 10,
+      "runs": 38,
       "runs_failed": 1
     }
   ],
@@ -1867,13 +1867,13 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 5.09
+      "age_hours": 7.1
     },
     {
       "date": "2026-11-30",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 1.34
+      "age_hours": 3.35
     },
     {
       "date": "2026-11-30",
@@ -1894,7 +1894,32 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 44,
+      "title": "Pin ci 7a8678eb851a",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-11-30T14:53:30Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 45,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main d5aa97f7f4f1",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-11-30T14:59:43Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 31,
+      "title": "UPSTREAM: <drop>: Pin ci 7a8678eb851a",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-11-30T14:53:21Z",
+      "kind": "ci-pin"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -1975,6 +2000,20 @@
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
           "pr": null
+        },
+        {
+          "sha": "1b9be3555489bd8650e62e38966d9d6f67c01850",
+          "at": "2026-11-30T14:46:15Z",
+          "label": "drop",
+          "title": "Bump github.com/theupdateframework/go-tuf/v2 to v2.6.0 (#41)",
+          "pr": null
+        },
+        {
+          "sha": "063f7e54e51865c67b3d8d40419a13178a7a49ab",
+          "at": "2026-11-30T14:58:11Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
+          "pr": null
         }
       ]
     },
@@ -2014,6 +2053,13 @@
           "at": "2026-11-29T18:26:26Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "d7acaadb32a9089f703196fd13c3e4acb0543140",
+          "at": "2026-11-30T14:55:17Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
@@ -2103,6 +2149,13 @@
           "at": "2026-11-29T18:25:45Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "f87a4d8cd4c274b7941029c327e7b5850f031bfb",
+          "at": "2026-11-30T14:55:22Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
@@ -2216,6 +2269,13 @@
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
           "pr": null
+        },
+        {
+          "sha": "0eb6302b9af8c3ebf37acb5c0e3af31022738d05",
+          "at": "2026-11-30T14:53:29Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
+          "pr": null
         }
       ]
     },
@@ -2262,6 +2322,13 @@
           "at": "2026-11-29T18:25:52Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "e8aec997de8ac39c4f011856d2317f15f77c8b4d",
+          "at": "2026-11-30T14:55:28Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
@@ -2330,6 +2397,13 @@
           "at": "2026-11-29T18:24:02Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "d0fae2cd6d7774ac992f494b16fef2c187ab2d2f",
+          "at": "2026-11-30T14:53:38Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
@@ -2429,6 +2503,13 @@
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
           "pr": null
+        },
+        {
+          "sha": "d5aa97f7f4f1163543100d84bc5b3493a8e0351c",
+          "at": "2026-11-30T14:56:38Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
+          "pr": null
         }
       ]
     },
@@ -2511,6 +2592,13 @@
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
           "pr": null
+        },
+        {
+          "sha": "cea015519c85e2c1b9fa7c1721cd2ca4e79050d5",
+          "at": "2026-11-30T14:55:36Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
+          "pr": null
         }
       ]
     },
@@ -2578,6 +2666,20 @@
           "at": "2026-11-29T18:26:07Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "3dd9af195de5c95836cb515faa9afeeab4d68e4c",
+          "at": "2026-11-30T14:47:24Z",
+          "label": "drop",
+          "title": "Bump github.com/theupdateframework/go-tuf/v2 to v2.6.0 (#33)",
+          "pr": null
+        },
+        {
+          "sha": "9974ec80e374bc85e68f39ddd9fadab5e2007748",
+          "at": "2026-11-30T14:55:41Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
