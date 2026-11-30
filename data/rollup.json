@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-29",
-  "last_collected_at": "2026-11-29T23:01:19Z",
-  "last_attempt_at": "2026-11-29T23:01:19Z",
+  "last_collected_at": "2026-11-30T00:01:20Z",
+  "last_attempt_at": "2026-11-30T00:01:20Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -189,15 +189,15 @@
       "date": "2026-11-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46320849260",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46326298714",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 5,
-      "alphas": 2,
-      "prs": 14,
+      "alphas": 3,
+      "prs": 15,
       "hands_off": 12,
-      "runs": 44,
+      "runs": 47,
       "runs_failed": 0
     }
   ],
@@ -467,6 +467,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.39",
+      "at": "2026-11-29T23:13:37Z",
+      "operator_commit": "0f03aac281cd308d630e6014574e8e5081efaa9c",
+      "components": []
     }
   ],
   "incidents": [
@@ -1663,8 +1669,8 @@
     {
       "date": "2026-11-29",
       "repo": "dex",
-      "behind": 1,
-      "age_hours": 14.94
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-11-29",
@@ -1710,6 +1716,66 @@
     },
     {
       "date": "2026-11-29",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "cosign",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "dex",
+      "behind": 1,
+      "age_hours": 15.94
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-11-30",
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
@@ -2653,5 +2719,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.38"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.39"
 }
