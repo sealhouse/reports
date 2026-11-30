@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T07:00:47Z",
-  "last_attempt_at": "2026-11-30T07:00:47Z",
+  "last_collected_at": "2026-11-30T08:00:45Z",
+  "last_attempt_at": "2026-11-30T08:00:45Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,7 +204,7 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46370415428",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46378033284",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
@@ -212,7 +212,7 @@
       "alphas": 1,
       "prs": 1,
       "hands_off": 1,
-      "runs": 11,
+      "runs": 12,
       "runs_failed": 0
     }
   ],
@@ -1774,8 +1774,8 @@
     {
       "date": "2026-11-30",
       "repo": "protobuf-specs",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.08
     },
     {
       "date": "2026-11-30",
