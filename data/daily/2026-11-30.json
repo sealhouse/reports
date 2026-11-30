@@ -8,10 +8,10 @@
     "to": "2026-12-01T00:00:00Z"
   },
   "run": {
-    "id": "46456771237",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46456771237",
+    "id": "46468308019",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46468308019",
     "ci": "42298c3f8384a2c0ce9cf8571eb391553eea80d1",
-    "collected_at": "2026-11-30T16:01:45Z"
+    "collected_at": "2026-11-30T17:01:57Z"
   },
   "syncs": [
     {
@@ -249,6 +249,18 @@
       "hands_off": true
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 46,
+      "title": "Give every e2e instance a 1Gi log volume",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-30T16:14:09Z",
+      "closed_at": "2026-11-30T16:32:11Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
       "repo": "sigstore",
       "pr": 31,
       "title": "UPSTREAM: <drop>: Pin ci 7a8678eb851a",
@@ -297,6 +309,21 @@
       "at": "2026-11-30T15:33:56Z",
       "operator_commit": "4c8a0622cf370ca090a1551b1d8b04d94c4b4206",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.43",
+      "at": "2026-11-30T16:58:47Z",
+      "operator_commit": "57fd16d40fabcaaee03be928d8488586d1e81f46",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "d5aa97f7f4f1163543100d84bc5b3493a8e0351c",
+          "upstream": null,
+          "synced_at": "2026-11-25T06:19:34Z",
+          "image_at": "2026-11-30T14:58:58Z",
+          "bump_at": "2026-11-30T15:39:19Z"
+        }
+      ]
     }
   ],
   "runs": [
@@ -1405,6 +1432,72 @@
         "merge / merge / Workspace removable": "success",
         "merge / merge / Complete job": "success"
       }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 46463024987,
+      "event": "push",
+      "branch": "main",
+      "sha": "57fd16d40fabcaaee03be928d8488586d1e81f46",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T16:32:15Z",
+      "updated_at": "2026-11-30T16:58:37Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46463024987",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 46468003580,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "42298c3f8384a2c0ce9cf8571eb391553eea80d1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T16:58:31Z",
+      "updated_at": "2026-11-30T16:58:52Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46468003580",
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46468008848,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "42298c3f8384a2c0ce9cf8571eb391553eea80d1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T16:58:32Z",
+      "updated_at": "2026-11-30T16:58:54Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46468008848",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -1604,8 +1697,8 @@
   ],
   "watch": [],
   "snapshot": {
-    "at": "2026-11-30T16:01:45Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.41",
+    "at": "2026-11-30T17:01:57Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43",
     "behind": [
       {
         "repo": "cosign",
@@ -2638,6 +2731,14 @@
       }
     ],
     "open_prs": [
+      {
+        "repo": "ci",
+        "pr": 43,
+        "title": "Size MicroShift's TopoLVM disk at 8G and grow an existing one",
+        "author": "knrc",
+        "opened_at": "2026-11-30T17:00:32Z",
+        "kind": "other"
+      },
       {
         "repo": "timestamp-authority",
         "pr": 31,

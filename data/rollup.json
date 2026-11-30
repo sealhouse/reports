@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T16:01:45Z",
-  "last_attempt_at": "2026-11-30T16:01:45Z",
+  "last_collected_at": "2026-11-30T17:01:57Z",
+  "last_attempt_at": "2026-11-30T17:01:57Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,15 +204,15 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46456771237",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46468308019",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 5,
-      "alphas": 2,
-      "prs": 16,
+      "alphas": 3,
+      "prs": 17,
       "hands_off": 12,
-      "runs": 46,
+      "runs": 49,
       "runs_failed": 2
     }
   ],
@@ -500,6 +500,29 @@
       "at": "2026-11-30T15:33:56Z",
       "operator_commit": "4c8a0622cf370ca090a1551b1d8b04d94c4b4206",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.43",
+      "at": "2026-11-30T16:58:47Z",
+      "operator_commit": "57fd16d40fabcaaee03be928d8488586d1e81f46",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "d5aa97f7f4f1163543100d84bc5b3493a8e0351c",
+          "upstream": null,
+          "synced_at": "2026-11-25T06:19:34Z",
+          "image_at": "2026-11-30T14:58:58Z",
+          "bump_at": "2026-11-30T15:39:19Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": 128.66,
+            "image_to_bump": 0.67,
+            "bump_to_alpha": 1.32
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -659,8 +682,8 @@
       "branch": "main",
       "step": "merge / merge / Publish",
       "from": "2026-11-30T15:39:24Z",
-      "to": null,
-      "hours": null,
+      "to": "2026-11-30T16:58:37Z",
+      "hours": 1.32,
       "run": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46452826030"
     }
   ],
@@ -1884,13 +1907,13 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 8.1
+      "age_hours": 9.1
     },
     {
       "date": "2026-11-30",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 4.35
+      "age_hours": 5.35
     },
     {
       "date": "2026-11-30",
@@ -1912,6 +1935,14 @@
     }
   ],
   "open_prs": [
+    {
+      "repo": "ci",
+      "pr": 43,
+      "title": "Size MicroShift's TopoLVM disk at 8G and grow an existing one",
+      "author": "knrc",
+      "opened_at": "2026-11-30T17:00:32Z",
+      "kind": "other"
+    },
     {
       "repo": "timestamp-authority",
       "pr": 31,
@@ -2900,5 +2931,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.41"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43"
 }
