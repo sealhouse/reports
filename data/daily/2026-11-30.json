@@ -8,10 +8,10 @@
     "to": "2026-12-01T00:00:00Z"
   },
   "run": {
-    "id": "46490416544",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46490416544",
+    "id": "46501327850",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46501327850",
     "ci": "899e8aebad6d53b46a890f69748e23e3a644d72c",
-    "collected_at": "2026-11-30T19:02:11Z"
+    "collected_at": "2026-11-30T20:02:02Z"
   },
   "syncs": [
     {
@@ -1581,132 +1581,11 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "899e8aebad6d53b46a890f69748e23e3a644d72c",
-      "status": "completed",
-      "conclusion": "failure",
+      "status": "in_progress",
+      "conclusion": null,
       "created_at": "2026-11-30T17:30:50Z",
-      "updated_at": "2026-11-30T18:58:57Z",
-      "url": "https://github.com/sealhouse/ci/actions/runs/46474151113",
-      "steps": {
-        "changes / Set up job": "success",
-        "changes / Scripts": "success",
-        "changes / Toolchain": "success",
-        "changes / Inputs": "success",
-        "changes / Plan": "success",
-        "changes / Complete job": "success",
-        "vulns / Set up job": "success",
-        "vulns / Scripts": "success",
-        "vulns / Toolchain": "success",
-        "vulns / Scan": "success",
-        "vulns / Record": "success",
-        "vulns / Fix": "success",
-        "vulns / Complete job": "success",
-        "report / Set up job": "success",
-        "report / Scripts": "success",
-        "report / Fresh": "success",
-        "report / Complete job": "success",
-        "soak / Set up job": "success",
-        "soak / Scripts": "success",
-        "soak / Toolchain": "success",
-        "soak / Alpha head": "success",
-        "soak / Trend": "success",
-        "soak / Soak": "success",
-        "soak / Record": "success",
-        "soak / Complete job": "success",
-        "kind (1.33) / Set up job": "success",
-        "kind (1.33) / Scripts": "success",
-        "kind (1.33) / Toolchain": "success",
-        "kind (1.33) / Alpha head": "success",
-        "kind (1.33) / Cluster": "success",
-        "kind (1.33) / UIDs": "success",
-        "kind (1.33) / E2E": "success",
-        "kind (1.33) / Complete job": "success",
-        "kind (1.34) / Set up job": "success",
-        "kind (1.34) / Scripts": "success",
-        "kind (1.34) / Toolchain": "success",
-        "kind (1.34) / Alpha head": "success",
-        "kind (1.34) / Cluster": "success",
-        "kind (1.34) / UIDs": "success",
-        "kind (1.34) / E2E": "success",
-        "kind (1.34) / Complete job": "success",
-        "rebuild (cosign) / Set up job": "success",
-        "rebuild (cosign) / Scripts": "success",
-        "rebuild (cosign) / Toolchain": "success",
-        "rebuild (cosign) / Registry": "success",
-        "rebuild (cosign) / Rebuild": "success",
-        "rebuild (cosign) / Complete job": "success",
-        "rebuild (fulcio) / Set up job": "success",
-        "rebuild (fulcio) / Scripts": "success",
-        "rebuild (fulcio) / Toolchain": "success",
-        "rebuild (fulcio) / Registry": "success",
-        "rebuild (fulcio) / Rebuild": "success",
-        "rebuild (fulcio) / Complete job": "success",
-        "rebuild (timestamp-authority) / Set up job": "success",
-        "rebuild (timestamp-authority) / Scripts": "success",
-        "rebuild (timestamp-authority) / Toolchain": "success",
-        "rebuild (timestamp-authority) / Registry": "success",
-        "rebuild (timestamp-authority) / Rebuild": "success",
-        "rebuild (timestamp-authority) / Complete job": "success",
-        "microshift (4.21) / Set up job": "success",
-        "microshift (4.21) / Scripts": "success",
-        "microshift (4.21) / Toolchain": "success",
-        "microshift (4.21) / Alpha head": "success",
-        "microshift (4.21) / Cluster": "success",
-        "microshift (4.21) / E2E": "failure",
-        "microshift (4.21) / Cluster state": "success",
-        "microshift (4.21) / Complete job": "success",
-        "kind (1.35) / Set up job": "success",
-        "kind (1.35) / Scripts": "success",
-        "kind (1.35) / Toolchain": "success",
-        "kind (1.35) / Alpha head": "success",
-        "kind (1.35) / Cluster": "success",
-        "kind (1.35) / UIDs": "success",
-        "kind (1.35) / E2E": "success",
-        "kind (1.35) / Complete job": "success",
-        "microshift (4.22) / Set up job": "success",
-        "microshift (4.22) / Scripts": "success",
-        "microshift (4.22) / Toolchain": "success",
-        "microshift (4.22) / Alpha head": "success",
-        "microshift (4.22) / Cluster": "success",
-        "microshift (4.22) / E2E": "success",
-        "microshift (4.22) / Complete job": "success",
-        "microshift (5.0) / Set up job": "success",
-        "microshift (5.0) / Scripts": "success",
-        "microshift (5.0) / Toolchain": "success",
-        "microshift (5.0) / Alpha head": "success",
-        "microshift (5.0) / Cluster": "success",
-        "microshift (5.0) / E2E": "success",
-        "microshift (5.0) / Complete job": "success",
-        "rebuild (rekor-tiles) / Set up job": "success",
-        "rebuild (rekor-tiles) / Scripts": "success",
-        "rebuild (rekor-tiles) / Toolchain": "success",
-        "rebuild (rekor-tiles) / Registry": "success",
-        "rebuild (rekor-tiles) / Rebuild": "success",
-        "rebuild (rekor-tiles) / Complete job": "success",
-        "microshift (4.20) / Set up job": "success",
-        "microshift (4.20) / Scripts": "success",
-        "microshift (4.20) / Toolchain": "success",
-        "microshift (4.20) / Alpha head": "success",
-        "microshift (4.20) / Cluster": "success",
-        "microshift (4.20) / E2E": "failure",
-        "microshift (4.20) / Cluster state": "success",
-        "microshift (4.20) / Complete job": "success",
-        "rebuild (dex) / Set up job": "success",
-        "rebuild (dex) / Scripts": "success",
-        "rebuild (dex) / Toolchain": "success",
-        "rebuild (dex) / Registry": "success",
-        "rebuild (dex) / Rebuild": "success",
-        "rebuild (dex) / Complete job": "success",
-        "watch / Set up job": "success",
-        "watch / Scripts": "success",
-        "watch / Toolchain": "success",
-        "watch / Pins": "success",
-        "watch / Record": "success",
-        "watch / Complete job": "success",
-        "record / Set up job": "success",
-        "record / Scripts": "success",
-        "record / Record": "success",
-        "record / Complete job": "success"
-      }
+      "updated_at": "2026-11-30T19:05:51Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46474151113"
     },
     {
       "repo": "ci",
@@ -1832,7 +1711,7 @@
     },
     {
       "id": 46474151113,
-      "conclusion": "failure",
+      "conclusion": null,
       "created_at": "2026-11-30T17:30:50Z",
       "url": "https://github.com/sealhouse/ci/actions/runs/46474151113",
       "jobs": [
@@ -1874,7 +1753,7 @@
         },
         {
           "name": "rebuild (dex)",
-          "conclusion": "success"
+          "conclusion": "failure"
         },
         {
           "name": "rebuild (fulcio)",
@@ -1889,16 +1768,12 @@
           "conclusion": "success"
         },
         {
-          "name": "record",
-          "conclusion": "success"
-        },
-        {
           "name": "report",
-          "conclusion": "success"
+          "conclusion": "failure"
         },
         {
           "name": "soak",
-          "conclusion": "success"
+          "conclusion": null
         },
         {
           "name": "vulns",
@@ -2131,9 +2006,204 @@
       "version": "",
       "fixed": "",
       "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "cosign",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "dex",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "fulcio",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "go-oidc",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "go-tuf",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "protobuf-specs",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "rekor-tiles",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "sigstore",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "sigstore-go",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "timestamp-authority",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T19:02:41Z",
+      "repo": "secure-sign-pqc-operator",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
     }
   ],
   "watch": [
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "2026-11-23T13:13:28Z",
+      "latest": "1.27.4",
+      "latest_built": "2026-11-29T22:07:07Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-11-28T07:44:35Z",
+      "latest": "2.43",
+      "latest_built": "2026-11-28T07:44:35Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.8",
+      "pinned_built": "2026-11-27T19:34:36Z",
+      "latest": "1.30.8",
+      "latest_built": "2026-11-29T17:37:14Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T19:06:19Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "",
+      "latest": "1.27.4",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
     {
       "date": "2026-11-30T17:34:41Z",
       "pin": "HI_GO_BUILDER",
@@ -2232,7 +2302,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-11-30T19:02:11Z",
+    "at": "2026-11-30T20:02:02Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43",
     "behind": [
       {
@@ -2247,8 +2317,8 @@
       },
       {
         "repo": "fulcio",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-11-30T19:32:55Z"
       },
       {
         "repo": "go-oidc",
