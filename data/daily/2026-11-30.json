@@ -8,10 +8,10 @@
     "to": "2026-12-01T00:00:00Z"
   },
   "run": {
-    "id": "46468308019",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46468308019",
-    "ci": "42298c3f8384a2c0ce9cf8571eb391553eea80d1",
-    "collected_at": "2026-11-30T17:01:57Z"
+    "id": "46479481306",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46479481306",
+    "ci": "899e8aebad6d53b46a890f69748e23e3a644d72c",
+    "collected_at": "2026-11-30T18:01:53Z"
   },
   "syncs": [
     {
@@ -112,6 +112,42 @@
       "author": "knrc",
       "opened_at": "2026-11-30T15:16:35Z",
       "closed_at": "2026-11-30T15:20:10Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 43,
+      "title": "Size MicroShift's TopoLVM disk at 8G and grow an existing one",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-30T17:00:32Z",
+      "closed_at": "2026-11-30T17:10:10Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 44,
+      "title": "Treat a check with a conclusion as finished, and show a bot PR left g…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-30T17:13:45Z",
+      "closed_at": "2026-11-30T17:19:27Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 45,
+      "title": "Take the report's median upstream commit to alpha over the last ten u…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-11-30T17:24:48Z",
+      "closed_at": "2026-11-30T17:29:32Z",
       "merged": true,
       "approved_by": [],
       "hands_off": false
@@ -295,6 +331,20 @@
       "merged": true,
       "approved_by": [],
       "hands_off": true
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 31,
+      "title": "UPSTREAM: <drop>: Pin ci 7a8678eb851a",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-11-30T14:53:21Z",
+      "closed_at": "2026-11-30T17:01:36Z",
+      "merged": true,
+      "approved_by": [
+        "knrc"
+      ],
+      "hands_off": false
     }
   ],
   "alphas": [
@@ -1498,6 +1548,44 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "timestamp-authority",
+      "workflow": "sealhouse-merge",
+      "id": 46468607516,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "13cf530008d5425a28fe62ff0e68c21d769aeb93",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-30T17:01:40Z",
+      "updated_at": "2026-11-30T17:02:35Z",
+      "url": "https://github.com/sealhouse/timestamp-authority/actions/runs/46468607516",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "failure",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "id": 46474151113,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "899e8aebad6d53b46a890f69748e23e3a644d72c",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-30T17:30:50Z",
+      "updated_at": "2026-11-30T17:34:21Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46474151113"
     }
   ],
   "nightly": [
@@ -1578,6 +1666,82 @@
         {
           "name": "watch",
           "conclusion": "failure"
+        }
+      ]
+    },
+    {
+      "id": 46474151113,
+      "conclusion": null,
+      "created_at": "2026-11-30T17:30:50Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46474151113",
+      "jobs": [
+        {
+          "name": "changes",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.33)",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.34)",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.35)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (4.20)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "microshift (4.21)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "microshift (4.22)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (5.0)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (cosign)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (dex)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (fulcio)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (rekor-tiles)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (timestamp-authority)",
+          "conclusion": "success"
+        },
+        {
+          "name": "report",
+          "conclusion": "success"
+        },
+        {
+          "name": "soak",
+          "conclusion": null
+        },
+        {
+          "name": "vulns",
+          "conclusion": "success"
+        },
+        {
+          "name": "watch",
+          "conclusion": "success"
         }
       ]
     }
@@ -1693,11 +1857,207 @@
       "version": "",
       "fixed": "",
       "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "cosign",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "dex",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "fulcio",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "go-oidc",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "go-tuf",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "protobuf-specs",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "rekor-tiles",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "sigstore",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "sigstore-go",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "timestamp-authority",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-11-30T17:31:19Z",
+      "repo": "secure-sign-pqc-operator",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "2026-11-23T13:13:28Z",
+      "latest": "1.27.4",
+      "latest_built": "2026-11-29T22:07:07Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-11-28T07:44:35Z",
+      "latest": "2.43",
+      "latest_built": "2026-11-28T07:44:35Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.8",
+      "pinned_built": "2026-11-27T19:34:36Z",
+      "latest": "1.30.8",
+      "latest_built": "2026-11-29T17:37:14Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "",
+      "latest": "1.27.4",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    }
+  ],
   "snapshot": {
-    "at": "2026-11-30T17:01:57Z",
+    "at": "2026-11-30T18:01:53Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43",
     "behind": [
       {
@@ -2580,6 +2940,13 @@
             "label": "drop",
             "title": "Pin ci f441a3ebcde9",
             "pr": null
+          },
+          {
+            "sha": "13cf530008d5425a28fe62ff0e68c21d769aeb93",
+            "at": "2026-11-30T17:01:35Z",
+            "label": "drop",
+            "title": "Pin ci 7a8678eb851a",
+            "pr": null
           }
         ]
       }
@@ -2730,23 +3097,6 @@
         ]
       }
     ],
-    "open_prs": [
-      {
-        "repo": "ci",
-        "pr": 43,
-        "title": "Size MicroShift's TopoLVM disk at 8G and grow an existing one",
-        "author": "knrc",
-        "opened_at": "2026-11-30T17:00:32Z",
-        "kind": "other"
-      },
-      {
-        "repo": "timestamp-authority",
-        "pr": 31,
-        "title": "UPSTREAM: <drop>: Pin ci 7a8678eb851a",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-11-30T14:53:21Z",
-        "kind": "ci-pin"
-      }
-    ]
+    "open_prs": []
   }
 }

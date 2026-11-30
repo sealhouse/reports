@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T17:01:57Z",
-  "last_attempt_at": "2026-11-30T17:01:57Z",
+  "last_collected_at": "2026-11-30T18:01:53Z",
+  "last_attempt_at": "2026-11-30T18:01:53Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,16 +204,16 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46468308019",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46479481306",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 5,
       "alphas": 3,
-      "prs": 17,
+      "prs": 21,
       "hands_off": 12,
-      "runs": 49,
-      "runs_failed": 2
+      "runs": 51,
+      "runs_failed": 3
     }
   ],
   "alphas": [
@@ -685,6 +685,16 @@
       "to": "2026-11-30T16:58:37Z",
       "hours": 1.32,
       "run": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46452826030"
+    },
+    {
+      "repo": "timestamp-authority",
+      "workflow": "sealhouse-merge",
+      "branch": "rhtas/main",
+      "step": "merge / merge / Image",
+      "from": "2026-11-30T17:01:40Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/timestamp-authority/actions/runs/46468607516"
     }
   ],
   "nightly": [
@@ -979,8 +989,8 @@
     },
     {
       "date": "2026-11-30",
-      "conclusion": "failure",
-      "url": "https://github.com/sealhouse/ci/actions/runs/46384382494",
+      "conclusion": null,
+      "url": "https://github.com/sealhouse/ci/actions/runs/46474151113",
       "jobs": {
         "changes": "success",
         "kind (1.33)": "success",
@@ -988,18 +998,17 @@
         "kind (1.35)": "success",
         "microshift (4.20)": "failure",
         "microshift (4.21)": "failure",
-        "microshift (4.22)": "failure",
-        "microshift (5.0)": "failure",
+        "microshift (4.22)": "success",
+        "microshift (5.0)": "success",
         "rebuild (cosign)": "success",
         "rebuild (dex)": "success",
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
-        "record": "success",
         "report": "success",
-        "soak": "success",
+        "soak": null,
         "vulns": "success",
-        "watch": "failure"
+        "watch": "success"
       }
     }
   ],
@@ -1211,7 +1220,104 @@
       "repos": 11
     }
   ],
-  "pins": [],
+  "pins": [
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "2026-11-23T13:13:28Z",
+      "latest": "1.27.4",
+      "latest_built": "2026-11-29T22:07:07Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-11-28T07:44:35Z",
+      "latest": "2.43",
+      "latest_built": "2026-11-28T07:44:35Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.8",
+      "pinned_built": "2026-11-27T19:34:36Z",
+      "latest": "1.30.8",
+      "latest_built": "2026-11-29T17:37:14Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-11-30T17:34:41Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "",
+      "latest": "1.27.4",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    }
+  ],
   "behind": [
     {
       "date": "2026-11-18",
@@ -1907,13 +2013,13 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 9.1
+      "age_hours": 10.1
     },
     {
       "date": "2026-11-30",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 5.35
+      "age_hours": 6.35
     },
     {
       "date": "2026-11-30",
@@ -1934,24 +2040,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "ci",
-      "pr": 43,
-      "title": "Size MicroShift's TopoLVM disk at 8G and grow an existing one",
-      "author": "knrc",
-      "opened_at": "2026-11-30T17:00:32Z",
-      "kind": "other"
-    },
-    {
-      "repo": "timestamp-authority",
-      "pr": 31,
-      "title": "UPSTREAM: <drop>: Pin ci 7a8678eb851a",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-11-30T14:53:21Z",
-      "kind": "ci-pin"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -2780,6 +2869,13 @@
           "at": "2026-11-29T18:27:02Z",
           "label": "drop",
           "title": "Pin ci f441a3ebcde9",
+          "pr": null
+        },
+        {
+          "sha": "13cf530008d5425a28fe62ff0e68c21d769aeb93",
+          "at": "2026-11-30T17:01:35Z",
+          "label": "drop",
+          "title": "Pin ci 7a8678eb851a",
           "pr": null
         }
       ]
