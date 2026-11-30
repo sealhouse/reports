@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T11:01:24Z",
-  "last_attempt_at": "2026-11-30T11:01:24Z",
+  "last_collected_at": "2026-11-30T12:00:59Z",
+  "last_attempt_at": "2026-11-30T12:00:59Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,7 +204,7 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46405189484",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46414417854",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
@@ -1867,13 +1867,13 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 3.1
+      "age_hours": 4.09
     },
     {
       "date": "2026-11-30",
       "repo": "rekor-tiles",
-      "behind": 0,
-      "age_hours": null
+      "behind": 4,
+      "age_hours": 0.34
     },
     {
       "date": "2026-11-30",
