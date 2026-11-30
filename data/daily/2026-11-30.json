@@ -8,22 +8,130 @@
     "to": "2026-12-01T00:00:00Z"
   },
   "run": {
-    "id": "46326298714",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46326298714",
+    "id": "46332217434",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46332217434",
     "ci": "f441a3ebcde92885de60158e406d8c68c1553f5d",
-    "collected_at": "2026-11-30T00:01:53Z"
+    "collected_at": "2026-11-30T01:01:58Z"
   },
   "syncs": [],
   "images": [],
   "prs": [],
-  "alphas": [],
-  "runs": [],
+  "alphas": [
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.40",
+      "at": "2026-11-30T00:22:35Z",
+      "operator_commit": "1112cc217e2ecda01cbd284bd598108fcd96b7c7",
+      "components": []
+    }
+  ],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 46328489544,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T00:22:18Z",
+      "updated_at": "2026-11-30T00:22:40Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46328489544",
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46328492483,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T00:22:20Z",
+      "updated_at": "2026-11-30T00:22:36Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46328492483",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46330767156,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T00:45:08Z",
+      "updated_at": "2026-11-30T00:45:25Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46330767156",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46330770521,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T00:45:10Z",
+      "updated_at": "2026-11-30T00:45:29Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46330770521",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46330792258,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "f441a3ebcde92885de60158e406d8c68c1553f5d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T00:45:22Z",
+      "updated_at": "2026-11-30T00:45:43Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46330792258",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "snapshot": {
-    "at": "2026-11-30T00:01:53Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.39",
+    "at": "2026-11-30T01:01:58Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.40",
     "behind": [
       {
         "repo": "cosign",
