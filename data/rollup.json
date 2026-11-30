@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T15:01:56Z",
-  "last_attempt_at": "2026-11-30T15:01:56Z",
+  "last_collected_at": "2026-11-30T16:01:45Z",
+  "last_attempt_at": "2026-11-30T16:01:45Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,16 +204,16 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46445223381",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46456771237",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
-      "images": 4,
-      "alphas": 1,
-      "prs": 13,
-      "hands_off": 10,
-      "runs": 38,
-      "runs_failed": 1
+      "images": 5,
+      "alphas": 2,
+      "prs": 16,
+      "hands_off": 12,
+      "runs": 46,
+      "runs_failed": 2
     }
   ],
   "alphas": [
@@ -494,6 +494,12 @@
       "at": "2026-11-30T00:22:35Z",
       "operator_commit": "1112cc217e2ecda01cbd284bd598108fcd96b7c7",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.41",
+      "at": "2026-11-30T15:33:56Z",
+      "operator_commit": "4c8a0622cf370ca090a1551b1d8b04d94c4b4206",
+      "components": []
     }
   ],
   "incidents": [
@@ -646,6 +652,16 @@
       "to": null,
       "hours": null,
       "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "branch": "main",
+      "step": "merge / merge / Publish",
+      "from": "2026-11-30T15:39:24Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46452826030"
     }
   ],
   "nightly": [
@@ -1172,6 +1188,7 @@
       "repos": 11
     }
   ],
+  "pins": [],
   "behind": [
     {
       "date": "2026-11-18",
@@ -1867,13 +1884,13 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 7.1
+      "age_hours": 8.1
     },
     {
       "date": "2026-11-30",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 3.35
+      "age_hours": 4.35
     },
     {
       "date": "2026-11-30",
@@ -1895,22 +1912,6 @@
     }
   ],
   "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 44,
-      "title": "Pin ci 7a8678eb851a",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-11-30T14:53:30Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 45,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main d5aa97f7f4f1",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-11-30T14:59:43Z",
-      "kind": "bump"
-    },
     {
       "repo": "timestamp-authority",
       "pr": 31,
@@ -2899,5 +2900,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.40"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.41"
 }
