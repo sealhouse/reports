@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-11-30",
-  "last_collected_at": "2026-11-30T10:01:01Z",
-  "last_attempt_at": "2026-11-30T10:01:01Z",
+  "last_collected_at": "2026-11-30T11:01:24Z",
+  "last_attempt_at": "2026-11-30T11:01:24Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -204,7 +204,7 @@
       "date": "2026-11-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46395826885",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46405189484",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
@@ -213,7 +213,7 @@
       "prs": 1,
       "hands_off": 1,
       "runs": 14,
-      "runs_failed": 0
+      "runs_failed": 1
     }
   ],
   "alphas": [
@@ -596,6 +596,56 @@
       "to": "2026-11-26T18:10:16Z",
       "hours": 8.42,
       "run": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/45794876856"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "microshift (4.20) / E2E",
+      "from": "2026-11-30T08:45:10Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "microshift (4.21) / E2E",
+      "from": "2026-11-30T08:45:10Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "microshift (4.22) / E2E",
+      "from": "2026-11-30T08:45:10Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "microshift (5.0) / E2E",
+      "from": "2026-11-30T08:45:10Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "watch / Pins",
+      "from": "2026-11-30T08:45:10Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46384382494"
     }
   ],
   "nightly": [
@@ -890,7 +940,7 @@
     },
     {
       "date": "2026-11-30",
-      "conclusion": null,
+      "conclusion": "failure",
       "url": "https://github.com/sealhouse/ci/actions/runs/46384382494",
       "jobs": {
         "changes": "success",
@@ -906,8 +956,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success",
         "watch": "failure"
       }
@@ -1022,6 +1073,16 @@
       "heap_mib": "13.4",
       "sys_mib": "30.1",
       "kills": "15",
+      "result": "pass"
+    },
+    {
+      "date": "2026-11-30T10:12:29Z",
+      "commit": "1112cc217e2e",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.40",
+      "goroutines": "171",
+      "heap_mib": "13.9",
+      "sys_mib": "30.1",
+      "kills": "13",
       "result": "pass"
     }
   ],
@@ -1806,7 +1867,7 @@
       "date": "2026-11-30",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 2.09
+      "age_hours": 3.1
     },
     {
       "date": "2026-11-30",
