@@ -8,10 +8,10 @@
     "to": "2026-12-02T00:00:00Z"
   },
   "run": {
-    "id": "46632157319",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46632157319",
+    "id": "46651804491",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46651804491",
     "ci": "064b3a61a456d47bb8012f1c7913b903847d12e5",
-    "collected_at": "2026-12-01T11:01:04Z"
+    "collected_at": "2026-12-01T13:01:32Z"
   },
   "syncs": [
     {
@@ -806,6 +806,46 @@
         "resilience / Stop containers": "success",
         "resilience / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46649252605,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "064b3a61a456d47bb8012f1c7913b903847d12e5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T12:45:07Z",
+      "updated_at": "2026-12-01T12:45:31Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46649252605",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46649257084,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "064b3a61a456d47bb8012f1c7913b903847d12e5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T12:45:09Z",
+      "updated_at": "2026-12-01T12:45:26Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46649257084",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -1102,7 +1142,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-01T11:01:04Z",
+    "at": "2026-12-01T13:01:32Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.45",
     "behind": [
       {
@@ -1132,8 +1172,8 @@
       },
       {
         "repo": "protobuf-specs",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 2,
+        "oldest_at": "2026-12-01T12:14:19Z"
       },
       {
         "repo": "rekor-tiles",
