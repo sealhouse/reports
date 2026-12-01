@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-01",
-  "last_collected_at": "2026-12-01T13:01:32Z",
-  "last_attempt_at": "2026-12-01T13:01:32Z",
+  "last_collected_at": "2026-12-01T15:01:58Z",
+  "last_attempt_at": "2026-12-01T15:01:58Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -219,15 +219,15 @@
       "date": "2026-12-01",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46651804491",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46673901277",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 9,
-      "images": 2,
+      "images": 3,
       "alphas": 2,
-      "prs": 6,
-      "hands_off": 4,
-      "runs": 26,
+      "prs": 16,
+      "hands_off": 13,
+      "runs": 42,
       "runs_failed": 1
     }
   ],
@@ -740,8 +740,8 @@
       "branch": "rhtas/main",
       "step": "merge / merge / Image",
       "from": "2026-11-30T17:01:40Z",
-      "to": null,
-      "hours": null,
+      "to": "2026-12-01T14:56:27Z",
+      "hours": 21.91,
       "run": "https://github.com/sealhouse/timestamp-authority/actions/runs/46468607516"
     },
     {
@@ -2184,19 +2184,19 @@
       "date": "2026-12-01",
       "repo": "cosign",
       "behind": 3,
-      "age_hours": 15.59
+      "age_hours": 17.6
     },
     {
       "date": "2026-12-01",
       "repo": "dex",
-      "behind": 0,
-      "age_hours": null
+      "behind": 2,
+      "age_hours": 0.04
     },
     {
       "date": "2026-12-01",
       "repo": "fulcio",
       "behind": 5,
-      "age_hours": 3.5
+      "age_hours": 5.5
     },
     {
       "date": "2026-12-01",
@@ -2213,8 +2213,8 @@
     {
       "date": "2026-12-01",
       "repo": "protobuf-specs",
-      "behind": 2,
-      "age_hours": 0.79
+      "behind": 3,
+      "age_hours": 2.79
     },
     {
       "date": "2026-12-01",
@@ -2241,7 +2241,32 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "rekor-tiles",
+      "pr": 33,
+      "title": "UPSTREAM: <drop>: Pin ci 1dac5a50f602",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-01T14:48:50Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 49,
+      "title": "Pin ci 1dac5a50f602",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-01T14:49:30Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 50,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main ea677c4bdbee",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-01T14:57:09Z",
+      "kind": "bump"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -2336,6 +2361,13 @@
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
           "pr": null
+        },
+        {
+          "sha": "ecaff605480c773cbc8488fd2593bd67364348d3",
+          "at": "2026-12-01T14:53:49Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
+          "pr": null
         }
       ]
     },
@@ -2382,6 +2414,13 @@
           "at": "2026-11-30T14:55:17Z",
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
+          "pr": null
+        },
+        {
+          "sha": "c7b9fcd63d8d80bdf62f7f7267e2883971d38378",
+          "at": "2026-12-01T14:51:29Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
           "pr": null
         }
       ]
@@ -2436,6 +2475,13 @@
           "at": "2026-11-30T14:55:22Z",
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
+          "pr": null
+        },
+        {
+          "sha": "1ce584f7e0f58ebc5d08351b762fde7b27ff0e46",
+          "at": "2026-12-01T14:57:22Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
           "pr": null
         }
       ]
@@ -2556,6 +2602,13 @@
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
           "pr": null
+        },
+        {
+          "sha": "180997b2d9e7f29ba717f6cd0bed31bff0cf9fbd",
+          "at": "2026-12-01T14:49:41Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
+          "pr": null
         }
       ]
     },
@@ -2610,6 +2663,13 @@
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
           "pr": null
+        },
+        {
+          "sha": "dd38fdaf2431b648b10f294461a8ae79259706a8",
+          "at": "2026-12-01T14:51:40Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
+          "pr": null
         }
       ]
     },
@@ -2642,6 +2702,13 @@
           "at": "2026-11-30T14:53:38Z",
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
+          "pr": null
+        },
+        {
+          "sha": "38282e35af4820abdbd02fafee0e2042512f7f12",
+          "at": "2026-12-01T14:49:52Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
           "pr": null
         }
       ]
@@ -2795,6 +2862,13 @@
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
           "pr": null
+        },
+        {
+          "sha": "85391a165debdd62600739303f53d8e39736ad81",
+          "at": "2026-12-01T14:51:51Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
+          "pr": null
         }
       ]
     },
@@ -2877,6 +2951,13 @@
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
           "pr": null
+        },
+        {
+          "sha": "8f9c378cae84e05ee98a2a2b504d9e5986de9f08",
+          "at": "2026-12-01T14:51:58Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
+          "pr": null
         }
       ]
     },
@@ -2951,6 +3032,13 @@
           "at": "2026-11-30T17:01:35Z",
           "label": "drop",
           "title": "Pin ci 7a8678eb851a",
+          "pr": null
+        },
+        {
+          "sha": "ea677c4bdbeea33de860b763514fd0c8e995c3db",
+          "at": "2026-12-01T14:53:28Z",
+          "label": "drop",
+          "title": "Pin ci 1dac5a50f602",
           "pr": null
         }
       ]
