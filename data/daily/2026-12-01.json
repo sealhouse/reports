@@ -8,10 +8,10 @@
     "to": "2026-12-02T00:00:00Z"
   },
   "run": {
-    "id": "46692142095",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46692142095",
+    "id": "46709650839",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46709650839",
     "ci": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
-    "collected_at": "2026-12-01T16:33:12Z"
+    "collected_at": "2026-12-01T18:02:48Z"
   },
   "syncs": [
     {
@@ -2477,7 +2477,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-01T16:33:12Z",
+    "at": "2026-12-01T18:02:48Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.47",
     "behind": [
       {
@@ -3349,6 +3349,15 @@
         ]
       }
     ],
-    "open_prs": []
+    "open_prs": [
+      {
+        "repo": "ci",
+        "pr": 48,
+        "title": "Read the report's lock lines and compare reports without pipes a fini…",
+        "author": "knrc",
+        "opened_at": "2026-12-01T17:27:25Z",
+        "kind": "other"
+      }
+    ]
   }
 }
