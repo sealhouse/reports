@@ -8,14 +8,39 @@
     "to": "2026-12-02T00:00:00Z"
   },
   "run": {
-    "id": "46549797879",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46549797879",
-    "ci": "899e8aebad6d53b46a890f69748e23e3a644d72c",
-    "collected_at": "2026-12-01T01:00:59Z"
+    "id": "46557716490",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46557716490",
+    "ci": "064b3a61a456d47bb8012f1c7913b903847d12e5",
+    "collected_at": "2026-12-01T02:01:09Z"
   },
   "syncs": [],
   "images": [],
-  "prs": [],
+  "prs": [
+    {
+      "repo": "ci",
+      "pr": 46,
+      "title": "Give MicroShift a 20G volume group: the 4.20 and 4.21 TopoLVM keeps 1…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-01T01:25:04Z",
+      "closed_at": "2026-12-01T01:30:03Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 47,
+      "title": "Rotate the Rekor identity log's checkpoint key by raising spec.rekor.…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-01T01:31:50Z",
+      "closed_at": "2026-12-01T01:55:16Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    }
+  ],
   "alphas": [],
   "runs": [
     {
@@ -57,6 +82,19 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 46557107684,
+      "event": "push",
+      "branch": "main",
+      "sha": "d6570d1f7db8a6281c87b60ef0e22383e26478cc",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T01:55:19Z",
+      "updated_at": "2026-12-01T01:55:22Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46557107684"
     }
   ],
   "nightly": [],
@@ -64,7 +102,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-01T01:00:59Z",
+    "at": "2026-12-01T02:01:09Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43",
     "behind": [
       {
@@ -94,7 +132,7 @@
       },
       {
         "repo": "protobuf-specs",
-        "behind": 1,
+        "behind": 3,
         "oldest_at": "2026-11-30T07:55:40Z"
       },
       {
