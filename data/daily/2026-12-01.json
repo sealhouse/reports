@@ -8,27 +8,68 @@
     "to": "2026-12-02T00:00:00Z"
   },
   "run": {
-    "id": "46541485926",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46541485926",
+    "id": "46549797879",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46549797879",
     "ci": "899e8aebad6d53b46a890f69748e23e3a644d72c",
-    "collected_at": "2026-12-01T00:01:51Z"
+    "collected_at": "2026-12-01T01:00:59Z"
   },
   "syncs": [],
   "images": [],
   "prs": [],
   "alphas": [],
-  "runs": [],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46547754367,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "899e8aebad6d53b46a890f69748e23e3a644d72c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T00:45:07Z",
+      "updated_at": "2026-12-01T00:45:32Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46547754367",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46547758492,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "899e8aebad6d53b46a890f69748e23e3a644d72c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T00:45:09Z",
+      "updated_at": "2026-12-01T00:45:26Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46547758492",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-01T00:01:51Z",
+    "at": "2026-12-01T01:00:59Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.43",
     "behind": [
       {
         "repo": "cosign",
-        "behind": 1,
+        "behind": 2,
         "oldest_at": "2026-11-30T21:26:07Z"
       },
       {
