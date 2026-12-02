@@ -8,10 +8,10 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46846615380",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46846615380",
+    "id": "46856685326",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46856685326",
     "ci": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
-    "collected_at": "2026-12-02T09:01:20Z"
+    "collected_at": "2026-12-02T10:01:21Z"
   },
   "syncs": [
     {
@@ -277,6 +277,19 @@
       "created_at": "2026-12-02T08:45:08Z",
       "updated_at": "2026-12-02T08:48:17Z",
       "url": "https://github.com/sealhouse/ci/actions/runs/46844209392"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-resilience",
+      "id": 46854167931,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "e7d61e8c99940430869c097a9d3bca1b31116b53",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-02T09:45:13Z",
+      "updated_at": "2026-12-02T09:45:18Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/46854167931"
     }
   ],
   "nightly": [
@@ -558,7 +571,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-02T09:01:20Z",
+    "at": "2026-12-02T10:01:21Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.47",
     "behind": [
       {
