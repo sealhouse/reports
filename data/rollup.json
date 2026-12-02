@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-01",
-  "last_collected_at": "2026-12-01T19:01:35Z",
-  "last_attempt_at": "2026-12-01T19:01:35Z",
+  "last_collected_at": "2026-12-02T00:02:06Z",
+  "last_attempt_at": "2026-12-02T00:02:06Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -218,8 +218,8 @@
     {
       "date": "2026-12-01",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46721268632",
+      "partial": false,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46774972536",
       "syncs": 8,
       "syncs_closed": 0,
       "upstream_commits": 25,
@@ -2206,20 +2206,20 @@
     {
       "date": "2026-12-01",
       "repo": "cosign",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 2.59
     },
     {
       "date": "2026-12-01",
       "repo": "dex",
-      "behind": 1,
-      "age_hours": 0.45
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-01",
       "repo": "fulcio",
-      "behind": 0,
-      "age_hours": null
+      "behind": 2,
+      "age_hours": 4.48
     },
     {
       "date": "2026-12-01",
@@ -2236,14 +2236,14 @@
     {
       "date": "2026-12-01",
       "repo": "protobuf-specs",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 16.1
     },
     {
       "date": "2026-12-01",
       "repo": "rekor-tiles",
-      "behind": 0,
-      "age_hours": null
+      "behind": 4,
+      "age_hours": 12.35
     },
     {
       "date": "2026-12-01",
@@ -2259,6 +2259,66 @@
     },
     {
       "date": "2026-12-01",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "cosign",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "dex",
+      "behind": 1,
+      "age_hours": 5.46
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-02",
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
