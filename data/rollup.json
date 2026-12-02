@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T19:04:37Z",
-  "last_attempt_at": "2026-12-02T19:04:37Z",
+  "last_collected_at": "2026-12-02T20:02:16Z",
+  "last_attempt_at": "2026-12-02T20:02:16Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,15 +234,15 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46946692227",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46958381916",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 6,
-      "alphas": 2,
-      "prs": 31,
-      "hands_off": 25,
-      "runs": 65,
+      "alphas": 3,
+      "prs": 33,
+      "hands_off": 27,
+      "runs": 77,
       "runs_failed": 1
     }
   ],
@@ -639,6 +639,29 @@
             "sync_to_image": 23.86,
             "image_to_bump": 0.74,
             "bump_to_alpha": 0.46
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.51",
+      "at": "2026-12-02T19:34:58Z",
+      "operator_commit": "519f69d98e81b5bd1f716d9c8c005fd557439c2a",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "30b60b9b4c987c6dfd6c98251a3cc91793ca26fe",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-02T16:26:54Z",
+          "bump_at": "2026-12-02T17:28:26Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 1.03,
+            "bump_to_alpha": 2.11
           }
         }
       ]
@@ -2391,7 +2414,7 @@
       "date": "2026-12-02",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 7.77
+      "age_hours": 8.73
     },
     {
       "date": "2026-12-02",
@@ -2421,7 +2444,7 @@
       "date": "2026-12-02",
       "repo": "timestamp-authority",
       "behind": 3,
-      "age_hours": 4.59
+      "age_hours": 5.55
     }
   ],
   "open_prs": [
@@ -2440,22 +2463,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 56,
-      "title": "Pin ci 3b16c3383a4a",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-02T16:36:35Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "sigstore",
-      "pr": 34,
-      "title": "UPSTREAM: <drop>: Pin ci 3b16c3383a4a",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-02T16:36:07Z",
-      "kind": "ci-pin"
     }
   ],
   "carries": [
@@ -3095,6 +3102,13 @@
           "label": "drop",
           "title": "Pin ci e2e9bbdde438",
           "pr": null
+        },
+        {
+          "sha": "6059d7edfb790a95b0a1528af5627d816fdde8cd",
+          "at": "2026-12-02T19:28:44Z",
+          "label": "drop",
+          "title": "Pin ci 3b16c3383a4a",
+          "pr": null
         }
       ]
     },
@@ -3409,5 +3423,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.49"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.51"
 }
