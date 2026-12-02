@@ -8,10 +8,10 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46958381916",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46958381916",
-    "ci": "41467eb805067a50fa2eaa20bbfb58f640e0cddb",
-    "collected_at": "2026-12-02T20:02:16Z"
+    "id": "46969545495",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46969545495",
+    "ci": "27e6a3e3b40f3ff6398c226d01425878052fbb9b",
+    "collected_at": "2026-12-02T21:02:06Z"
   },
   "syncs": [
     {
@@ -222,6 +222,18 @@
       "author": "knrc",
       "opened_at": "2026-12-02T18:30:52Z",
       "closed_at": "2026-12-02T18:34:56Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 55,
+      "title": "Size status.sh's GraphQL pages to the org so a run costs 12 points ra…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-02T18:56:24Z",
+      "closed_at": "2026-12-02T20:12:41Z",
       "merged": true,
       "approved_by": [],
       "hands_off": false
@@ -2957,7 +2969,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-02T20:02:16Z",
+    "at": "2026-12-02T21:02:06Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.51",
     "behind": [
       {
@@ -3970,14 +3982,6 @@
       }
     ],
     "open_prs": [
-      {
-        "repo": "ci",
-        "pr": 55,
-        "title": "Size status.sh's GraphQL pages to the org so a run costs 12 points ra…",
-        "author": "knrc",
-        "opened_at": "2026-12-02T18:56:24Z",
-        "kind": "other"
-      },
       {
         "repo": "secure-sign-pqc-operator",
         "pr": 51,

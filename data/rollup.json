@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T20:02:16Z",
-  "last_attempt_at": "2026-12-02T20:02:16Z",
+  "last_collected_at": "2026-12-02T21:02:06Z",
+  "last_attempt_at": "2026-12-02T21:02:06Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,13 +234,13 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46958381916",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46969545495",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 6,
       "alphas": 3,
-      "prs": 33,
+      "prs": 34,
       "hands_off": 27,
       "runs": 77,
       "runs_failed": 1
@@ -2414,7 +2414,7 @@
       "date": "2026-12-02",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 8.73
+      "age_hours": 9.73
     },
     {
       "date": "2026-12-02",
@@ -2444,18 +2444,10 @@
       "date": "2026-12-02",
       "repo": "timestamp-authority",
       "behind": 3,
-      "age_hours": 5.55
+      "age_hours": 6.55
     }
   ],
   "open_prs": [
-    {
-      "repo": "ci",
-      "pr": 55,
-      "title": "Size status.sh's GraphQL pages to the org so a run costs 12 points ra…",
-      "author": "knrc",
-      "opened_at": "2026-12-02T18:56:24Z",
-      "kind": "other"
-    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
