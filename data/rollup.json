@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T13:01:21Z",
-  "last_attempt_at": "2026-12-02T13:01:21Z",
+  "last_collected_at": "2026-12-02T15:01:36Z",
+  "last_attempt_at": "2026-12-02T15:01:36Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,15 +234,15 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46886838829",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46909247967",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 1,
       "alphas": 0,
-      "prs": 1,
+      "prs": 3,
       "hands_off": 1,
-      "runs": 14,
+      "runs": 15,
       "runs_failed": 1
     }
   ],
@@ -2358,7 +2358,7 @@
       "date": "2026-12-02",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 1.72
+      "age_hours": 3.72
     },
     {
       "date": "2026-12-02",
@@ -2387,18 +2387,18 @@
     {
       "date": "2026-12-02",
       "repo": "timestamp-authority",
-      "behind": 0,
-      "age_hours": null
+      "behind": 3,
+      "age_hours": 0.54
     }
   ],
   "open_prs": [
     {
       "repo": "ci",
-      "pr": 48,
-      "title": "Read the report's lock lines and compare reports without pipes a fini…",
-      "author": "knrc",
-      "opened_at": "2026-12-01T17:27:25Z",
-      "kind": "other"
+      "pr": 50,
+      "title": "Update HI_GO_BUILDER 1.27.4",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-02T15:00:59Z",
+      "kind": "watch"
     },
     {
       "repo": "secure-sign-pqc-operator",
