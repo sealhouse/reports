@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T01:01:03Z",
-  "last_attempt_at": "2026-12-02T01:01:03Z",
+  "last_collected_at": "2026-12-02T07:01:20Z",
+  "last_attempt_at": "2026-12-02T07:01:20Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,15 +234,15 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46783624497",
-      "syncs": 0,
+      "run": "https://github.com/sealhouse/ci/actions/runs/46829080435",
+      "syncs": 1,
       "syncs_closed": 0,
-      "upstream_commits": 0,
-      "images": 0,
+      "upstream_commits": 1,
+      "images": 1,
       "alphas": 0,
-      "prs": 0,
-      "hands_off": 0,
-      "runs": 2,
+      "prs": 1,
+      "hands_off": 1,
+      "runs": 9,
       "runs_failed": 0
     }
   ],
@@ -2287,8 +2287,8 @@
     {
       "date": "2026-12-02",
       "repo": "dex",
-      "behind": 1,
-      "age_hours": 6.44
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-02",
@@ -2408,35 +2408,35 @@
       "repo": "dex",
       "commits": [
         {
-          "sha": "f1ff0b8c7001d5d145a5e91beecb3d1bc6c0e7f7",
+          "sha": "8e7a13e08eef77bf666322bdd9519a850cdc84e3",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "a2e3c1097672822454e0e8e987700923ddcc3e37",
+          "sha": "a013238220c19ab2a335db8b0f67574c2f5a5422",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "ad9a907bb79eccee505338feeef2723db03bf49a",
+          "sha": "6fedf10daca05f18c7b3237177e610a0caa646c3",
           "at": "2026-11-10T17:58:30Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for dex (#1)",
           "pr": null
         },
         {
-          "sha": "db946026f3ce58ff212967edc42e5abdc6252e02",
+          "sha": "08f988e4efc7f014ad21f127dd821d9071f9436a",
           "at": "2026-11-27T18:10:46Z",
           "label": "drop",
           "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         },
         {
-          "sha": "613697c7d48ff4fa73d2a96d40d3d7f067802f1d",
+          "sha": "2e23d2eb88e9cda29e7c8562df2c093f4a7eb357",
           "at": "2026-12-01T14:51:29Z",
           "label": "drop",
           "title": "Pin ci 1dac5a50f602",

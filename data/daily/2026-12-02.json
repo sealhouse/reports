@@ -8,14 +8,53 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46783624497",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46783624497",
+    "id": "46829080435",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46829080435",
     "ci": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
-    "collected_at": "2026-12-02T01:01:03Z"
+    "collected_at": "2026-12-02T07:01:20Z"
   },
-  "syncs": [],
-  "images": [],
-  "prs": [],
+  "syncs": [
+    {
+      "repo": "dex",
+      "pr": 29,
+      "opened_at": "2026-12-02T06:15:45Z",
+      "closed_at": "2026-12-02T06:19:54Z",
+      "merged": true,
+      "upstream": {
+        "count": 1,
+        "newest_at": "2026-12-01T18:34:27Z",
+        "oldest_at": "2026-12-01T18:34:27Z",
+        "from": "05b9b9a41a483558258b57511484ee83880d812c",
+        "to": "5bd1b03ab2efb3ec20607df2b0541d7344ec86fe"
+      }
+    }
+  ],
+  "images": [
+    {
+      "repo": "dex",
+      "commit": "2e23d2eb88e9cda29e7c8562df2c093f4a7eb357",
+      "branch": "rhtas/main",
+      "image": "dex",
+      "pushed": true,
+      "digest": "sha256:781809873dbcde69d5db1e94b53af3ec2eab7e9eb1fbec5d6554854731a22e62",
+      "at": "2026-12-02T06:22:56Z",
+      "run": "https://github.com/sealhouse/dex/actions/runs/46823797075"
+    }
+  ],
+  "prs": [
+    {
+      "repo": "dex",
+      "pr": 29,
+      "title": "Sync upstream master 5bd1b03a",
+      "kind": "sync",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-02T06:15:45Z",
+      "closed_at": "2026-12-02T06:19:54Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    }
+  ],
   "alphas": [],
   "runs": [
     {
@@ -57,6 +96,153 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46823183559,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:15:07Z",
+      "updated_at": "2026-12-02T06:16:06Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46823183559",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Start syncs": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46823763520,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:19:39Z",
+      "updated_at": "2026-12-02T06:20:10Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46823763520",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "dex",
+      "workflow": "sealhouse-merge",
+      "id": 46823797075,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "2e23d2eb88e9cda29e7c8562df2c093f4a7eb357",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:19:56Z",
+      "updated_at": "2026-12-02T06:22:56Z",
+      "url": "https://github.com/sealhouse/dex/actions/runs/46823797075",
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46823820037,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:20:06Z",
+      "updated_at": "2026-12-02T06:20:27Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46823820037",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump",
+      "id": 46824177328,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:22:52Z",
+      "updated_at": "2026-12-02T06:23:23Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46824177328",
+      "steps": {
+        "bump / Set up job": "success",
+        "bump / Scripts": "success",
+        "bump / Toolchain": "success",
+        "bump / Bump": "success",
+        "bump / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46827097166,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:45:07Z",
+      "updated_at": "2026-12-02T06:45:26Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46827097166",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46827101917,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T06:45:09Z",
+      "updated_at": "2026-12-02T06:45:29Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46827101917",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [],
@@ -64,7 +250,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-02T01:01:03Z",
+    "at": "2026-12-02T07:01:20Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.47",
     "behind": [
       {
@@ -74,8 +260,8 @@
       },
       {
         "repo": "dex",
-        "behind": 1,
-        "oldest_at": "2026-12-01T18:34:27Z"
+        "behind": 0,
+        "oldest_at": null
       },
       {
         "repo": "fulcio",
@@ -177,35 +363,35 @@
         "repo": "dex",
         "commits": [
           {
-            "sha": "f1ff0b8c7001d5d145a5e91beecb3d1bc6c0e7f7",
+            "sha": "8e7a13e08eef77bf666322bdd9519a850cdc84e3",
             "at": "2026-11-10T01:40:59Z",
             "label": "carry",
             "title": "sealhouse CI callers",
             "pr": null
           },
           {
-            "sha": "a2e3c1097672822454e0e8e987700923ddcc3e37",
+            "sha": "a013238220c19ab2a335db8b0f67574c2f5a5422",
             "at": "2026-11-10T01:40:59Z",
             "label": "carry",
             "title": "Remove the Dependabot config",
             "pr": null
           },
           {
-            "sha": "ad9a907bb79eccee505338feeef2723db03bf49a",
+            "sha": "6fedf10daca05f18c7b3237177e610a0caa646c3",
             "at": "2026-11-10T17:58:30Z",
             "label": "carry",
             "title": "Hummingbird FIPS image build for dex (#1)",
             "pr": null
           },
           {
-            "sha": "db946026f3ce58ff212967edc42e5abdc6252e02",
+            "sha": "08f988e4efc7f014ad21f127dd821d9071f9436a",
             "at": "2026-11-27T18:10:46Z",
             "label": "drop",
             "title": "Replace modules as ci's replaces.lock asks",
             "pr": null
           },
           {
-            "sha": "613697c7d48ff4fa73d2a96d40d3d7f067802f1d",
+            "sha": "2e23d2eb88e9cda29e7c8562df2c093f4a7eb357",
             "at": "2026-12-01T14:51:29Z",
             "label": "drop",
             "title": "Pin ci 1dac5a50f602",
