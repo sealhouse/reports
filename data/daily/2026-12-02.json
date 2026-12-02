@@ -8,10 +8,10 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46942057335",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46942057335",
+    "id": "46944282936",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46944282936",
     "ci": "41467eb805067a50fa2eaa20bbfb58f640e0cddb",
-    "collected_at": "2026-12-02T18:39:23Z"
+    "collected_at": "2026-12-02T18:51:12Z"
   },
   "syncs": [
     {
@@ -450,6 +450,18 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-02T16:27:31Z",
       "closed_at": "2026-12-02T17:28:28Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 57,
+      "title": "Take ci's HI_GO_BUILDER pin",
+      "kind": "watch",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-02T17:48:02Z",
+      "closed_at": "2026-12-02T18:49:40Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -2044,6 +2056,29 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-watch",
+      "id": 46934591307,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "3b16c3383a4ad4b7aa988933fc35cf41aa97254e",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T17:47:20Z",
+      "updated_at": "2026-12-02T17:48:10Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46934591307",
+      "steps": {
+        "watch / Set up job": "success",
+        "watch / Scripts": "success",
+        "watch / Toolchain": "success",
+        "watch / Go findings": "success",
+        "watch / Pins": "success",
+        "watch / PRs": "success",
+        "watch / Record": "success",
+        "watch / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -2628,7 +2663,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-02T18:39:23Z",
+    "at": "2026-12-02T18:51:12Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.49",
     "behind": [
       {
@@ -3649,14 +3684,6 @@
         "author": "sealhouse-bot[bot]",
         "opened_at": "2026-12-02T16:36:35Z",
         "kind": "ci-pin"
-      },
-      {
-        "repo": "secure-sign-pqc-operator",
-        "pr": 57,
-        "title": "Take ci's HI_GO_BUILDER pin",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-02T17:48:02Z",
-        "kind": "watch"
       },
       {
         "repo": "sigstore",
