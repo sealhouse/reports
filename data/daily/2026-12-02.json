@@ -8,10 +8,10 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46944282936",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46944282936",
+    "id": "46946692227",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46946692227",
     "ci": "41467eb805067a50fa2eaa20bbfb58f640e0cddb",
-    "collected_at": "2026-12-02T18:51:12Z"
+    "collected_at": "2026-12-02T19:04:37Z"
   },
   "syncs": [
     {
@@ -2663,7 +2663,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-02T18:51:12Z",
+    "at": "2026-12-02T19:04:37Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.49",
     "behind": [
       {
@@ -3669,6 +3669,14 @@
       }
     ],
     "open_prs": [
+      {
+        "repo": "ci",
+        "pr": 55,
+        "title": "Size status.sh's GraphQL pages to the org so a run costs 12 points ra…",
+        "author": "knrc",
+        "opened_at": "2026-12-02T18:56:24Z",
+        "kind": "other"
+      },
       {
         "repo": "secure-sign-pqc-operator",
         "pr": 51,
