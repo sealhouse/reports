@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T15:01:36Z",
-  "last_attempt_at": "2026-12-02T15:01:36Z",
+  "last_collected_at": "2026-12-02T16:01:16Z",
+  "last_attempt_at": "2026-12-02T16:01:16Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,15 +234,15 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46909247967",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46921465907",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
       "images": 1,
       "alphas": 0,
-      "prs": 3,
-      "hands_off": 1,
-      "runs": 15,
+      "prs": 4,
+      "hands_off": 2,
+      "runs": 16,
       "runs_failed": 1
     }
   ],
@@ -1453,7 +1453,7 @@
   ],
   "pins": [
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "stale",
@@ -1462,34 +1462,34 @@
       "latest": "1.27.4",
       "latest_built": "2026-12-02T02:32:04Z",
       "take": "registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:1d73eb7e04c188817c821b47b20534dcc3adf87afc8cff7957d7af97fae8b61c",
-      "problem": "HI_GO_BUILDER: the pin is 8 days behind registry.access.redhat.com/hi/go:1.27-fips-builder; HI_GO_BUILDER: pin HI_GO_BUILDER=registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:1d73eb7e04c188817c821b47b20534dcc3adf87afc8cff7957d7af97fae8b61c, and GO in tools.lock; the job image in secure-sign-pqc-operator's sealhouse-resilience.yaml"
+      "problem": "HI_GO_BUILDER: the pin is 8 days behind registry.access.redhat.com/hi/go:1.27-fips-builder; HI_GO_BUILDER: pin HI_GO_BUILDER=registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:1d73eb7e04c188817c821b47b20534dcc3adf87afc8cff7957d7af97fae8b61c (secure-sign-pqc-operator:.github/workflows/sealhouse-resilience.yaml moves with GO in tools.lock)"
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
       "pinned": "2.43",
       "pinned_built": "2026-11-28T07:44:35Z",
       "latest": "2.43",
-      "latest_built": "2026-12-01T11:43:03Z",
+      "latest_built": "2026-12-02T10:14:54Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.30.8",
       "pinned_built": "2026-11-27T19:34:36Z",
       "latest": "1.30.8",
-      "latest_built": "2026-12-01T02:26:03Z",
+      "latest_built": "2026-12-02T10:50:06Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -1501,7 +1501,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -1513,7 +1513,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -1525,7 +1525,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -1537,7 +1537,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-02T08:48:36Z",
+      "date": "2026-12-02T15:15:38Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -2358,7 +2358,7 @@
       "date": "2026-12-02",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 3.72
+      "age_hours": 4.72
     },
     {
       "date": "2026-12-02",
@@ -2388,18 +2388,10 @@
       "date": "2026-12-02",
       "repo": "timestamp-authority",
       "behind": 3,
-      "age_hours": 0.54
+      "age_hours": 1.54
     }
   ],
   "open_prs": [
-    {
-      "repo": "ci",
-      "pr": 50,
-      "title": "Update HI_GO_BUILDER 1.27.4",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-02T15:00:59Z",
-      "kind": "watch"
-    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
@@ -2407,6 +2399,14 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 52,
+      "title": "Take ci's HI_GO_BUILDER pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-02T15:01:07Z",
+      "kind": "watch"
     }
   ],
   "carries": [
