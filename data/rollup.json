@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-02",
-  "last_collected_at": "2026-12-02T21:02:06Z",
-  "last_attempt_at": "2026-12-02T21:02:06Z",
+  "last_collected_at": "2026-12-02T23:03:26Z",
+  "last_attempt_at": "2026-12-02T23:03:26Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -234,7 +234,7 @@
       "date": "2026-12-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46969545495",
+      "run": "https://github.com/sealhouse/ci/actions/runs/46990475288",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 1,
@@ -242,7 +242,7 @@
       "alphas": 3,
       "prs": 34,
       "hands_off": 27,
-      "runs": 77,
+      "runs": 78,
       "runs_failed": 1
     }
   ],
@@ -1221,8 +1221,8 @@
     },
     {
       "date": "2026-12-02",
-      "conclusion": "failure",
-      "url": "https://github.com/sealhouse/ci/actions/runs/46844209392",
+      "conclusion": null,
+      "url": "https://github.com/sealhouse/ci/actions/runs/46984684087",
       "jobs": {
         "changes": "success",
         "kind (1.33)": "success",
@@ -1237,11 +1237,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
-        "record": "success",
         "report": "success",
-        "soak": "success",
-        "vulns": "success",
-        "watch": "failure"
+        "soak": null,
+        "vulns": "success"
       }
     }
   ],
@@ -2414,7 +2412,7 @@
       "date": "2026-12-02",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 9.73
+      "age_hours": 11.75
     },
     {
       "date": "2026-12-02",
@@ -2444,7 +2442,7 @@
       "date": "2026-12-02",
       "repo": "timestamp-authority",
       "behind": 3,
-      "age_hours": 6.55
+      "age_hours": 8.57
     }
   ],
   "open_prs": [
