@@ -8,10 +8,10 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46866824256",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46866824256",
+    "id": "46876727318",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46876727318",
     "ci": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
-    "collected_at": "2026-12-02T11:01:13Z"
+    "collected_at": "2026-12-02T12:01:16Z"
   },
   "syncs": [
     {
@@ -717,7 +717,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-02T11:01:13Z",
+    "at": "2026-12-02T12:01:16Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.47",
     "behind": [
       {
@@ -742,8 +742,8 @@
       },
       {
         "repo": "go-tuf",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-02T11:18:18Z"
       },
       {
         "repo": "protobuf-specs",
