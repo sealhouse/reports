@@ -8,22 +8,63 @@
     "to": "2026-12-03T00:00:00Z"
   },
   "run": {
-    "id": "46774972536",
-    "url": "https://github.com/sealhouse/ci/actions/runs/46774972536",
+    "id": "46783624497",
+    "url": "https://github.com/sealhouse/ci/actions/runs/46783624497",
     "ci": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
-    "collected_at": "2026-12-02T00:02:41Z"
+    "collected_at": "2026-12-02T01:01:03Z"
   },
   "syncs": [],
   "images": [],
   "prs": [],
   "alphas": [],
-  "runs": [],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 46781532258,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T00:45:08Z",
+      "updated_at": "2026-12-02T00:45:29Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46781532258",
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 46781537629,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1dac5a50f60247cf88f4fec77c8ef3c9eaa11ef2",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T00:45:10Z",
+      "updated_at": "2026-12-02T00:45:27Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/46781537629",
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-02T00:02:41Z",
+    "at": "2026-12-02T01:01:03Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.47",
     "behind": [
       {
