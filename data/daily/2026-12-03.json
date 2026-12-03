@@ -8,14 +8,39 @@
     "to": "2026-12-04T00:00:00Z"
   },
   "run": {
-    "id": "47007863193",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47007863193",
-    "ci": "27e6a3e3b40f3ff6398c226d01425878052fbb9b",
-    "collected_at": "2026-12-03T01:01:14Z"
+    "id": "47011943930",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47011943930",
+    "ci": "1e588d0625d9ea204a122fc421e2886e0d6d5b4e",
+    "collected_at": "2026-12-03T01:30:19Z"
   },
   "syncs": [],
   "images": [],
-  "prs": [],
+  "prs": [
+    {
+      "repo": "ci",
+      "pr": 56,
+      "title": "Drop unrecovered report failures from jobs no longer in their workflow",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-03T01:09:07Z",
+      "closed_at": "2026-12-03T01:20:44Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 57,
+      "title": "Mark a day's failed runs that a later run fixed, and let the nightly …",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-03T01:25:20Z",
+      "closed_at": "2026-12-03T01:28:49Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    }
+  ],
   "alphas": [],
   "runs": [
     {
@@ -30,6 +55,9 @@
       "created_at": "2026-12-03T00:45:10Z",
       "updated_at": "2026-12-03T00:45:33Z",
       "url": "https://github.com/sealhouse/ci/actions/runs/47005847508",
+      "jobs": [
+        "sync"
+      ],
       "steps": {
         "sync / Set up job": "success",
         "sync / Scripts": "success",
@@ -50,6 +78,9 @@
       "created_at": "2026-12-03T00:45:12Z",
       "updated_at": "2026-12-03T00:45:33Z",
       "url": "https://github.com/sealhouse/ci/actions/runs/47005851775",
+      "jobs": [
+        "update"
+      ],
       "steps": {
         "update / Set up job": "success",
         "update / Scripts": "success",
@@ -64,7 +95,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-03T01:01:14Z",
+    "at": "2026-12-03T01:30:19Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.51",
     "behind": [
       {

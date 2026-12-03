@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-03",
-  "last_collected_at": "2026-12-03T01:01:14Z",
-  "last_attempt_at": "2026-12-03T01:01:14Z",
+  "last_collected_at": "2026-12-03T01:30:19Z",
+  "last_attempt_at": "2026-12-03T01:30:19Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -249,13 +249,13 @@
       "date": "2026-12-03",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47007863193",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47011943930",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 0,
       "alphas": 0,
-      "prs": 0,
+      "prs": 2,
       "hands_off": 0,
       "runs": 2,
       "runs_failed": 0
@@ -882,16 +882,6 @@
       "to": "2026-12-01T16:14:54Z",
       "hours": 10,
       "run": "https://github.com/sealhouse/ci/actions/runs/46588992974"
-    },
-    {
-      "repo": "ci",
-      "workflow": "sealhouse-nightly",
-      "branch": "main",
-      "step": "watch / Pins",
-      "from": "2026-12-02T08:45:08Z",
-      "to": null,
-      "hours": null,
-      "run": "https://github.com/sealhouse/ci/actions/runs/46844209392"
     }
   ],
   "nightly": [
@@ -2474,7 +2464,7 @@
       "date": "2026-12-03",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 0.85
+      "age_hours": 1.33
     },
     {
       "date": "2026-12-03",
@@ -2498,7 +2488,7 @@
       "date": "2026-12-03",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 13.72
+      "age_hours": 14.2
     },
     {
       "date": "2026-12-03",
@@ -2528,7 +2518,7 @@
       "date": "2026-12-03",
       "repo": "timestamp-authority",
       "behind": 3,
-      "age_hours": 10.54
+      "age_hours": 11.02
     }
   ],
   "open_prs": [
