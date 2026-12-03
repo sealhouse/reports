@@ -8,10 +8,10 @@
     "to": "2026-12-04T00:00:00Z"
   },
   "run": {
-    "id": "47091629546",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47091629546",
+    "id": "47111188494",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47111188494",
     "ci": "96adde6edb7641facac34ec3a0c48060c40f5938",
-    "collected_at": "2026-12-03T11:01:02Z"
+    "collected_at": "2026-12-03T13:01:01Z"
   },
   "syncs": [
     {
@@ -845,6 +845,52 @@
         "watch / Record": "success",
         "watch / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 47108688084,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "96adde6edb7641facac34ec3a0c48060c40f5938",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T12:45:07Z",
+      "updated_at": "2026-12-03T12:45:32Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47108688084",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47108694413,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "96adde6edb7641facac34ec3a0c48060c40f5938",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T12:45:09Z",
+      "updated_at": "2026-12-03T12:45:30Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47108694413",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -1137,7 +1183,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-03T11:01:02Z",
+    "at": "2026-12-03T13:01:01Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53",
     "behind": [
       {
@@ -1152,8 +1198,8 @@
       },
       {
         "repo": "fulcio",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-03T12:28:44Z"
       },
       {
         "repo": "go-oidc",
