@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-03",
-  "last_collected_at": "2026-12-03T13:01:01Z",
-  "last_attempt_at": "2026-12-03T13:01:01Z",
+  "last_collected_at": "2026-12-03T18:01:13Z",
+  "last_attempt_at": "2026-12-03T18:01:13Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -249,7 +249,7 @@
       "date": "2026-12-03",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47111188494",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47168790127",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 5,
@@ -2555,19 +2555,19 @@
       "date": "2026-12-03",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 0.54
+      "age_hours": 5.54
     },
     {
       "date": "2026-12-03",
       "repo": "go-oidc",
-      "behind": 0,
-      "age_hours": null
+      "behind": 2,
+      "age_hours": 0.98
     },
     {
       "date": "2026-12-03",
       "repo": "go-tuf",
       "behind": 2,
-      "age_hours": 4.46
+      "age_hours": 9.46
     },
     {
       "date": "2026-12-03",
@@ -2578,8 +2578,8 @@
     {
       "date": "2026-12-03",
       "repo": "rekor-tiles",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.72
     },
     {
       "date": "2026-12-03",
@@ -2866,7 +2866,7 @@
           "label": "507",
           "title": "Support ML-DSA signing algorithms (#9)",
           "pr": {
-            "state": "open",
+            "state": "merged",
             "head": "7704c241dfcbead15b95ada0264348316c90a40c",
             "url": "https://github.com/coreos/go-oidc/pull/507",
             "number": 507,
@@ -3369,9 +3369,9 @@
       "condition": {
         "kind": "pr",
         "number": 507,
-        "state": "open",
+        "state": "merged",
         "url": "https://github.com/coreos/go-oidc/pull/507",
-        "released": null
+        "released": "v3.22.0"
       },
       "consumers": [
         {

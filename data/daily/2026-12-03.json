@@ -8,10 +8,10 @@
     "to": "2026-12-04T00:00:00Z"
   },
   "run": {
-    "id": "47111188494",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47111188494",
+    "id": "47168790127",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47168790127",
     "ci": "96adde6edb7641facac34ec3a0c48060c40f5938",
-    "collected_at": "2026-12-03T13:01:01Z"
+    "collected_at": "2026-12-03T18:01:13Z"
   },
   "syncs": [
     {
@@ -1183,7 +1183,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-03T13:01:01Z",
+    "at": "2026-12-03T18:01:13Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53",
     "behind": [
       {
@@ -1203,8 +1203,8 @@
       },
       {
         "repo": "go-oidc",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 2,
+        "oldest_at": "2026-12-03T17:02:19Z"
       },
       {
         "repo": "go-tuf",
@@ -1218,8 +1218,8 @@
       },
       {
         "repo": "rekor-tiles",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-03T17:17:52Z"
       },
       {
         "repo": "sigstore",
@@ -1493,7 +1493,7 @@
             "label": "507",
             "title": "Support ML-DSA signing algorithms (#9)",
             "pr": {
-              "state": "open",
+              "state": "merged",
               "head": "7704c241dfcbead15b95ada0264348316c90a40c",
               "url": "https://github.com/coreos/go-oidc/pull/507",
               "number": 507,
@@ -1996,9 +1996,9 @@
         "condition": {
           "kind": "pr",
           "number": 507,
-          "state": "open",
+          "state": "merged",
           "url": "https://github.com/coreos/go-oidc/pull/507",
-          "released": null
+          "released": "v3.22.0"
         },
         "consumers": [
           {
