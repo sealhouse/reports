@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-03",
-  "last_collected_at": "2026-12-03T07:01:27Z",
-  "last_attempt_at": "2026-12-03T07:01:27Z",
+  "last_collected_at": "2026-12-03T08:02:00Z",
+  "last_attempt_at": "2026-12-03T08:02:00Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -249,15 +249,15 @@
       "date": "2026-12-03",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47054383609",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47062629073",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 5,
       "images": 2,
-      "alphas": 0,
+      "alphas": 1,
       "prs": 7,
       "hands_off": 4,
-      "runs": 16,
+      "runs": 19,
       "runs_failed": 0
     }
   ],
@@ -677,6 +677,33 @@
             "sync_to_image": null,
             "image_to_bump": 1.03,
             "bump_to_alpha": 2.11
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.53",
+      "at": "2026-12-03T07:13:19Z",
+      "operator_commit": "d848f3e3b0ee6944defa8f05119e88420b8e890a",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "e8622426c4d60c730d32fb0b576ac5a20e5ae687",
+          "upstream": {
+            "count": 3,
+            "newest_at": "2026-12-02T14:30:01Z",
+            "oldest_at": "2026-12-02T14:29:03Z"
+          },
+          "synced_at": "2026-12-03T06:21:18Z",
+          "image_at": "2026-12-03T06:23:39Z",
+          "bump_at": "2026-12-03T06:43:31Z",
+          "hours": {
+            "newest_to_alpha": 16.72,
+            "oldest_to_alpha": 16.74,
+            "upstream_to_sync": 15.85,
+            "sync_to_image": 0.04,
+            "image_to_bump": 0.33,
+            "bump_to_alpha": 0.5
           }
         }
       ]
@@ -3437,5 +3464,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.51"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53"
 }
