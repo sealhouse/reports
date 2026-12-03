@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-03",
-  "last_collected_at": "2026-12-03T22:01:11Z",
-  "last_attempt_at": "2026-12-03T22:01:11Z",
+  "last_collected_at": "2026-12-03T23:01:24Z",
+  "last_attempt_at": "2026-12-03T23:01:24Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -249,7 +249,7 @@
       "date": "2026-12-03",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47212683419",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47223143060",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 5,
@@ -2543,7 +2543,7 @@
       "date": "2026-12-03",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 0.92
+      "age_hours": 1.92
     },
     {
       "date": "2026-12-03",
@@ -2554,32 +2554,32 @@
     {
       "date": "2026-12-03",
       "repo": "fulcio",
-      "behind": 1,
-      "age_hours": 9.54
+      "behind": 2,
+      "age_hours": 10.54
     },
     {
       "date": "2026-12-03",
       "repo": "go-oidc",
       "behind": 2,
-      "age_hours": 4.98
+      "age_hours": 5.98
     },
     {
       "date": "2026-12-03",
       "repo": "go-tuf",
       "behind": 2,
-      "age_hours": 13.46
+      "age_hours": 14.47
     },
     {
       "date": "2026-12-03",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 1.44
+      "age_hours": 2.44
     },
     {
       "date": "2026-12-03",
       "repo": "rekor-tiles",
       "behind": 2,
-      "age_hours": 4.72
+      "age_hours": 5.73
     },
     {
       "date": "2026-12-03",
