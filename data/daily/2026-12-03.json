@@ -8,10 +8,10 @@
     "to": "2026-12-04T00:00:00Z"
   },
   "run": {
-    "id": "47011943930",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47011943930",
+    "id": "47016158191",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47016158191",
     "ci": "1e588d0625d9ea204a122fc421e2886e0d6d5b4e",
-    "collected_at": "2026-12-03T01:30:19Z"
+    "collected_at": "2026-12-03T02:01:15Z"
   },
   "syncs": [],
   "images": [],
@@ -95,7 +95,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-03T01:30:19Z",
+    "at": "2026-12-03T02:01:15Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.51",
     "behind": [
       {
@@ -1108,6 +1108,14 @@
       }
     ],
     "open_prs": [
+      {
+        "repo": "ci",
+        "pr": 58,
+        "title": "Count a skipped matrix job as each of its versions, and show a failur…",
+        "author": "knrc",
+        "opened_at": "2026-12-03T02:00:54Z",
+        "kind": "other"
+      },
       {
         "repo": "secure-sign-pqc-operator",
         "pr": 51,
