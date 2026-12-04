@@ -8,10 +8,10 @@
     "to": "2026-12-05T00:00:00Z"
   },
   "run": {
-    "id": "47359937614",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47359937614",
+    "id": "47403649245",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47403649245",
     "ci": "c240e6f65114b40923fe3b46af90f0390b6a29aa",
-    "collected_at": "2026-12-04T15:01:27Z"
+    "collected_at": "2026-12-04T19:01:27Z"
   },
   "syncs": [
     {
@@ -1080,6 +1080,52 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 47401031154,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c240e6f65114b40923fe3b46af90f0390b6a29aa",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T18:45:07Z",
+      "updated_at": "2026-12-04T18:45:28Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47401031154",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47401036535,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c240e6f65114b40923fe3b46af90f0390b6a29aa",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T18:45:08Z",
+      "updated_at": "2026-12-04T18:45:34Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47401036535",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -1329,13 +1375,13 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-04T15:01:27Z",
+    "at": "2026-12-04T19:01:27Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53",
     "behind": [
       {
         "repo": "cosign",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-04T18:06:31Z"
       },
       {
         "repo": "dex",
