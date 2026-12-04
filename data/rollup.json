@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-04",
-  "last_collected_at": "2026-12-04T10:00:58Z",
-  "last_attempt_at": "2026-12-04T10:00:58Z",
+  "last_collected_at": "2026-12-04T11:01:34Z",
+  "last_attempt_at": "2026-12-04T11:01:34Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -264,7 +264,7 @@
       "date": "2026-12-04",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47311765174",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47321141179",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 7,
@@ -272,7 +272,7 @@
       "alphas": 0,
       "prs": 4,
       "hands_off": 4,
-      "runs": 18,
+      "runs": 19,
       "runs_failed": 1
     }
   ],
@@ -1650,43 +1650,43 @@
   ],
   "pins": [
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.27.4",
       "pinned_built": "2026-12-02T02:32:04Z",
       "latest": "1.27.4",
-      "latest_built": "2026-12-03T07:27:35Z",
+      "latest_built": "2026-12-04T05:20:27Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
       "pinned": "2.43",
       "pinned_built": "2026-11-28T07:44:35Z",
       "latest": "2.43",
-      "latest_built": "2026-12-02T10:14:54Z",
+      "latest_built": "2026-12-04T05:03:02Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.30.8",
       "pinned_built": "2026-11-27T19:34:36Z",
       "latest": "1.30.8",
-      "latest_built": "2026-12-03T06:34:41Z",
+      "latest_built": "2026-12-04T06:00:06Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -1698,7 +1698,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -1710,7 +1710,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -1722,7 +1722,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -1734,7 +1734,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-03T10:15:35Z",
+      "date": "2026-12-04T10:15:39Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -2669,7 +2669,7 @@
       "date": "2026-12-04",
       "repo": "go-oidc",
       "behind": 2,
-      "age_hours": 16.98
+      "age_hours": 17.99
     },
     {
       "date": "2026-12-04",
@@ -2687,7 +2687,7 @@
       "date": "2026-12-04",
       "repo": "rekor-tiles",
       "behind": 2,
-      "age_hours": 16.72
+      "age_hours": 17.73
     },
     {
       "date": "2026-12-04",

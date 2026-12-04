@@ -8,10 +8,10 @@
     "to": "2026-12-05T00:00:00Z"
   },
   "run": {
-    "id": "47311765174",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47311765174",
+    "id": "47321141179",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47321141179",
     "ci": "96adde6edb7641facac34ec3a0c48060c40f5938",
-    "collected_at": "2026-12-04T10:00:58Z"
+    "collected_at": "2026-12-04T11:01:34Z"
   },
   "syncs": [
     {
@@ -599,11 +599,52 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "d848f3e3b0ee6944defa8f05119e88420b8e890a",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-04T09:45:11Z",
-      "updated_at": "2026-12-04T09:45:16Z",
-      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47309448083"
+      "updated_at": "2026-12-04T10:07:11Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47309448083",
+      "jobs": [
+        "resilience"
+      ],
+      "steps": {
+        "resilience / Set up job": "success",
+        "resilience / Initialize containers": "success",
+        "resilience / Checkout": "success",
+        "resilience / Tree before": "success",
+        "resilience / Toolchain": "success",
+        "resilience / Tools": "success",
+        "resilience / Resilience scenarios": "success",
+        "resilience / Generated and formatted files unchanged": "success",
+        "resilience / Stop containers": "success",
+        "resilience / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-watch",
+      "id": 47314145658,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "96adde6edb7641facac34ec3a0c48060c40f5938",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T10:15:10Z",
+      "updated_at": "2026-12-04T10:15:51Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47314145658",
+      "jobs": [
+        "watch"
+      ],
+      "steps": {
+        "watch / Set up job": "success",
+        "watch / Scripts": "success",
+        "watch / Toolchain": "success",
+        "watch / Go findings": "success",
+        "watch / Pins": "success",
+        "watch / PRs": "success",
+        "watch / Record": "success",
+        "watch / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -754,9 +795,106 @@
       "due": ""
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "2026-12-02T02:32:04Z",
+      "latest": "1.27.4",
+      "latest_built": "2026-12-04T05:20:27Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-11-28T07:44:35Z",
+      "latest": "2.43",
+      "latest_built": "2026-12-04T05:03:02Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.8",
+      "pinned_built": "2026-11-27T19:34:36Z",
+      "latest": "1.30.8",
+      "latest_built": "2026-12-04T06:00:06Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-04T10:15:39Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.4",
+      "pinned_built": "",
+      "latest": "1.27.4",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    }
+  ],
   "snapshot": {
-    "at": "2026-12-04T10:00:58Z",
+    "at": "2026-12-04T11:01:34Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53",
     "behind": [
       {
