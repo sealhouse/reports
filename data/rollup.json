@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-04",
-  "last_collected_at": "2026-12-04T21:01:51Z",
-  "last_attempt_at": "2026-12-04T21:01:51Z",
+  "last_collected_at": "2026-12-04T22:02:02Z",
+  "last_attempt_at": "2026-12-04T22:02:02Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -264,15 +264,15 @@
       "date": "2026-12-04",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47424217442",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47433979644",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 11,
       "images": 9,
-      "alphas": 1,
-      "prs": 22,
-      "hands_off": 17,
-      "runs": 64,
+      "alphas": 3,
+      "prs": 24,
+      "hands_off": 19,
+      "runs": 72,
       "runs_failed": 1
     }
   ],
@@ -728,6 +728,35 @@
       "at": "2026-12-04T20:55:32Z",
       "operator_commit": "0d802f146f076ca6d7af9c2a1b3678babbdc7f00",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.55",
+      "at": "2026-12-04T21:23:33Z",
+      "operator_commit": "5d9a3082af784630e864f4af63c1a8ad6c887eea",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.56",
+      "at": "2026-12-04T21:53:39Z",
+      "operator_commit": "7f3a6aa77f7b027d45406efb27c74256cd32a0f2",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "a95b5b087c0e213b9f2f9b319fb37bbe3a3b0325",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-04T20:35:21Z",
+          "bump_at": "2026-12-04T21:16:47Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.69,
+            "bump_to_alpha": 0.61
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -2657,7 +2686,7 @@
       "date": "2026-12-04",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 2.92
+      "age_hours": 3.93
     },
     {
       "date": "2026-12-04",
@@ -2669,7 +2698,7 @@
       "date": "2026-12-04",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 1.98
+      "age_hours": 2.98
     },
     {
       "date": "2026-12-04",
@@ -2693,7 +2722,7 @@
       "date": "2026-12-04",
       "repo": "rekor-tiles",
       "behind": 3,
-      "age_hours": 1.48
+      "age_hours": 2.48
     },
     {
       "date": "2026-12-04",
@@ -2722,22 +2751,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 63,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main a95b5b087c0e",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T20:36:04Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 64,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main ad1c291f94ad",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T20:36:05Z",
-      "kind": "bump"
     }
   ],
   "carries": [
@@ -3549,5 +3562,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.54"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.56"
 }
