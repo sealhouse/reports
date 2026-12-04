@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-04",
-  "last_collected_at": "2026-12-04T22:02:02Z",
-  "last_attempt_at": "2026-12-04T22:02:02Z",
+  "last_collected_at": "2026-12-04T23:02:10Z",
+  "last_attempt_at": "2026-12-04T23:02:10Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -264,15 +264,15 @@
       "date": "2026-12-04",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47433979644",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47443045984",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 11,
-      "images": 9,
-      "alphas": 3,
-      "prs": 24,
-      "hands_off": 19,
-      "runs": 72,
+      "images": 12,
+      "alphas": 4,
+      "prs": 32,
+      "hands_off": 26,
+      "runs": 90,
       "runs_failed": 1
     }
   ],
@@ -754,6 +754,33 @@
             "sync_to_image": null,
             "image_to_bump": 0.69,
             "bump_to_alpha": 0.61
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.57",
+      "at": "2026-12-04T22:22:41Z",
+      "operator_commit": "479ea1d8476fd85fce7a69db72618984e921e575",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "ad1c291f94adc95e3856d5403d3a3df2f51e8d1c",
+          "upstream": {
+            "count": 2,
+            "newest_at": "2026-12-03T20:55:40Z",
+            "oldest_at": "2026-12-03T17:17:52Z"
+          },
+          "synced_at": "2026-12-04T14:43:17Z",
+          "image_at": "2026-12-04T20:35:24Z",
+          "bump_at": "2026-12-04T21:34:57Z",
+          "hours": {
+            "newest_to_alpha": 25.45,
+            "oldest_to_alpha": 29.08,
+            "upstream_to_sync": 17.79,
+            "sync_to_image": 5.87,
+            "image_to_bump": 0.99,
+            "bump_to_alpha": 0.8
           }
         }
       ]
@@ -2686,7 +2713,7 @@
       "date": "2026-12-04",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 3.93
+      "age_hours": 4.93
     },
     {
       "date": "2026-12-04",
@@ -2698,7 +2725,7 @@
       "date": "2026-12-04",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 2.98
+      "age_hours": 3.98
     },
     {
       "date": "2026-12-04",
@@ -2722,7 +2749,7 @@
       "date": "2026-12-04",
       "repo": "rekor-tiles",
       "behind": 3,
-      "age_hours": 2.48
+      "age_hours": 3.48
     },
     {
       "date": "2026-12-04",
@@ -2745,12 +2772,52 @@
   ],
   "open_prs": [
     {
+      "repo": "go-tuf",
+      "pr": 37,
+      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T22:53:44Z",
+      "kind": "replaces"
+    },
+    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 65,
+      "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T22:55:18Z",
+      "kind": "replaces"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 66,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 7ad1e9981d47",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T23:00:28Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "sigstore",
+      "pr": 36,
+      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T22:54:35Z",
+      "kind": "replaces"
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 38,
+      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T22:55:01Z",
+      "kind": "replaces"
     }
   ],
   "carries": [
@@ -2811,6 +2878,13 @@
           "at": "2026-12-04T20:34:01Z",
           "label": "drop",
           "title": "Pin ci 23b93d154060",
+          "pr": null
+        },
+        {
+          "sha": "ce529493cf8b3591c543505c0ddb3ad89a333429",
+          "at": "2026-12-04T22:59:58Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
         }
       ]
@@ -2873,6 +2947,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "6a3240abb76d7272c6d95e86dad2ed8eebc1c77b",
+          "at": "2026-12-04T22:57:05Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -2934,6 +3015,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "c7fcd4833ab4eeeb7ab140e828b260eb34dc03f2",
+          "at": "2026-12-04T22:57:13Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -2973,6 +3061,13 @@
           "at": "2026-12-04T20:30:09Z",
           "label": "drop",
           "title": "Pin ci 23b93d154060",
+          "pr": null
+        },
+        {
+          "sha": "0bf509629f51f5129ebb34566549f5f6ece44431",
+          "at": "2026-12-04T22:54:36Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
         }
       ]
@@ -3061,6 +3156,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "900cd4b354dfea809b4eecd49cf04c64f6d4ec98",
+          "at": "2026-12-04T22:54:45Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -3130,6 +3232,13 @@
           "at": "2026-12-04T20:33:11Z",
           "label": "drop",
           "title": "Pin ci 23b93d154060",
+          "pr": null
+        },
+        {
+          "sha": "7ad1e9981d4710a0f571ace1d1e6439a98431b02",
+          "at": "2026-12-04T22:57:55Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
         }
       ]
@@ -3358,6 +3467,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "c10c673cd00147da48b6027849ff17222187d2b8",
+          "at": "2026-12-04T22:57:30Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -3421,51 +3537,49 @@
       "module": "github.com/coreos/go-oidc/v3",
       "fork_module": "github.com/sealhouse/go-oidc/v3",
       "version": "v3.21.1-rhtas.1",
-      "drop": "upstream-pr=507",
+      "drop": "promote=v3.22.0",
       "reason": "ML-DSA signed OIDC tokens (go-oidc#507)",
       "condition": {
-        "kind": "pr",
-        "number": 507,
-        "state": "merged",
-        "url": "https://github.com/coreos/go-oidc/pull/507",
-        "released": "v3.22.0"
+        "kind": "promote",
+        "want": "v3.22.0",
+        "released": null
       },
       "consumers": [
         {
           "repo": "cosign",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
         {
           "repo": "dex",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
               "path": "examples/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             },
             {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
         {
           "repo": "fulcio",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
@@ -3482,12 +3596,12 @@
         },
         {
           "repo": "rekor-tiles",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
@@ -3534,17 +3648,12 @@
         },
         {
           "repo": "sigstore-go",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
-              "path": "examples/oci-image-verification/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
@@ -3562,5 +3671,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.56"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.57"
 }
