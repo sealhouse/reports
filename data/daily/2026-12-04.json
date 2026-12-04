@@ -8,10 +8,10 @@
     "to": "2026-12-05T00:00:00Z"
   },
   "run": {
-    "id": "47403649245",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47403649245",
+    "id": "47414067705",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47414067705",
     "ci": "c240e6f65114b40923fe3b46af90f0390b6a29aa",
-    "collected_at": "2026-12-04T19:01:27Z"
+    "collected_at": "2026-12-04T20:01:16Z"
   },
   "syncs": [
     {
@@ -1375,7 +1375,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-04T19:01:27Z",
+    "at": "2026-12-04T20:01:16Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.53",
     "behind": [
       {
@@ -1390,8 +1390,8 @@
       },
       {
         "repo": "fulcio",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-04T19:03:05Z"
       },
       {
         "repo": "go-oidc",
@@ -1410,8 +1410,8 @@
       },
       {
         "repo": "rekor-tiles",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 3,
+        "oldest_at": "2026-12-04T19:33:18Z"
       },
       {
         "repo": "sigstore",
@@ -2169,6 +2169,14 @@
       }
     ],
     "open_prs": [
+      {
+        "repo": "ci",
+        "pr": 61,
+        "title": "Promote a replaces.lock line to its upstream release",
+        "author": "knrc",
+        "opened_at": "2026-12-04T19:58:35Z",
+        "kind": "other"
+      },
       {
         "repo": "secure-sign-pqc-operator",
         "pr": 51,

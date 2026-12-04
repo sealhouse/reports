@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-04",
-  "last_collected_at": "2026-12-04T19:01:27Z",
-  "last_attempt_at": "2026-12-04T19:01:27Z",
+  "last_collected_at": "2026-12-04T20:01:16Z",
+  "last_attempt_at": "2026-12-04T20:01:16Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -264,7 +264,7 @@
       "date": "2026-12-04",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47403649245",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47414067705",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 11,
@@ -2651,7 +2651,7 @@
       "date": "2026-12-04",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 0.92
+      "age_hours": 1.91
     },
     {
       "date": "2026-12-04",
@@ -2662,8 +2662,8 @@
     {
       "date": "2026-12-04",
       "repo": "fulcio",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.97
     },
     {
       "date": "2026-12-04",
@@ -2686,8 +2686,8 @@
     {
       "date": "2026-12-04",
       "repo": "rekor-tiles",
-      "behind": 0,
-      "age_hours": null
+      "behind": 3,
+      "age_hours": 0.47
     },
     {
       "date": "2026-12-04",
@@ -2709,6 +2709,14 @@
     }
   ],
   "open_prs": [
+    {
+      "repo": "ci",
+      "pr": 61,
+      "title": "Promote a replaces.lock line to its upstream release",
+      "author": "knrc",
+      "opened_at": "2026-12-04T19:58:35Z",
+      "kind": "other"
+    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
