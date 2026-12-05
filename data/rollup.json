@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T01:01:03Z",
-  "last_attempt_at": "2026-12-05T01:01:03Z",
+  "last_collected_at": "2026-12-05T02:01:29Z",
+  "last_attempt_at": "2026-12-05T02:01:29Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47458380059",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47464838991",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
-      "images": 5,
-      "alphas": 0,
-      "prs": 12,
-      "hands_off": 11,
-      "runs": 29,
+      "images": 6,
+      "alphas": 2,
+      "prs": 17,
+      "hands_off": 13,
+      "runs": 42,
       "runs_failed": 0
     }
   ],
@@ -819,6 +819,35 @@
             "sync_to_image": null,
             "image_to_bump": 0.33,
             "bump_to_alpha": 0.49
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.59",
+      "at": "2026-12-05T01:08:10Z",
+      "operator_commit": "f449b3d63d95a8c1815795064653971e34031c49",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.60",
+      "at": "2026-12-05T01:37:56Z",
+      "operator_commit": "64f6af17c755e190ea804f543f20ebbca95941e4",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "97766e478362508496fb3bbffd8c5be3da375586",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-05T00:24:58Z",
+          "bump_at": "2026-12-05T01:04:30Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.66,
+            "bump_to_alpha": 0.56
           }
         }
       ]
@@ -2811,7 +2840,7 @@
       "date": "2026-12-05",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 6.91
+      "age_hours": 7.92
     },
     {
       "date": "2026-12-05",
@@ -2823,7 +2852,7 @@
       "date": "2026-12-05",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 5.97
+      "age_hours": 6.97
     },
     {
       "date": "2026-12-05",
@@ -2847,7 +2876,7 @@
       "date": "2026-12-05",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 5.46
+      "age_hours": 6.47
     },
     {
       "date": "2026-12-05",
@@ -2870,14 +2899,6 @@
   ],
   "open_prs": [
     {
-      "repo": "go-tuf",
-      "pr": 37,
-      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T22:53:44Z",
-      "kind": "replaces"
-    },
-    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
@@ -2895,35 +2916,11 @@
     },
     {
       "repo": "secure-sign-pqc-operator",
-      "pr": 68,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 97766e478362",
+      "pr": 70,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 7be2902e6505",
       "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-05T00:25:42Z",
+      "opened_at": "2026-12-05T01:53:18Z",
       "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 69,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main ffbd13f8d1ea",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-05T00:25:54Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "sigstore",
-      "pr": 36,
-      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T22:54:35Z",
-      "kind": "replaces"
-    },
-    {
-      "repo": "timestamp-authority",
-      "pr": 38,
-      "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T22:55:01Z",
-      "kind": "replaces"
     }
   ],
   "carries": [
@@ -3257,6 +3254,13 @@
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
           "pr": null
+        },
+        {
+          "sha": "522ba1144421025ac42de9e6ba6aa14e412b11a3",
+          "at": "2026-12-05T01:49:27Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -3519,6 +3523,13 @@
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
           "pr": null
+        },
+        {
+          "sha": "f02ef6bc39c9b9faa95ab2535b6316c980d7365d",
+          "at": "2026-12-05T01:52:24Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     },
@@ -3704,6 +3715,13 @@
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
           "pr": null
+        },
+        {
+          "sha": "7be2902e6505c2ca57bd54acd4e4cf0b28060fe3",
+          "at": "2026-12-05T01:50:01Z",
+          "label": "drop",
+          "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
         }
       ]
     }
@@ -3760,17 +3778,6 @@
           ]
         },
         {
-          "repo": "go-tuf",
-          "state": "applied",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            }
-          ]
-        },
-        {
           "repo": "rekor-tiles",
           "state": "missing",
           "files": [
@@ -3783,42 +3790,12 @@
         },
         {
           "repo": "sigstore",
-          "state": "applied",
+          "state": "missing",
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "pkg/signature/kms/aws/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "pkg/signature/kms/azure/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "pkg/signature/kms/gcp/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "pkg/signature/kms/hashivault/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "test/cliplugin/localkms/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            },
-            {
-              "path": "test/fuzz/go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
+              "replaced": null,
+              "state": "missing"
             }
           ]
         },
@@ -3832,20 +3809,9 @@
               "state": "missing"
             }
           ]
-        },
-        {
-          "repo": "timestamp-authority",
-          "state": "applied",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": "github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1",
-              "state": "applied"
-            }
-          ]
         }
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.58"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.60"
 }
