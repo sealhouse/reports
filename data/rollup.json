@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T13:01:21Z",
-  "last_attempt_at": "2026-12-05T13:01:21Z",
+  "last_collected_at": "2026-12-05T15:02:18Z",
+  "last_attempt_at": "2026-12-05T15:02:18Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47522596520",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47533646505",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 6,
       "images": 9,
       "alphas": 6,
-      "prs": 23,
+      "prs": 24,
       "hands_off": 17,
-      "runs": 76,
+      "runs": 77,
       "runs_failed": 0
     }
   ],
@@ -2998,14 +2998,6 @@
   ],
   "open_prs": [
     {
-      "repo": "ci",
-      "pr": 64,
-      "title": "replaces.lock: drop github.com/coreos/go-oidc/v3, its consumers take upstream v3.22.0",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-05T07:31:39Z",
-      "kind": "other"
-    },
-    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
@@ -3015,11 +3007,11 @@
     },
     {
       "repo": "secure-sign-pqc-operator",
-      "pr": 72,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 72a6af7d40bf",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-05T06:23:40Z",
-      "kind": "bump"
+      "pr": 73,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 72a6af7d40bf, w…",
+      "author": "knrc",
+      "opened_at": "2026-12-05T14:47:16Z",
+      "kind": "other"
     }
   ],
   "carries": [
@@ -3783,92 +3775,6 @@
       ]
     }
   ],
-  "replaces": [
-    {
-      "module": "github.com/coreos/go-oidc/v3",
-      "fork_module": "github.com/sealhouse/go-oidc/v3",
-      "version": "v3.21.1-rhtas.1",
-      "drop": "promote=v3.22.0",
-      "reason": "ML-DSA signed OIDC tokens (go-oidc#507)",
-      "condition": {
-        "kind": "promote",
-        "want": "v3.22.0",
-        "released": null
-      },
-      "consumers": [
-        {
-          "repo": "cosign",
-          "state": "missing",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        },
-        {
-          "repo": "dex",
-          "state": "missing",
-          "files": [
-            {
-              "path": "examples/go.mod",
-              "replaced": null,
-              "state": "missing"
-            },
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        },
-        {
-          "repo": "fulcio",
-          "state": "missing",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        },
-        {
-          "repo": "rekor-tiles",
-          "state": "missing",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        },
-        {
-          "repo": "sigstore",
-          "state": "missing",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        },
-        {
-          "repo": "sigstore-go",
-          "state": "missing",
-          "files": [
-            {
-              "path": "go.mod",
-              "replaced": null,
-              "state": "missing"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "replaces": [],
   "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.64"
 }
