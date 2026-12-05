@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T15:02:18Z",
-  "last_attempt_at": "2026-12-05T15:02:18Z",
+  "last_collected_at": "2026-12-05T17:01:50Z",
+  "last_attempt_at": "2026-12-05T17:01:50Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47533646505",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47545231939",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 6,
       "images": 9,
-      "alphas": 6,
-      "prs": 24,
+      "alphas": 7,
+      "prs": 25,
       "hands_off": 17,
-      "runs": 77,
+      "runs": 80,
       "runs_failed": 0
     }
   ],
@@ -909,6 +909,33 @@
       "at": "2026-12-05T04:10:30Z",
       "operator_commit": "57016a29a660e64971cc1bdd41d5f1d224f5c539",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.65",
+      "at": "2026-12-05T16:35:58Z",
+      "operator_commit": "7affd8790387ac8aedc964f89c0db918ffdde06a",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "72a6af7d40bf2a2b3d3fc7224fb7d76a7dff1eee",
+          "upstream": {
+            "count": 4,
+            "newest_at": "2026-12-04T23:11:27Z",
+            "oldest_at": "2026-12-04T19:33:18Z"
+          },
+          "synced_at": "2026-12-05T06:20:50Z",
+          "image_at": "2026-12-05T06:23:10Z",
+          "bump_at": "2026-12-05T16:04:05Z",
+          "hours": {
+            "newest_to_alpha": 17.41,
+            "oldest_to_alpha": 21.04,
+            "upstream_to_sync": 7.16,
+            "sync_to_image": 0.04,
+            "image_to_bump": 9.68,
+            "bump_to_alpha": 0.53
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -3004,14 +3031,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 73,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 72a6af7d40bf, w…",
-      "author": "knrc",
-      "opened_at": "2026-12-05T14:47:16Z",
-      "kind": "other"
     }
   ],
   "carries": [
@@ -3776,5 +3795,5 @@
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.64"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65"
 }
