@@ -2,16 +2,16 @@
   "schema": 1,
   "date": "2026-12-04",
   "status": "ok",
-  "partial": true,
+  "partial": false,
   "window": {
     "from": "2026-12-04T00:00:00Z",
     "to": "2026-12-05T00:00:00Z"
   },
   "run": {
-    "id": "47443045984",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47443045984",
+    "id": "47451090711",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47451090711",
     "ci": "c65c5775825d8c11d56286e117cf8535456d9829",
-    "collected_at": "2026-12-04T23:02:10Z"
+    "collected_at": "2026-12-05T00:01:49Z"
   },
   "syncs": [
     {
@@ -219,6 +219,16 @@
       "digest": "sha256:9df465ef3ebd8f9cba213670d856103c11cb96ab942beb82edc84961b960a08f",
       "at": "2026-12-04T23:00:02Z",
       "run": "https://github.com/sealhouse/dex/actions/runs/47442645447"
+    },
+    {
+      "repo": "cosign",
+      "commit": "ce529493cf8b3591c543505c0ddb3ad89a333429",
+      "branch": "rhtas/main",
+      "image": "cosign",
+      "pushed": true,
+      "digest": "sha256:d4991295964b94057ae93bbbdb95ea868249005c74f7382db5c3bda33ead56e3",
+      "at": "2026-12-04T23:04:06Z",
+      "run": "https://github.com/sealhouse/cosign/actions/runs/47443029736"
     }
   ],
   "prs": [
@@ -583,6 +593,18 @@
       "hands_off": true
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 66,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 7ad1e9981d47",
+      "kind": "bump",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-04T23:00:28Z",
+      "closed_at": "2026-12-04T23:19:28Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "sigstore",
       "pr": 35,
       "title": "UPSTREAM: <drop>: Pin ci 23b93d154060",
@@ -675,6 +697,21 @@
           "synced_at": "2026-12-04T14:43:17Z",
           "image_at": "2026-12-04T20:35:24Z",
           "bump_at": "2026-12-04T21:34:57Z"
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.58",
+      "at": "2026-12-04T23:48:43Z",
+      "operator_commit": "929b51ad96e15f56e6db528cf8123dcdb73b9fc4",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "7ad1e9981d4710a0f571ace1d1e6439a98431b02",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-04T22:59:41Z",
+          "bump_at": "2026-12-04T23:19:26Z"
         }
       ]
     }
@@ -2909,11 +2946,148 @@
       "event": "push",
       "branch": "rhtas/main",
       "sha": "ce529493cf8b3591c543505c0ddb3ad89a333429",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-04T23:00:02Z",
-      "updated_at": "2026-12-04T23:00:05Z",
-      "url": "https://github.com/sealhouse/cosign/actions/runs/47443029736"
+      "updated_at": "2026-12-04T23:04:06Z",
+      "url": "https://github.com/sealhouse/cosign/actions/runs/47443029736",
+      "jobs": [
+        "merge / merge"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump",
+      "id": 47443621024,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c65c5775825d8c11d56286e117cf8535456d9829",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:04:02Z",
+      "updated_at": "2026-12-04T23:04:32Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47443621024",
+      "jobs": [
+        "bump"
+      ],
+      "steps": {
+        "bump / Set up job": "success",
+        "bump / Scripts": "success",
+        "bump / Toolchain": "success",
+        "bump / Bump": "success",
+        "bump / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47445731021,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c65c5775825d8c11d56286e117cf8535456d9829",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:19:01Z",
+      "updated_at": "2026-12-04T23:19:34Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47445731021",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 47445798664,
+      "event": "push",
+      "branch": "main",
+      "sha": "929b51ad96e15f56e6db528cf8123dcdb73b9fc4",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:19:31Z",
+      "updated_at": "2026-12-04T23:48:29Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47445798664",
+      "jobs": [
+        "merge / merge"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 47449631465,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c65c5775825d8c11d56286e117cf8535456d9829",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:48:24Z",
+      "updated_at": "2026-12-04T23:48:48Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47449631465",
+      "jobs": [
+        "catalog"
+      ],
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47449634888,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "c65c5775825d8c11d56286e117cf8535456d9829",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:48:26Z",
+      "updated_at": "2026-12-04T23:48:51Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47449634888",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -3163,8 +3337,8 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-04T23:02:10Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.57",
+    "at": "2026-12-05T00:01:49Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.58",
     "behind": [
       {
         "repo": "cosign",
@@ -3198,7 +3372,7 @@
       },
       {
         "repo": "rekor-tiles",
-        "behind": 3,
+        "behind": 4,
         "oldest_at": "2026-12-04T19:33:18Z"
       },
       {
@@ -4092,14 +4266,6 @@
         "author": "sealhouse-bot[bot]",
         "opened_at": "2026-12-04T22:55:18Z",
         "kind": "replaces"
-      },
-      {
-        "repo": "secure-sign-pqc-operator",
-        "pr": 66,
-        "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 7ad1e9981d47",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-04T23:00:28Z",
-        "kind": "bump"
       },
       {
         "repo": "sigstore",
