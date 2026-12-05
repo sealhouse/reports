@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T02:01:29Z",
-  "last_attempt_at": "2026-12-05T02:01:29Z",
+  "last_collected_at": "2026-12-05T03:01:35Z",
+  "last_attempt_at": "2026-12-05T03:01:35Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47464838991",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47470749067",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 6,
-      "alphas": 2,
-      "prs": 17,
-      "hands_off": 13,
-      "runs": 42,
+      "alphas": 4,
+      "prs": 19,
+      "hands_off": 14,
+      "runs": 50,
       "runs_failed": 0
     }
   ],
@@ -848,6 +848,52 @@
             "sync_to_image": null,
             "image_to_bump": 0.66,
             "bump_to_alpha": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.61",
+      "at": "2026-12-05T02:06:50Z",
+      "operator_commit": "1b2f847a73c9d8fe6efd0b2a4c4e3e1f9e6b56a9",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "ffbd13f8d1ea879322f3505b3b0fb1d3bbe951be",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-05T00:25:13Z",
+          "bump_at": "2026-12-05T01:23:20Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.97,
+            "bump_to_alpha": 0.73
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.62",
+      "at": "2026-12-05T02:37:29Z",
+      "operator_commit": "30b2fea622d450fb45c2297fd24afb757976e122",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "7be2902e6505c2ca57bd54acd4e4cf0b28060fe3",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-05T01:52:42Z",
+          "bump_at": "2026-12-05T02:09:55Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.29,
+            "bump_to_alpha": 0.46
           }
         }
       ]
@@ -2840,7 +2886,7 @@
       "date": "2026-12-05",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 7.92
+      "age_hours": 8.92
     },
     {
       "date": "2026-12-05",
@@ -2852,7 +2898,7 @@
       "date": "2026-12-05",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 6.97
+      "age_hours": 7.98
     },
     {
       "date": "2026-12-05",
@@ -2876,7 +2922,7 @@
       "date": "2026-12-05",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 6.47
+      "age_hours": 7.47
     },
     {
       "date": "2026-12-05",
@@ -2905,22 +2951,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 65,
-      "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-04T22:55:18Z",
-      "kind": "replaces"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 70,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 7be2902e6505",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-05T01:53:18Z",
-      "kind": "bump"
     }
   ],
   "carries": [
@@ -3813,5 +3843,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.60"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.62"
 }
