@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T00:02:15Z",
-  "last_attempt_at": "2026-12-05T00:02:15Z",
+  "last_collected_at": "2026-12-05T01:01:03Z",
+  "last_attempt_at": "2026-12-05T01:01:03Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47451090711",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47458380059",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
-      "images": 0,
+      "images": 5,
       "alphas": 0,
-      "prs": 0,
-      "hands_off": 0,
-      "runs": 0,
+      "prs": 12,
+      "hands_off": 11,
+      "runs": 29,
       "runs_failed": 0
     }
   ],
@@ -2811,7 +2811,7 @@
       "date": "2026-12-05",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 5.93
+      "age_hours": 6.91
     },
     {
       "date": "2026-12-05",
@@ -2823,7 +2823,7 @@
       "date": "2026-12-05",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 4.99
+      "age_hours": 5.97
     },
     {
       "date": "2026-12-05",
@@ -2847,7 +2847,7 @@
       "date": "2026-12-05",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 4.48
+      "age_hours": 5.46
     },
     {
       "date": "2026-12-05",
@@ -2892,6 +2892,22 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-04T22:55:18Z",
       "kind": "replaces"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 68,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 97766e478362",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-05T00:25:42Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 69,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main ffbd13f8d1ea",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-05T00:25:54Z",
+      "kind": "bump"
     },
     {
       "repo": "sigstore",
@@ -2976,6 +2992,13 @@
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
+        },
+        {
+          "sha": "331a3671261679ff8799740e2ff270b5d1d8c65f",
+          "at": "2026-12-05T00:25:46Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
+          "pr": null
         }
       ]
     },
@@ -3043,6 +3066,13 @@
           "at": "2026-12-04T22:57:05Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
+        },
+        {
+          "sha": "257da3f93619ba36b3ee54aa4b01cb76719cebf2",
+          "at": "2026-12-05T00:22:44Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
           "pr": null
         }
       ]
@@ -3112,6 +3142,13 @@
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
+        },
+        {
+          "sha": "702810815e5aa97d4e364437419e5aa74a8ad529",
+          "at": "2026-12-05T00:21:53Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
+          "pr": null
         }
       ]
     },
@@ -3158,6 +3195,13 @@
           "at": "2026-12-04T22:54:36Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
+        },
+        {
+          "sha": "20137154730e2be3c9c24dda02ebf66de7f01ec0",
+          "at": "2026-12-05T00:19:43Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
           "pr": null
         }
       ]
@@ -3206,6 +3250,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "8c908a008b14f58e04752d0c4122676930105b74",
+          "at": "2026-12-05T00:22:04Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
+          "pr": null
         }
       ]
     },
@@ -3252,6 +3303,13 @@
           "at": "2026-12-04T22:54:45Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
+        },
+        {
+          "sha": "db501186fd4fe534262894a70ae3b3e0e3f1ee18",
+          "at": "2026-12-05T00:19:52Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
           "pr": null
         }
       ]
@@ -3329,6 +3387,13 @@
           "at": "2026-12-04T22:57:55Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+          "pr": null
+        },
+        {
+          "sha": "97766e478362508496fb3bbffd8c5be3da375586",
+          "at": "2026-12-05T00:22:55Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
           "pr": null
         }
       ]
@@ -3447,6 +3512,13 @@
           "label": "drop",
           "title": "Pin ci 23b93d154060",
           "pr": null
+        },
+        {
+          "sha": "a2c6953c003ea6fcaf666116988d5f99d609a4a2",
+          "at": "2026-12-05T00:22:16Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
+          "pr": null
         }
       ]
     },
@@ -3564,6 +3636,13 @@
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
+        },
+        {
+          "sha": "e7673d310e145344d7e4d497368c4db161cf1cc2",
+          "at": "2026-12-05T00:22:22Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
+          "pr": null
         }
       ]
     },
@@ -3617,6 +3696,13 @@
           "at": "2026-12-04T20:33:19Z",
           "label": "drop",
           "title": "Pin ci 23b93d154060",
+          "pr": null
+        },
+        {
+          "sha": "ffbd13f8d1ea879322f3505b3b0fb1d3bbe951be",
+          "at": "2026-12-05T00:23:23Z",
+          "label": "drop",
+          "title": "Pin ci 1e4e727b9a04",
           "pr": null
         }
       ]
