@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-05",
-  "last_collected_at": "2026-12-05T04:01:10Z",
-  "last_attempt_at": "2026-12-05T04:01:10Z",
+  "last_collected_at": "2026-12-05T05:01:32Z",
+  "last_attempt_at": "2026-12-05T05:01:32Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -279,15 +279,15 @@
       "date": "2026-12-05",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47476254200",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47481524932",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 6,
-      "alphas": 5,
+      "alphas": 6,
       "prs": 20,
       "hands_off": 14,
-      "runs": 53,
+      "runs": 55,
       "runs_failed": 0
     }
   ],
@@ -902,6 +902,12 @@
       "csv": "secure-sign-pqc-operator.v0.1.0-alpha.63",
       "at": "2026-12-05T03:06:56Z",
       "operator_commit": "0f4f51de7bad5b3cbf4e3a4e94fcb2c1eb838d86",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.64",
+      "at": "2026-12-05T04:10:30Z",
+      "operator_commit": "57016a29a660e64971cc1bdd41d5f1d224f5c539",
       "components": []
     }
   ],
@@ -2892,7 +2898,7 @@
       "date": "2026-12-05",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 9.91
+      "age_hours": 10.92
     },
     {
       "date": "2026-12-05",
@@ -2904,7 +2910,7 @@
       "date": "2026-12-05",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 8.97
+      "age_hours": 9.97
     },
     {
       "date": "2026-12-05",
@@ -2928,7 +2934,7 @@
       "date": "2026-12-05",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 8.46
+      "age_hours": 9.47
     },
     {
       "date": "2026-12-05",
@@ -3849,5 +3855,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.63"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.64"
 }
