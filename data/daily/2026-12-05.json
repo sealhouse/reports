@@ -8,10 +8,10 @@
     "to": "2026-12-06T00:00:00Z"
   },
   "run": {
-    "id": "47470749067",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47470749067",
+    "id": "47476254200",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47476254200",
     "ci": "1e4e727b9a040af8ca6a5bc3af43dc184fd1c2a9",
-    "collected_at": "2026-12-05T03:01:35Z"
+    "collected_at": "2026-12-05T04:01:10Z"
   },
   "syncs": [],
   "images": [
@@ -250,6 +250,18 @@
       "hands_off": true
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 71,
+      "title": "Split merge-publish into the publish, per-minor upgrade and promote t…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-05T03:08:41Z",
+      "closed_at": "2026-12-05T03:42:16Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
       "repo": "sigstore",
       "pr": 36,
       "title": "UPSTREAM: <drop>: Take github.com/coreos/go-oidc/v3 v3.22.0",
@@ -365,6 +377,12 @@
           "bump_at": "2026-12-05T02:09:55Z"
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.63",
+      "at": "2026-12-05T03:06:56Z",
+      "operator_commit": "0f4f51de7bad5b3cbf4e3a4e94fcb2c1eb838d86",
+      "components": []
     }
   ],
   "runs": [
@@ -1536,11 +1554,27 @@
       "event": "push",
       "branch": "main",
       "sha": "0f4f51de7bad5b3cbf4e3a4e94fcb2c1eb838d86",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-05T02:33:26Z",
-      "updated_at": "2026-12-05T02:37:24Z",
-      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47468241722"
+      "updated_at": "2026-12-05T03:06:49Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47468241722",
+      "jobs": [
+        "merge / merge"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
     },
     {
       "repo": "ci",
@@ -1587,6 +1621,65 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 47471394200,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1e4e727b9a040af8ca6a5bc3af43dc184fd1c2a9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:06:44Z",
+      "updated_at": "2026-12-05T03:07:00Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47471394200",
+      "jobs": [
+        "catalog"
+      ],
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47471397565,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1e4e727b9a040af8ca6a5bc3af43dc184fd1c2a9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:06:46Z",
+      "updated_at": "2026-12-05T03:07:03Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47471397565",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 47474715773,
+      "event": "push",
+      "branch": "main",
+      "sha": "57016a29a660e64971cc1bdd41d5f1d224f5c539",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-05T03:42:19Z",
+      "updated_at": "2026-12-05T03:42:22Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47474715773"
     }
   ],
   "nightly": [],
@@ -1594,8 +1687,8 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-05T03:01:35Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.62",
+    "at": "2026-12-05T04:01:10Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.63",
     "behind": [
       {
         "repo": "cosign",
