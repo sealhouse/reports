@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-06",
-  "last_collected_at": "2026-12-06T15:00:44Z",
-  "last_attempt_at": "2026-12-06T15:00:44Z",
+  "last_collected_at": "2026-12-06T19:00:57Z",
+  "last_attempt_at": "2026-12-06T19:00:57Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -294,7 +294,7 @@
       "date": "2026-12-06",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47664183910",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47688665032",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -302,7 +302,7 @@
       "alphas": 0,
       "prs": 0,
       "hands_off": 0,
-      "runs": 11,
+      "runs": 13,
       "runs_failed": 1
     }
   ],
@@ -3078,7 +3078,7 @@
       "date": "2026-12-06",
       "repo": "cosign",
       "behind": 3,
-      "age_hours": 0.43
+      "age_hours": 4.43
     },
     {
       "date": "2026-12-06",
