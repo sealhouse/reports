@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-07",
-  "last_collected_at": "2026-12-07T01:00:39Z",
-  "last_attempt_at": "2026-12-07T01:00:39Z",
+  "last_collected_at": "2026-12-07T07:01:02Z",
+  "last_attempt_at": "2026-12-07T07:01:02Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -309,15 +309,15 @@
       "date": "2026-12-07",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47726093337",
-      "syncs": 0,
+      "run": "https://github.com/sealhouse/ci/actions/runs/47768278074",
+      "syncs": 1,
       "syncs_closed": 0,
-      "upstream_commits": 0,
-      "images": 0,
+      "upstream_commits": 3,
+      "images": 1,
       "alphas": 0,
-      "prs": 0,
-      "hands_off": 0,
-      "runs": 2,
+      "prs": 1,
+      "hands_off": 1,
+      "runs": 9,
       "runs_failed": 0
     }
   ],
@@ -3152,8 +3152,8 @@
     {
       "date": "2026-12-07",
       "repo": "cosign",
-      "behind": 3,
-      "age_hours": 10.42
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-07",
@@ -3225,56 +3225,42 @@
       "repo": "cosign",
       "commits": [
         {
-          "sha": "1054350d54ea4024ea16857ecbff59d89990dc66",
+          "sha": "8d4a531991e4041ede41b1caf4a4c1696e6abb44",
           "at": "2026-10-31T15:27:38Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for the cosign CLI",
           "pr": null
         },
         {
-          "sha": "7b76bc154bbc52ff170ca8503a14a6832b55590f",
+          "sha": "5f8e31fb018b15da7664b58841285378a10cdd07",
           "at": "2026-10-31T15:27:38Z",
           "label": "carry",
           "title": "sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "04675c1cbed3986db7b92c77191f6741f796d467",
+          "sha": "def532f53a5911f8011b21fe0d141d5ee3f4f3ea",
           "at": "2026-11-05T14:14:40Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "fa76aeb36497c650d76a9823847bf7fea628f371",
+          "sha": "cb57857ab0e69361de77bce1be546ef6c81ad112",
           "at": "2026-11-06T00:09:15Z",
           "label": "carry",
           "title": "Hand the PR lane off to ci",
           "pr": null
         },
         {
-          "sha": "19cbb2b26d13254407270bf373aaa220ba646319",
-          "at": "2026-11-27T18:12:04Z",
-          "label": "drop",
-          "title": "Replace modules as ci's replaces.lock asks",
-          "pr": null
-        },
-        {
-          "sha": "7484a8874ac7eb713bc9617b90d5e638c2e037d8",
-          "at": "2026-11-30T14:46:15Z",
-          "label": "drop",
-          "title": "Bump github.com/theupdateframework/go-tuf/v2 to v2.6.0 (#41)",
-          "pr": null
-        },
-        {
-          "sha": "9f3360e8e41d2e1de7756059bb688acb70288b50",
+          "sha": "1cb7463dcc986d40ff2207eebe8af2ea66c52016",
           "at": "2026-12-04T22:59:58Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
         },
         {
-          "sha": "3bee9cbda299a095409414fac75895c2042bce32",
+          "sha": "5df598b0b0344386a841d7f828faf02231526b05",
           "at": "2026-12-05T00:25:46Z",
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
