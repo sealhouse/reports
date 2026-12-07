@@ -2,16 +2,16 @@
   "schema": 1,
   "date": "2026-12-06",
   "status": "ok",
-  "partial": true,
+  "partial": false,
   "window": {
     "from": "2026-12-06T00:00:00Z",
     "to": "2026-12-07T00:00:00Z"
   },
   "run": {
-    "id": "47688665032",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47688665032",
+    "id": "47719509049",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47719509049",
     "ci": "e42202beed7683e0504742072602383ad6435afa",
-    "collected_at": "2026-12-06T19:00:57Z"
+    "collected_at": "2026-12-07T00:00:58Z"
   },
   "syncs": [],
   "images": [],
@@ -678,7 +678,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-06T19:00:57Z",
+    "at": "2026-12-07T00:00:58Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65",
     "behind": [
       {
