@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-07",
-  "last_collected_at": "2026-12-07T15:00:51Z",
-  "last_attempt_at": "2026-12-07T15:00:51Z",
+  "last_collected_at": "2026-12-07T16:01:26Z",
+  "last_attempt_at": "2026-12-07T16:01:26Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -309,15 +309,15 @@
       "date": "2026-12-07",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47848609011",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47860940391",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 1,
-      "alphas": 0,
+      "alphas": 1,
       "prs": 2,
       "hands_off": 1,
-      "runs": 16,
+      "runs": 18,
       "runs_failed": 0
     }
   ],
@@ -966,6 +966,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.66",
+      "at": "2026-12-07T15:03:53Z",
+      "operator_commit": "3737a9aa7b86c3a46701633b0f9ef7191744e5f4",
+      "components": []
     }
   ],
   "incidents": [
@@ -3255,6 +3261,14 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 75,
+      "title": "Retire a component's old CAs through one helper, retireAfterRollout, …",
+      "author": "knrc",
+      "opened_at": "2026-12-07T15:30:42Z",
+      "kind": "other"
     }
   ],
   "carries": [
@@ -4005,5 +4019,5 @@
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.66"
 }

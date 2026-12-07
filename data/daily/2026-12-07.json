@@ -8,10 +8,10 @@
     "to": "2026-12-08T00:00:00Z"
   },
   "run": {
-    "id": "47848609011",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47848609011",
+    "id": "47860940391",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47860940391",
     "ci": "e42202beed7683e0504742072602383ad6435afa",
-    "collected_at": "2026-12-07T15:00:51Z"
+    "collected_at": "2026-12-07T16:01:26Z"
   },
   "syncs": [
     {
@@ -67,7 +67,14 @@
       "hands_off": false
     }
   ],
-  "alphas": [],
+  "alphas": [
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.66",
+      "at": "2026-12-07T15:03:53Z",
+      "operator_commit": "3737a9aa7b86c3a46701633b0f9ef7191744e5f4",
+      "components": []
+    }
+  ],
   "runs": [
     {
       "repo": "ci",
@@ -532,11 +539,73 @@
       "event": "push",
       "branch": "main",
       "sha": "3737a9aa7b86c3a46701633b0f9ef7191744e5f4",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-07T14:38:52Z",
-      "updated_at": "2026-12-07T14:38:55Z",
-      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47844387761"
+      "updated_at": "2026-12-07T15:03:43Z",
+      "url": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/47844387761",
+      "jobs": [
+        "merge / merge"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Publish": "success",
+        "merge / merge / Hand off": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 47849335603,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "e42202beed7683e0504742072602383ad6435afa",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T15:03:38Z",
+      "updated_at": "2026-12-07T15:03:58Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47849335603",
+      "jobs": [
+        "catalog"
+      ],
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 47849343122,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "e42202beed7683e0504742072602383ad6435afa",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T15:03:40Z",
+      "updated_at": "2026-12-07T15:03:57Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47849343122",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -813,8 +882,8 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-07T15:00:51Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65",
+    "at": "2026-12-07T16:01:26Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.66",
     "behind": [
       {
         "repo": "cosign",
@@ -1622,6 +1691,14 @@
         "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
         "author": "fghanmi",
         "opened_at": "2026-12-02T10:12:11Z",
+        "kind": "other"
+      },
+      {
+        "repo": "secure-sign-pqc-operator",
+        "pr": 75,
+        "title": "Retire a component's old CAs through one helper, retireAfterRollout, …",
+        "author": "knrc",
+        "opened_at": "2026-12-07T15:30:42Z",
         "kind": "other"
       }
     ]
