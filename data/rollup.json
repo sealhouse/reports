@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-07",
-  "last_collected_at": "2026-12-07T18:01:28Z",
-  "last_attempt_at": "2026-12-07T18:01:28Z",
+  "last_collected_at": "2026-12-07T19:01:37Z",
+  "last_attempt_at": "2026-12-07T19:01:37Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -309,15 +309,15 @@
       "date": "2026-12-07",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47885455874",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47897213683",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 1,
       "alphas": 2,
-      "prs": 10,
-      "hands_off": 1,
-      "runs": 28,
+      "prs": 24,
+      "hands_off": 12,
+      "runs": 46,
       "runs_failed": 0
     }
   ],
@@ -3249,8 +3249,8 @@
     {
       "date": "2026-12-07",
       "repo": "sigstore-go",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.31
     },
     {
       "date": "2026-12-07",
@@ -3260,14 +3260,6 @@
     }
   ],
   "open_prs": [
-    {
-      "repo": "ci",
-      "pr": 66,
-      "title": "Run the PR lane's e2e tests and each minor's upgrade test on runners …",
-      "author": "knrc",
-      "opened_at": "2026-12-07T17:23:09Z",
-      "kind": "other"
-    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
@@ -3328,6 +3320,13 @@
           "at": "2026-12-07T17:01:42Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#54)",
+          "pr": null
+        },
+        {
+          "sha": "4fa1fbd527a1de28bde019d153969dd3f4702d28",
+          "at": "2026-12-07T18:19:48Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
           "pr": null
         }
       ]
@@ -3411,6 +3410,13 @@
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#35)",
           "pr": null
+        },
+        {
+          "sha": "01b86ef5f40a359a4081fd01649cc75cba1c8cec",
+          "at": "2026-12-07T18:19:55Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
+          "pr": null
         }
       ]
     },
@@ -3479,6 +3485,13 @@
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#50)",
           "pr": null
+        },
+        {
+          "sha": "1f3cc3bd9e9ae0a9b5e98346ca543586aa16305e",
+          "at": "2026-12-07T18:20:01Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
+          "pr": null
         }
       ]
     },
@@ -3532,6 +3545,13 @@
           "at": "2026-12-05T00:19:43Z",
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
+          "pr": null
+        },
+        {
+          "sha": "89d0d179dc1a811cfcde601d3843365cd0112898",
+          "at": "2026-12-07T18:20:08Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
           "pr": null
         }
       ]
@@ -3594,6 +3614,13 @@
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
+        },
+        {
+          "sha": "60cb761af4d4a24fadd7a2737452d708f2980c0c",
+          "at": "2026-12-07T18:20:14Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
+          "pr": null
         }
       ]
     },
@@ -3647,6 +3674,13 @@
           "at": "2026-12-05T00:19:52Z",
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
+          "pr": null
+        },
+        {
+          "sha": "2d802ce771f9d528079523c6b8f1877a3165f026",
+          "at": "2026-12-07T18:20:20Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
           "pr": null
         }
       ]
@@ -3724,6 +3758,13 @@
           "at": "2026-12-07T17:02:12Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#42)",
+          "pr": null
+        },
+        {
+          "sha": "d6ba87365a9cd630890b4abcb449da810d30c0e0",
+          "at": "2026-12-07T18:20:27Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
           "pr": null
         }
       ]
@@ -3856,6 +3897,13 @@
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
+        },
+        {
+          "sha": "b6a7fcf77e4e52ab489d447ac3b4a728992a51a1",
+          "at": "2026-12-07T18:20:33Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
+          "pr": null
         }
       ]
     },
@@ -3980,6 +4028,13 @@
           "label": "drop",
           "title": "Pin ci 1e4e727b9a04",
           "pr": null
+        },
+        {
+          "sha": "5f14064648e2b67f627cff90211ea946744f40a4",
+          "at": "2026-12-07T18:20:39Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
+          "pr": null
         }
       ]
     },
@@ -4054,6 +4109,13 @@
           "at": "2026-12-07T17:02:21Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#40)",
+          "pr": null
+        },
+        {
+          "sha": "96f72e1270863ea6407580abc96f9c3c31fea075",
+          "at": "2026-12-07T18:20:45Z",
+          "label": "drop",
+          "title": "Pin ci ce2b2fb394d9",
           "pr": null
         }
       ]
