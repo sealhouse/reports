@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-07",
-  "last_collected_at": "2026-12-07T16:01:26Z",
-  "last_attempt_at": "2026-12-07T16:01:26Z",
+  "last_collected_at": "2026-12-07T17:00:56Z",
+  "last_attempt_at": "2026-12-07T17:00:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -309,15 +309,15 @@
       "date": "2026-12-07",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47860940391",
+      "run": "https://github.com/sealhouse/ci/actions/runs/47873346639",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 1,
-      "alphas": 1,
-      "prs": 2,
+      "alphas": 2,
+      "prs": 3,
       "hands_off": 1,
-      "runs": 18,
+      "runs": 21,
       "runs_failed": 0
     }
   ],
@@ -971,6 +971,12 @@
       "csv": "secure-sign-pqc-operator.v0.1.0-alpha.66",
       "at": "2026-12-07T15:03:53Z",
       "operator_commit": "3737a9aa7b86c3a46701633b0f9ef7191744e5f4",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.67",
+      "at": "2026-12-07T16:48:55Z",
+      "operator_commit": "c6ce85708f48caec1aad8f8f854f1add28fd7cd0",
       "components": []
     }
   ],
@@ -3255,6 +3261,46 @@
   ],
   "open_prs": [
     {
+      "repo": "ci",
+      "pr": 65,
+      "title": "Read all of git log in test-github's old pin, which head cut off once…",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:40:42Z",
+      "kind": "other"
+    },
+    {
+      "repo": "cosign",
+      "pr": 54,
+      "title": "UPSTREAM: <carry>: Let the merge lane sign its image keylessly",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:33:19Z",
+      "kind": "other"
+    },
+    {
+      "repo": "dex",
+      "pr": 35,
+      "title": "UPSTREAM: <carry>: Let the merge lane sign its image keylessly",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:33:55Z",
+      "kind": "other"
+    },
+    {
+      "repo": "fulcio",
+      "pr": 50,
+      "title": "UPSTREAM: <carry>: Let the merge lane sign its image keylessly",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:35:41Z",
+      "kind": "other"
+    },
+    {
+      "repo": "rekor-tiles",
+      "pr": 42,
+      "title": "UPSTREAM: <carry>: Let the merge lane sign its image keylessly",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:37:07Z",
+      "kind": "other"
+    },
+    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
@@ -3264,10 +3310,18 @@
     },
     {
       "repo": "secure-sign-pqc-operator",
-      "pr": 75,
-      "title": "Retire a component's old CAs through one helper, retireAfterRollout, …",
+      "pr": 76,
+      "title": "Let the merge lane sign the images it pushes keylessly",
       "author": "knrc",
-      "opened_at": "2026-12-07T15:30:42Z",
+      "opened_at": "2026-12-07T16:38:35Z",
+      "kind": "other"
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 40,
+      "title": "UPSTREAM: <carry>: Let the merge lane sign its image keylessly",
+      "author": "knrc",
+      "opened_at": "2026-12-07T16:38:05Z",
       "kind": "other"
     }
   ],
@@ -4019,5 +4073,5 @@
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.66"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.67"
 }
