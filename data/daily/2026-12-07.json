@@ -8,10 +8,10 @@
     "to": "2026-12-08T00:00:00Z"
   },
   "run": {
-    "id": "47768278074",
-    "url": "https://github.com/sealhouse/ci/actions/runs/47768278074",
+    "id": "47776431440",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47776431440",
     "ci": "e42202beed7683e0504742072602383ad6435afa",
-    "collected_at": "2026-12-07T07:01:02Z"
+    "collected_at": "2026-12-07T08:01:12Z"
   },
   "syncs": [
     {
@@ -270,6 +270,31 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-replaces",
+      "id": 47772297189,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "e42202beed7683e0504742072602383ad6435afa",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T07:30:09Z",
+      "updated_at": "2026-12-07T07:30:41Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/47772297189",
+      "jobs": [
+        "replaces"
+      ],
+      "steps": {
+        "replaces / Set up job": "success",
+        "replaces / Scripts": "success",
+        "replaces / Release what changed": "success",
+        "replaces / Consumers": "success",
+        "replaces / Promotions": "success",
+        "replaces / Removable": "success",
+        "replaces / Complete job": "success"
+      }
     }
   ],
   "nightly": [],
@@ -277,7 +302,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-07T07:01:02Z",
+    "at": "2026-12-07T08:01:12Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65",
     "behind": [
       {
