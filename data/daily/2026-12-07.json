@@ -1,0 +1,853 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "status": "ok",
+  "partial": true,
+  "window": {
+    "from": "2026-12-07T00:00:00Z",
+    "to": "2026-12-08T00:00:00Z"
+  },
+  "run": {
+    "id": "47719509049",
+    "url": "https://github.com/sealhouse/ci/actions/runs/47719509049",
+    "ci": "e42202beed7683e0504742072602383ad6435afa",
+    "collected_at": "2026-12-07T00:01:29Z"
+  },
+  "syncs": [],
+  "images": [],
+  "prs": [],
+  "alphas": [],
+  "runs": [],
+  "nightly": [],
+  "soak": [],
+  "vulns": [],
+  "watch": [],
+  "snapshot": {
+    "at": "2026-12-07T00:01:29Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.65",
+    "behind": [
+      {
+        "repo": "cosign",
+        "behind": 3,
+        "oldest_at": "2026-12-06T14:35:11Z"
+      },
+      {
+        "repo": "dex",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "fulcio",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "go-oidc",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "go-tuf",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "protobuf-specs",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "rekor-tiles",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "sigstore",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "sigstore-go",
+        "behind": 0,
+        "oldest_at": null
+      },
+      {
+        "repo": "timestamp-authority",
+        "behind": 0,
+        "oldest_at": null
+      }
+    ],
+    "carries": [
+      {
+        "repo": "cosign",
+        "commits": [
+          {
+            "sha": "1054350d54ea4024ea16857ecbff59d89990dc66",
+            "at": "2026-10-31T15:27:38Z",
+            "label": "carry",
+            "title": "Hummingbird FIPS image build for the cosign CLI",
+            "pr": null
+          },
+          {
+            "sha": "7b76bc154bbc52ff170ca8503a14a6832b55590f",
+            "at": "2026-10-31T15:27:38Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "04675c1cbed3986db7b92c77191f6741f796d467",
+            "at": "2026-11-05T14:14:40Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "fa76aeb36497c650d76a9823847bf7fea628f371",
+            "at": "2026-11-06T00:09:15Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "19cbb2b26d13254407270bf373aaa220ba646319",
+            "at": "2026-11-27T18:12:04Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "7484a8874ac7eb713bc9617b90d5e638c2e037d8",
+            "at": "2026-11-30T14:46:15Z",
+            "label": "drop",
+            "title": "Bump github.com/theupdateframework/go-tuf/v2 to v2.6.0 (#41)",
+            "pr": null
+          },
+          {
+            "sha": "9f3360e8e41d2e1de7756059bb688acb70288b50",
+            "at": "2026-12-04T22:59:58Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "3bee9cbda299a095409414fac75895c2042bce32",
+            "at": "2026-12-05T00:25:46Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "dex",
+        "commits": [
+          {
+            "sha": "8e7a13e08eef77bf666322bdd9519a850cdc84e3",
+            "at": "2026-11-10T01:40:59Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "a013238220c19ab2a335db8b0f67574c2f5a5422",
+            "at": "2026-11-10T01:40:59Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "6fedf10daca05f18c7b3237177e610a0caa646c3",
+            "at": "2026-11-10T17:58:30Z",
+            "label": "carry",
+            "title": "Hummingbird FIPS image build for dex (#1)",
+            "pr": null
+          },
+          {
+            "sha": "08f988e4efc7f014ad21f127dd821d9071f9436a",
+            "at": "2026-11-27T18:10:46Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "2e23d2eb88e9cda29e7c8562df2c093f4a7eb357",
+            "at": "2026-12-01T14:51:29Z",
+            "label": "drop",
+            "title": "Pin ci 1dac5a50f602",
+            "pr": null
+          },
+          {
+            "sha": "db8a0f95f33cf38319ab3a287aa71ae84e3c5b74",
+            "at": "2026-12-02T16:05:00Z",
+            "label": "drop",
+            "title": "Pin ci e2e9bbdde438",
+            "pr": null
+          },
+          {
+            "sha": "620a95b79605013fa5cb29a37df236da44ea40b6",
+            "at": "2026-12-02T16:48:40Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "6cfaa4a179b86d2fa31a4d35e079156afdc2796e",
+            "at": "2026-12-04T20:32:30Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "6a3240abb76d7272c6d95e86dad2ed8eebc1c77b",
+            "at": "2026-12-04T22:57:05Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "257da3f93619ba36b3ee54aa4b01cb76719cebf2",
+            "at": "2026-12-05T00:22:44Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "fulcio",
+        "commits": [
+          {
+            "sha": "00a6c4301db25eb418f26aeeed1a47af780e6c88",
+            "at": "2026-10-31T15:24:51Z",
+            "label": "carry",
+            "title": "Hummingbird FIPS image build for fulcio-server",
+            "pr": null
+          },
+          {
+            "sha": "78cfba780741ac5ae728933dbc7cbabb2a072df9",
+            "at": "2026-10-31T15:24:51Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "dc39c8e994ffc24c047da8b3caf31fccc9193c43",
+            "at": "2026-11-05T14:14:47Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "1a06590a2d83fb53aec3661992dc37e6dfaf4d13",
+            "at": "2026-11-06T00:09:19Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "df49e387352747c64f414c58f37d80dce899bb49",
+            "at": "2026-11-24T22:41:05Z",
+            "label": "carry",
+            "title": "Smoke-test the image with an ML-DSA CA (#31)",
+            "pr": null
+          },
+          {
+            "sha": "905856c44a346a73250ed404c9dba163ab25dbb9",
+            "at": "2026-11-27T18:10:53Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "ce04d9cffda4fec8f1dc41532b606bd13e47b18f",
+            "at": "2026-12-04T22:57:13Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "b4b9f5d93b752e522144b2c13d53ab345f9f4071",
+            "at": "2026-12-05T00:21:53Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "go-oidc",
+        "commits": [
+          {
+            "sha": "84d039ff5d35f152bd3143b4738937098541700f",
+            "at": "2026-11-10T14:28:02Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "5e9fa81c80931cddb3203646c2765220439123b5",
+            "at": "2026-11-10T14:28:02Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "a19b1411d6ed770988d74245f0882c347125a85c",
+            "at": "2026-11-10T17:58:47Z",
+            "label": "carry",
+            "title": "make test and lint for the sealhouse PR lane (#1)",
+            "pr": null
+          },
+          {
+            "sha": "74fa3b413ac46db104e405976e8a5555b3acd2a2",
+            "at": "2026-12-02T16:46:05Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "467a5882bc08ad08ac233d81dfee4194b0f6c71f",
+            "at": "2026-12-04T20:30:09Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "0bf509629f51f5129ebb34566549f5f6ece44431",
+            "at": "2026-12-04T22:54:36Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "20137154730e2be3c9c24dda02ebf66de7f01ec0",
+            "at": "2026-12-05T00:19:43Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "go-tuf",
+        "commits": [
+          {
+            "sha": "8767f879ceabb5ae21f5c5ffbbecc5fb3812143c",
+            "at": "2026-10-31T15:31:27Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "1e487e7f5ac6718fd8015449a021c5d62d05ee31",
+            "at": "2026-11-05T14:14:52Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "f8de001824752b7cd7207e768a83fa0a80dde336",
+            "at": "2026-11-06T00:09:23Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "ea8dde2d58ff6cf0719903ba260ffe1285148f0b",
+            "at": "2026-11-27T18:11:00Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "cb7660d5b67c38fb632003d660ae15864f35d9fa",
+            "at": "2026-12-02T16:56:32Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "22cd72ecaf6ee8a3e299d9a245558ffe7f49cb22",
+            "at": "2026-12-04T20:30:16Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "8c908a008b14f58e04752d0c4122676930105b74",
+            "at": "2026-12-05T00:22:04Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          },
+          {
+            "sha": "522ba1144421025ac42de9e6ba6aa14e412b11a3",
+            "at": "2026-12-05T01:49:27Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "protobuf-specs",
+        "commits": [
+          {
+            "sha": "0a49029704a7a67352d58914c5e29616047272e5",
+            "at": "2026-10-31T15:31:19Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "0f82ca47d38f58b71fb8a8e0e033c24ed77d5a9a",
+            "at": "2026-11-05T14:14:59Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "d2fb4d5751582877940f8bd87031950e02af1169",
+            "at": "2026-11-06T00:09:27Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "b345d0862db238e3026088cbe66916449b6c5645",
+            "at": "2026-12-02T16:46:13Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "bb3f85742e75b8786a6e93a250c34611060b65fe",
+            "at": "2026-12-04T20:30:23Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "900cd4b354dfea809b4eecd49cf04c64f6d4ec98",
+            "at": "2026-12-04T22:54:45Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "db501186fd4fe534262894a70ae3b3e0e3f1ee18",
+            "at": "2026-12-05T00:19:52Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "rekor-tiles",
+        "commits": [
+          {
+            "sha": "650580f0039bacd971bbc68f574771324dd2dd55",
+            "at": "2026-10-31T15:26:12Z",
+            "label": "carry",
+            "title": "Hummingbird FIPS image build for rekor-server (POSIX) and sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "9d45478aa1c16467e56e64ef472fa0eb990b41d0",
+            "at": "2026-11-05T14:15:04Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "67ee7e06e0296cce18e876a88133146640ba17ee",
+            "at": "2026-11-06T00:09:31Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "31e06b8d1deeb09f55abcf3e4be631698225ab2e",
+            "at": "2026-11-23T20:38:39Z",
+            "label": "drop",
+            "title": "Fix GO-2026-6865",
+            "pr": null
+          },
+          {
+            "sha": "2c351329d1a2d0c2cf0339ad8d0010b210c247fa",
+            "at": "2026-11-27T18:11:39Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "a8cf189037df18c7bcc2155d02d7cfdfeec9aaa9",
+            "at": "2026-12-04T14:32:30Z",
+            "label": "1036",
+            "title": "Support ML-DSA signed OIDC tokens (#36)",
+            "pr": {
+              "state": "draft",
+              "head": "428557c81c1a8d27ccd4e8957d1d5c52313cb1e8",
+              "url": "https://github.com/sigstore/rekor-tiles/pull/1036",
+              "number": 1036,
+              "carried": "428557c81c1a8d27ccd4e8957d1d5c52313cb1e8",
+              "action": null,
+              "replaced_by": null,
+              "changed": false
+            }
+          },
+          {
+            "sha": "513e8a83f68b29b0d369bf337650cd9aadcdd300",
+            "at": "2026-12-04T22:57:55Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "72a6af7d40bf2a2b3d3fc7224fb7d76a7dff1eee",
+            "at": "2026-12-05T00:22:55Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "sigstore",
+        "commits": [
+          {
+            "sha": "75451730c58f6e8f67bcc4b99ff8ea6e36c99062",
+            "at": "2026-10-31T15:30:39Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "a8b4580f1c5c5b5f2da6661ac0b2250f521db5a8",
+            "at": "2026-10-31T15:30:39Z",
+            "label": "carry",
+            "title": "make test skips hack/tools, which has no packages to test",
+            "pr": null
+          },
+          {
+            "sha": "bc7e9d15b441a247a4d22a20cea930e695fb24bd",
+            "at": "2026-11-05T14:15:10Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "d88a58cab1c3625666d4edc68a0f714f95183605",
+            "at": "2026-11-06T00:09:36Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "4d2e29ed7d0a2a8f6de2dc6b26f69c043a1dcb55",
+            "at": "2026-11-23T15:23:47Z",
+            "label": "drop",
+            "title": "Pin ci e8906322470f",
+            "pr": null
+          },
+          {
+            "sha": "a27ddf39ee8186939c79867c6ca5f026af319230",
+            "at": "2026-11-26T01:27:20Z",
+            "label": "drop",
+            "title": "Pin ci 86fdae849402",
+            "pr": null
+          },
+          {
+            "sha": "4a0fd9a0e0a99b95a92ed7d4a2b61b377313bff1",
+            "at": "2026-11-26T21:08:50Z",
+            "label": "drop",
+            "title": "Pin ci a3d140c92fc8",
+            "pr": null
+          },
+          {
+            "sha": "342d94f59a4fceed72225a50d98a44bebbafeb6f",
+            "at": "2026-11-27T17:10:43Z",
+            "label": "drop",
+            "title": "Pin ci 660c206d818d",
+            "pr": null
+          },
+          {
+            "sha": "2cb439b6d0955e1b2bc01285d8fa8bec17eb93ac",
+            "at": "2026-11-27T18:11:10Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "5f99e47c5ae6b83feddeee1d9c626b8fa4239cec",
+            "at": "2026-11-27T19:39:46Z",
+            "label": "drop",
+            "title": "Pin ci e9a060c93a69",
+            "pr": null
+          },
+          {
+            "sha": "50e2583316a6ad7222fc77e4d9dbe0fa4c1b64e8",
+            "at": "2026-11-29T18:26:01Z",
+            "label": "drop",
+            "title": "Pin ci f441a3ebcde9",
+            "pr": null
+          },
+          {
+            "sha": "cea015519c85e2c1b9fa7c1721cd2ca4e79050d5",
+            "at": "2026-11-30T14:55:36Z",
+            "label": "drop",
+            "title": "Pin ci 7a8678eb851a",
+            "pr": null
+          },
+          {
+            "sha": "85391a165debdd62600739303f53d8e39736ad81",
+            "at": "2026-12-01T14:51:51Z",
+            "label": "drop",
+            "title": "Pin ci 1dac5a50f602",
+            "pr": null
+          },
+          {
+            "sha": "dfb8848280280de233a43cb84eb2f644247773e5",
+            "at": "2026-12-02T16:05:30Z",
+            "label": "drop",
+            "title": "Pin ci e2e9bbdde438",
+            "pr": null
+          },
+          {
+            "sha": "6059d7edfb790a95b0a1528af5627d816fdde8cd",
+            "at": "2026-12-02T19:28:44Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "d56db8927f037fe3504ee4c1860a8b8f86062405",
+            "at": "2026-12-04T20:32:04Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "a2c6953c003ea6fcaf666116988d5f99d609a4a2",
+            "at": "2026-12-05T00:22:16Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          },
+          {
+            "sha": "f02ef6bc39c9b9faa95ab2535b6316c980d7365d",
+            "at": "2026-12-05T01:52:24Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "sigstore-go",
+        "commits": [
+          {
+            "sha": "54626610a9af0468525cb7c34298961c14255017",
+            "at": "2026-10-31T15:30:14Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "aafad34fc3855c0e2506f1b2fcc2727f8e58dbbb",
+            "at": "2026-11-05T14:15:15Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "d1143632067376e8b4a5e6621b746ae19a521e3b",
+            "at": "2026-11-06T00:09:41Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "fe21baafec5c8d6306c240cfcdac67a13c3aa67d",
+            "at": "2026-11-23T20:38:46Z",
+            "label": "drop",
+            "title": "Fix GO-2026-6865",
+            "pr": null
+          },
+          {
+            "sha": "cd8fd386f536e2db6fe2dd05d63d8d166bfa8802",
+            "at": "2026-11-26T21:08:55Z",
+            "label": "drop",
+            "title": "Pin ci a3d140c92fc8",
+            "pr": null
+          },
+          {
+            "sha": "03e8dce82d7e668b6d375cf0e76fa30e20b3536e",
+            "at": "2026-11-27T17:10:49Z",
+            "label": "drop",
+            "title": "Pin ci 660c206d818d",
+            "pr": null
+          },
+          {
+            "sha": "1dd5635146cb3fadca34aa88ad9496cd56d8e0aa",
+            "at": "2026-11-27T18:11:17Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "b2f26c5cdff3c4b65fc5e88ad03ab3c27022a5f0",
+            "at": "2026-11-27T19:39:52Z",
+            "label": "drop",
+            "title": "Pin ci e9a060c93a69",
+            "pr": null
+          },
+          {
+            "sha": "cf95508a16e50dae46d1b3070aab5b26f0a69e89",
+            "at": "2026-11-29T18:26:07Z",
+            "label": "drop",
+            "title": "Pin ci f441a3ebcde9",
+            "pr": null
+          },
+          {
+            "sha": "3dd9af195de5c95836cb515faa9afeeab4d68e4c",
+            "at": "2026-11-30T14:47:24Z",
+            "label": "drop",
+            "title": "Bump github.com/theupdateframework/go-tuf/v2 to v2.6.0 (#33)",
+            "pr": null
+          },
+          {
+            "sha": "9974ec80e374bc85e68f39ddd9fadab5e2007748",
+            "at": "2026-11-30T14:55:41Z",
+            "label": "drop",
+            "title": "Pin ci 7a8678eb851a",
+            "pr": null
+          },
+          {
+            "sha": "8f9c378cae84e05ee98a2a2b504d9e5986de9f08",
+            "at": "2026-12-01T14:51:58Z",
+            "label": "drop",
+            "title": "Pin ci 1dac5a50f602",
+            "pr": null
+          },
+          {
+            "sha": "20cb69760e07518dacec52eaf0515c4b8ed021a8",
+            "at": "2026-12-02T16:05:38Z",
+            "label": "drop",
+            "title": "Pin ci e2e9bbdde438",
+            "pr": null
+          },
+          {
+            "sha": "c2c04e517fecf3ed6631cd41eee5a9c3756f1c33",
+            "at": "2026-12-02T16:50:52Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "27abc11fb99b9afa1cc08102ebc3e2f42f95db10",
+            "at": "2026-12-04T20:32:11Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "c10c673cd00147da48b6027849ff17222187d2b8",
+            "at": "2026-12-04T22:57:30Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          },
+          {
+            "sha": "e7673d310e145344d7e4d497368c4db161cf1cc2",
+            "at": "2026-12-05T00:22:22Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          }
+        ]
+      },
+      {
+        "repo": "timestamp-authority",
+        "commits": [
+          {
+            "sha": "e0bd4e06a10bad12142612871ba67505c9a55188",
+            "at": "2026-10-31T15:09:07Z",
+            "label": "carry",
+            "title": "Hummingbird FIPS image build for timestamp-server",
+            "pr": null
+          },
+          {
+            "sha": "47bf66e5e7e3eee2eafe3a620348a2a8d9e9ddcf",
+            "at": "2026-10-31T15:09:07Z",
+            "label": "carry",
+            "title": "sealhouse CI callers",
+            "pr": null
+          },
+          {
+            "sha": "889093c9dc9cb3fe97a7c59a75d576da97c72013",
+            "at": "2026-11-05T14:15:21Z",
+            "label": "carry",
+            "title": "Remove the Dependabot config",
+            "pr": null
+          },
+          {
+            "sha": "32cc6a04fe61f62e58358af8510f631bf9d4c16e",
+            "at": "2026-11-06T00:09:45Z",
+            "label": "carry",
+            "title": "Hand the PR lane off to ci",
+            "pr": null
+          },
+          {
+            "sha": "d91f4c0f4e0657f65acd712dd285e93a9ce23b69",
+            "at": "2026-11-27T18:11:46Z",
+            "label": "drop",
+            "title": "Replace modules as ci's replaces.lock asks",
+            "pr": null
+          },
+          {
+            "sha": "e8622426c4d60c730d32fb0b576ac5a20e5ae687",
+            "at": "2026-12-02T16:53:46Z",
+            "label": "drop",
+            "title": "Pin ci 3b16c3383a4a",
+            "pr": null
+          },
+          {
+            "sha": "a95b5b087c0e213b9f2f9b319fb37bbe3a3b0325",
+            "at": "2026-12-04T20:33:19Z",
+            "label": "drop",
+            "title": "Pin ci 23b93d154060",
+            "pr": null
+          },
+          {
+            "sha": "ffbd13f8d1ea879322f3505b3b0fb1d3bbe951be",
+            "at": "2026-12-05T00:23:23Z",
+            "label": "drop",
+            "title": "Pin ci 1e4e727b9a04",
+            "pr": null
+          },
+          {
+            "sha": "7be2902e6505c2ca57bd54acd4e4cf0b28060fe3",
+            "at": "2026-12-05T01:50:01Z",
+            "label": "drop",
+            "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
+            "pr": null
+          }
+        ]
+      }
+    ],
+    "replaces": [],
+    "open_prs": [
+      {
+        "repo": "secure-sign-pqc-operator",
+        "pr": 51,
+        "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
+        "author": "fghanmi",
+        "opened_at": "2026-12-02T10:12:11Z",
+        "kind": "other"
+      }
+    ]
+  }
+}
