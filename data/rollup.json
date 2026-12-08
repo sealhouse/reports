@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-08",
-  "last_collected_at": "2026-12-08T22:01:42Z",
-  "last_attempt_at": "2026-12-08T22:01:42Z",
+  "last_collected_at": "2026-12-08T23:01:58Z",
+  "last_attempt_at": "2026-12-08T23:01:58Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -324,15 +324,15 @@
       "date": "2026-12-08",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48171468052",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48182248063",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 6,
-      "alphas": 4,
+      "alphas": 5,
       "prs": 29,
       "hands_off": 25,
-      "runs": 62,
+      "runs": 65,
       "runs_failed": 1
     }
   ],
@@ -1103,6 +1103,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.78",
+      "at": "2026-12-08T22:10:00Z",
+      "operator_commit": "625a551658a6071e47886e29edc90cda8787baa0",
+      "components": []
     }
   ],
   "incidents": [
@@ -1343,8 +1349,8 @@
       "branch": "main",
       "step": "sync / Start syncs",
       "from": "2026-12-08T06:15:08Z",
-      "to": null,
-      "hours": null,
+      "to": "2026-12-08T22:13:10Z",
+      "hours": 15.97,
       "run": "https://github.com/sealhouse/ci/actions/runs/48000676603"
     }
   ],
@@ -3438,13 +3444,13 @@
       "date": "2026-12-08",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 3.33
+      "age_hours": 4.33
     },
     {
       "date": "2026-12-08",
       "repo": "dex",
       "behind": 3,
-      "age_hours": 3.43
+      "age_hours": 4.44
     },
     {
       "date": "2026-12-08",
@@ -3468,7 +3474,7 @@
       "date": "2026-12-08",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 6.09
+      "age_hours": 7.1
     },
     {
       "date": "2026-12-08",
@@ -3486,7 +3492,7 @@
       "date": "2026-12-08",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 27.31
+      "age_hours": 28.32
     },
     {
       "date": "2026-12-08",
@@ -3497,12 +3503,44 @@
   ],
   "open_prs": [
     {
+      "repo": "cosign",
+      "pr": 61,
+      "title": "Sync upstream main 49d32e54",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-08T22:11:56Z",
+      "kind": "sync"
+    },
+    {
+      "repo": "dex",
+      "pr": 41,
+      "title": "Sync upstream master ed1680fa",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-08T22:12:17Z",
+      "kind": "sync"
+    },
+    {
+      "repo": "protobuf-specs",
+      "pr": 45,
+      "title": "Sync upstream main 835da66",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-08T22:12:36Z",
+      "kind": "sync"
+    },
+    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "sigstore-go",
+      "pr": 46,
+      "title": "Sync upstream main de368eb",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-08T22:13:01Z",
+      "kind": "sync"
     }
   ],
   "carries": [
@@ -4554,5 +4592,5 @@
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.77"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.78"
 }
