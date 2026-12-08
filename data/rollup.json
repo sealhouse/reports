@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-08",
-  "last_collected_at": "2026-12-08T10:01:03Z",
-  "last_attempt_at": "2026-12-08T10:01:03Z",
+  "last_collected_at": "2026-12-08T11:01:04Z",
+  "last_attempt_at": "2026-12-08T11:01:04Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -324,15 +324,15 @@
       "date": "2026-12-08",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48035137868",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48045362139",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 1,
       "alphas": 2,
-      "prs": 3,
-      "hands_off": 1,
-      "runs": 17,
+      "prs": 4,
+      "hands_off": 2,
+      "runs": 20,
       "runs_failed": 1
     }
   ],
@@ -1772,7 +1772,7 @@
     },
     {
       "date": "2026-12-08",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/sealhouse/ci/actions/runs/48022569931",
       "jobs": {
         "changes": "success",
@@ -1788,8 +1788,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -1994,6 +1995,16 @@
       "sys_mib": "30.1",
       "kills": "12",
       "result": "pass"
+    },
+    {
+      "date": "2026-12-08T10:10:58Z",
+      "commit": "b7b6babd28ec",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.75",
+      "goroutines": "171",
+      "heap_mib": "10.8",
+      "sys_mib": "30.1",
+      "kills": "15",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -2140,43 +2151,43 @@
   ],
   "pins": [
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.27.4",
       "pinned_built": "2026-12-02T02:32:04Z",
       "latest": "1.27.4",
-      "latest_built": "2026-12-04T21:09:40Z",
+      "latest_built": "2026-12-08T01:11:55Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
-      "state": "ok",
+      "state": "stale",
       "pinned": "2.43",
       "pinned_built": "2026-11-28T07:44:35Z",
       "latest": "2.43",
-      "latest_built": "2026-12-04T05:03:02Z",
-      "take": "",
-      "problem": ""
+      "latest_built": "2026-12-07T21:08:52Z",
+      "take": "registry.access.redhat.com/hi/core-runtime:latest@sha256:9886d01388bed8403de717dceeb1deedcbab60f736c5f2547949231036284f60",
+      "problem": "HI_CORE_RUNTIME: the pin is 9 days behind registry.access.redhat.com/hi/core-runtime:latest; HI_CORE_RUNTIME: pin HI_CORE_RUNTIME=registry.access.redhat.com/hi/core-runtime:latest@sha256:9886d01388bed8403de717dceeb1deedcbab60f736c5f2547949231036284f60"
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "HI_NGINX",
       "policy": "follow",
-      "state": "ok",
+      "state": "stale",
       "pinned": "1.30.8",
       "pinned_built": "2026-11-27T19:34:36Z",
       "latest": "1.30.8",
-      "latest_built": "2026-12-04T19:27:15Z",
-      "take": "",
-      "problem": ""
+      "latest_built": "2026-12-07T22:51:20Z",
+      "take": "registry.access.redhat.com/hi/nginx:latest@sha256:131a3c0445cc2c02bddb70d4219e255c8cf2967ef3265a3db56249f3a361eb33",
+      "problem": "HI_NGINX: the pin is 10 days behind registry.access.redhat.com/hi/nginx:latest; HI_NGINX: pin HI_NGINX=registry.access.redhat.com/hi/nginx:latest@sha256:131a3c0445cc2c02bddb70d4219e255c8cf2967ef3265a3db56249f3a361eb33 (secure-sign-pqc-operator:versions/*/images.env)"
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -2188,7 +2199,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -2200,7 +2211,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -2212,7 +2223,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -2224,7 +2235,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-07T10:15:33Z",
+      "date": "2026-12-08T10:15:40Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -3429,7 +3440,7 @@
       "date": "2026-12-08",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 15.3
+      "age_hours": 16.3
     },
     {
       "date": "2026-12-08",
@@ -3440,12 +3451,100 @@
   ],
   "open_prs": [
     {
+      "repo": "cosign",
+      "pr": 58,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:15Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "dex",
+      "pr": 38,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:24Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "fulcio",
+      "pr": 53,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:32Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "go-oidc",
+      "pr": 23,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:41Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "go-tuf",
+      "pr": 41,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:50Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "protobuf-specs",
+      "pr": 42,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:20:59Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "rekor-tiles",
+      "pr": 45,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:21:08Z",
+      "kind": "ci-pin"
+    },
+    {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 84,
+      "title": "Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:21:42Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "sigstore",
+      "pr": 40,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:21:17Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "sigstore-go",
+      "pr": 43,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:21:26Z",
+      "kind": "ci-pin"
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 43,
+      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-08T10:21:34Z",
+      "kind": "ci-pin"
     }
   ],
   "carries": [
