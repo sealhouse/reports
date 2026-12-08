@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-08",
-  "last_collected_at": "2026-12-08T21:01:26Z",
-  "last_attempt_at": "2026-12-08T21:01:26Z",
+  "last_collected_at": "2026-12-08T22:01:42Z",
+  "last_attempt_at": "2026-12-08T22:01:42Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -324,15 +324,15 @@
       "date": "2026-12-08",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48160158237",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48171468052",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 6,
       "alphas": 4,
-      "prs": 16,
-      "hands_off": 14,
-      "runs": 48,
+      "prs": 29,
+      "hands_off": 25,
+      "runs": 62,
       "runs_failed": 1
     }
   ],
@@ -3438,13 +3438,13 @@
       "date": "2026-12-08",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 2.32
+      "age_hours": 3.33
     },
     {
       "date": "2026-12-08",
       "repo": "dex",
       "behind": 3,
-      "age_hours": 2.43
+      "age_hours": 3.43
     },
     {
       "date": "2026-12-08",
@@ -3468,7 +3468,7 @@
       "date": "2026-12-08",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 5.09
+      "age_hours": 6.09
     },
     {
       "date": "2026-12-08",
@@ -3486,7 +3486,7 @@
       "date": "2026-12-08",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 26.31
+      "age_hours": 27.31
     },
     {
       "date": "2026-12-08",
@@ -3503,14 +3503,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 84,
-      "title": "Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:21:42Z",
-      "kind": "ci-pin"
     }
   ],
   "carries": [
@@ -3571,6 +3563,13 @@
           "at": "2026-12-08T12:45:20Z",
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
+          "pr": null
+        },
+        {
+          "sha": "5ea667f383021d54acb588c32687855d5aad83e3",
+          "at": "2026-12-08T21:55:12Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
           "pr": null
         }
       ]
@@ -3675,6 +3674,13 @@
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
           "pr": null
+        },
+        {
+          "sha": "adb25c2c539bfafa06e50ca3b0c5f35c06feddd3",
+          "at": "2026-12-08T21:55:20Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
+          "pr": null
         }
       ]
     },
@@ -3764,6 +3770,13 @@
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
           "pr": null
+        },
+        {
+          "sha": "4a66ccc914cc92781f966cf1818a3a2d22f6bcd4",
+          "at": "2026-12-08T21:55:29Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
+          "pr": null
         }
       ]
     },
@@ -3838,6 +3851,13 @@
           "at": "2026-12-08T12:45:40Z",
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
+          "pr": null
+        },
+        {
+          "sha": "cab5547e465f426149db0498507b5005d714eb9e",
+          "at": "2026-12-08T21:55:37Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
           "pr": null
         }
       ]
@@ -3921,6 +3941,13 @@
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
           "pr": null
+        },
+        {
+          "sha": "9c23c01c2d7fc07b656ec019ba3bd9e7d9c8127b",
+          "at": "2026-12-08T21:55:47Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
+          "pr": null
         }
       ]
     },
@@ -3995,6 +4022,13 @@
           "at": "2026-12-08T12:45:53Z",
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
+          "pr": null
+        },
+        {
+          "sha": "fc4391aa8f4a2ee6b67af4ab384a6a7ec3c7b1b8",
+          "at": "2026-12-08T21:55:58Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
           "pr": null
         }
       ]
@@ -4093,6 +4127,13 @@
           "at": "2026-12-08T12:45:59Z",
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
+          "pr": null
+        },
+        {
+          "sha": "9ca4090d1baa571c631fd9b5258a265323292122",
+          "at": "2026-12-08T21:56:06Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
           "pr": null
         }
       ]
@@ -4246,6 +4287,13 @@
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
           "pr": null
+        },
+        {
+          "sha": "abc9e16ddfcf2249ea76b7d5c42af52ef1135a1f",
+          "at": "2026-12-08T21:56:14Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
+          "pr": null
         }
       ]
     },
@@ -4391,6 +4439,13 @@
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
           "pr": null
+        },
+        {
+          "sha": "7d8f82c405e87270a96c7ccd6fd1c34c1118e4ce",
+          "at": "2026-12-08T21:56:22Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
+          "pr": null
         }
       ]
     },
@@ -4486,6 +4541,13 @@
           "at": "2026-12-08T12:46:19Z",
           "label": "drop",
           "title": "Pin ci 40006eab1a3f",
+          "pr": null
+        },
+        {
+          "sha": "2ccb9b411ccb6e9d24800c67ca9a83bb870ecf7d",
+          "at": "2026-12-08T21:56:30Z",
+          "label": "drop",
+          "title": "Pin ci 71900dd23fe5",
           "pr": null
         }
       ]
