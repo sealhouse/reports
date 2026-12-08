@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-08",
-  "last_collected_at": "2026-12-08T11:01:04Z",
-  "last_attempt_at": "2026-12-08T11:01:04Z",
+  "last_collected_at": "2026-12-08T13:01:24Z",
+  "last_attempt_at": "2026-12-08T13:01:24Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -324,15 +324,15 @@
       "date": "2026-12-08",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48045362139",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48065431096",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
-      "images": 1,
+      "images": 6,
       "alphas": 2,
-      "prs": 4,
-      "hands_off": 2,
-      "runs": 20,
+      "prs": 15,
+      "hands_off": 13,
+      "runs": 39,
       "runs_failed": 1
     }
   ],
@@ -3440,7 +3440,7 @@
       "date": "2026-12-08",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 16.3
+      "age_hours": 18.31
     },
     {
       "date": "2026-12-08",
@@ -3450,62 +3450,6 @@
     }
   ],
   "open_prs": [
-    {
-      "repo": "cosign",
-      "pr": 58,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:15Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "dex",
-      "pr": 38,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:24Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "fulcio",
-      "pr": 53,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:32Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "go-oidc",
-      "pr": 23,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:41Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "go-tuf",
-      "pr": 41,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:50Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "protobuf-specs",
-      "pr": 42,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:20:59Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "rekor-tiles",
-      "pr": 45,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:21:08Z",
-      "kind": "ci-pin"
-    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
@@ -3523,28 +3467,12 @@
       "kind": "ci-pin"
     },
     {
-      "repo": "sigstore",
-      "pr": 40,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
+      "repo": "secure-sign-pqc-operator",
+      "pr": 85,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 5408c48cc084",
       "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:21:17Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "sigstore-go",
-      "pr": 43,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:21:26Z",
-      "kind": "ci-pin"
-    },
-    {
-      "repo": "timestamp-authority",
-      "pr": 43,
-      "title": "UPSTREAM: <drop>: Pin ci 40006eab1a3f",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-08T10:21:34Z",
-      "kind": "ci-pin"
+      "opened_at": "2026-12-08T12:49:03Z",
+      "kind": "bump"
     }
   ],
   "carries": [
@@ -3598,6 +3526,13 @@
           "at": "2026-12-07T22:37:33Z",
           "label": "drop",
           "title": "Pin ci 400431251b04",
+          "pr": null
+        },
+        {
+          "sha": "eb93d72840817f31abf8ea1ae083158ce4485115",
+          "at": "2026-12-08T12:45:20Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
           "pr": null
         }
       ]
@@ -3695,6 +3630,13 @@
           "label": "drop",
           "title": "Pin ci 400431251b04",
           "pr": null
+        },
+        {
+          "sha": "d59288abd905d26bb7646e2991373c4e7e6593ac",
+          "at": "2026-12-08T12:45:27Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
+          "pr": null
         }
       ]
     },
@@ -3777,6 +3719,13 @@
           "label": "drop",
           "title": "Pin ci 400431251b04",
           "pr": null
+        },
+        {
+          "sha": "102cc07278909257480a2cb732fcdbaf2d6b918f",
+          "at": "2026-12-08T12:45:33Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
+          "pr": null
         }
       ]
     },
@@ -3844,6 +3793,13 @@
           "at": "2026-12-07T22:37:55Z",
           "label": "drop",
           "title": "Pin ci 400431251b04",
+          "pr": null
+        },
+        {
+          "sha": "397aa941a02cd86335a2e531a436827140d45ff5",
+          "at": "2026-12-08T12:45:40Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
           "pr": null
         }
       ]
@@ -3920,6 +3876,13 @@
           "label": "drop",
           "title": "Pin ci 400431251b04",
           "pr": null
+        },
+        {
+          "sha": "bdfb067f1b091f73e4f96a0eb5c98cdaaf79d1af",
+          "at": "2026-12-08T12:45:47Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
+          "pr": null
         }
       ]
     },
@@ -3987,6 +3950,13 @@
           "at": "2026-12-07T22:38:08Z",
           "label": "drop",
           "title": "Pin ci 400431251b04",
+          "pr": null
+        },
+        {
+          "sha": "af6460fa074e91362bbbe1a3e3a7c1fff0068bb9",
+          "at": "2026-12-08T12:45:53Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
           "pr": null
         }
       ]
@@ -4078,6 +4048,13 @@
           "at": "2026-12-07T22:38:15Z",
           "label": "drop",
           "title": "Pin ci 400431251b04",
+          "pr": null
+        },
+        {
+          "sha": "5408c48cc0844d2e95023f663c8fd14a195ea573",
+          "at": "2026-12-08T12:45:59Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
           "pr": null
         }
       ]
@@ -4224,6 +4201,13 @@
           "label": "drop",
           "title": "Pin ci 400431251b04",
           "pr": null
+        },
+        {
+          "sha": "fad9a8b58586de72af3f6deea04844f4b867ffed",
+          "at": "2026-12-08T12:46:06Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
+          "pr": null
         }
       ]
     },
@@ -4362,6 +4346,13 @@
           "label": "drop",
           "title": "Pin ci 400431251b04",
           "pr": null
+        },
+        {
+          "sha": "f6f33727854ab6ac01b3bd8a1ef5e0fbcad6f0fb",
+          "at": "2026-12-08T12:46:12Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
+          "pr": null
         }
       ]
     },
@@ -4450,6 +4441,13 @@
           "at": "2026-12-07T22:38:34Z",
           "label": "drop",
           "title": "Pin ci 400431251b04",
+          "pr": null
+        },
+        {
+          "sha": "345730c8899bef950798f3637eb2218eea42ca14",
+          "at": "2026-12-08T12:46:19Z",
+          "label": "drop",
+          "title": "Pin ci 40006eab1a3f",
           "pr": null
         }
       ]
