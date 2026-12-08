@@ -8,10 +8,10 @@
     "to": "2026-12-09T00:00:00Z"
   },
   "run": {
-    "id": "48076300061",
-    "url": "https://github.com/sealhouse/ci/actions/runs/48076300061",
+    "id": "48100443190",
+    "url": "https://github.com/sealhouse/ci/actions/runs/48100443190",
     "ci": "40006eab1a3fc74a8e643aadd29b8bb642b10d43",
-    "collected_at": "2026-12-08T14:01:50Z"
+    "collected_at": "2026-12-08T16:01:31Z"
   },
   "syncs": [
     {
@@ -2151,7 +2151,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-08T14:01:50Z",
+    "at": "2026-12-08T16:01:31Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.77",
     "behind": [
       {
@@ -2181,8 +2181,8 @@
       },
       {
         "repo": "protobuf-specs",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-08T15:56:05Z"
       },
       {
         "repo": "rekor-tiles",
