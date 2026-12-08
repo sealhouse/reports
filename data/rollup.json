@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-07",
-  "last_collected_at": "2026-12-07T19:01:37Z",
-  "last_attempt_at": "2026-12-07T19:01:37Z",
+  "last_collected_at": "2026-12-08T04:15:53Z",
+  "last_attempt_at": "2026-12-08T04:15:53Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -308,16 +308,16 @@
     {
       "date": "2026-12-07",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/47897213683",
+      "partial": false,
+      "run": "https://github.com/sealhouse/ci/actions/runs/47984976804",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
-      "images": 1,
-      "alphas": 2,
-      "prs": 24,
-      "hands_off": 12,
-      "runs": 46,
+      "images": 6,
+      "alphas": 5,
+      "prs": 38,
+      "hands_off": 25,
+      "runs": 75,
       "runs_failed": 0
     }
   ],
@@ -978,6 +978,58 @@
       "at": "2026-12-07T16:48:55Z",
       "operator_commit": "c6ce85708f48caec1aad8f8f854f1add28fd7cd0",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.71",
+      "at": "2026-12-07T22:52:02Z",
+      "operator_commit": "cdf70a30bffd578488160931752b2799a6339748",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.72",
+      "at": "2026-12-07T23:06:49Z",
+      "operator_commit": "9fa235c910f7650cafed84d668ec3f11ed85668a",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "78b8c14dc216232b46d447d51fe0e897dafe86bc",
+          "upstream": null,
+          "synced_at": "2026-12-05T06:20:50Z",
+          "image_at": "2026-12-07T22:40:42Z",
+          "bump_at": "2026-12-07T22:54:09Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": 64.33,
+            "image_to_bump": 0.22,
+            "bump_to_alpha": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.73",
+      "at": "2026-12-07T23:20:27Z",
+      "operator_commit": "53d344b6f48451e685d530d1000bc345dbd1cc91",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "86a461048dad6c4dd81b5c6df7c9f6b11486750b",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-07T22:41:13Z",
+          "bump_at": "2026-12-07T23:06:54Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.43,
+            "bump_to_alpha": 0.23
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -3201,8 +3253,8 @@
     {
       "date": "2026-12-07",
       "repo": "cosign",
-      "behind": 0,
-      "age_hours": null
+      "behind": 3,
+      "age_hours": 9.43
     },
     {
       "date": "2026-12-07",
@@ -3249,11 +3301,71 @@
     {
       "date": "2026-12-07",
       "repo": "sigstore-go",
-      "behind": 1,
-      "age_hours": 0.31
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-07",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "cosign",
+      "behind": 3,
+      "age_hours": 5.93
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "dex",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "sigstore-go",
+      "behind": 1,
+      "age_hours": 9.55
+    },
+    {
+      "date": "2026-12-08",
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
@@ -3327,6 +3439,13 @@
           "at": "2026-12-07T18:19:48Z",
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
+          "pr": null
+        },
+        {
+          "sha": "b9c6a01f8b17928c78cb9643e2027a0383136b6d",
+          "at": "2026-12-07T22:37:33Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
           "pr": null
         }
       ]
@@ -3417,6 +3536,13 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "bdd058a38a5128aface540670c617fe4ef370d6b",
+          "at": "2026-12-07T22:37:41Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     },
@@ -3492,6 +3618,13 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "fa812ae8d7c53e0667bc519b0a98a99248f1f84b",
+          "at": "2026-12-07T22:37:49Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     },
@@ -3552,6 +3685,13 @@
           "at": "2026-12-07T18:20:08Z",
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
+          "pr": null
+        },
+        {
+          "sha": "48487527be91c902f2f07213578f98499e03a427",
+          "at": "2026-12-07T22:37:55Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
           "pr": null
         }
       ]
@@ -3621,6 +3761,13 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "c6485cbf6ba13e883d3169eda6086acc1b94e6fe",
+          "at": "2026-12-07T22:38:02Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     },
@@ -3681,6 +3828,13 @@
           "at": "2026-12-07T18:20:20Z",
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
+          "pr": null
+        },
+        {
+          "sha": "3ce4272cd38c76f5053679b84431c179132e9175",
+          "at": "2026-12-07T22:38:08Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
           "pr": null
         }
       ]
@@ -3765,6 +3919,13 @@
           "at": "2026-12-07T18:20:27Z",
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
+          "pr": null
+        },
+        {
+          "sha": "78b8c14dc216232b46d447d51fe0e897dafe86bc",
+          "at": "2026-12-07T22:38:15Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
           "pr": null
         }
       ]
@@ -3904,6 +4065,13 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "5bc49a168b685e8b4dcb9062053a9767e0d2c0d3",
+          "at": "2026-12-07T22:38:21Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     },
@@ -4035,6 +4203,13 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "9554e598336da5c8d7f8ac0aea3c7baa480213f8",
+          "at": "2026-12-07T22:38:28Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     },
@@ -4117,10 +4292,17 @@
           "label": "drop",
           "title": "Pin ci ce2b2fb394d9",
           "pr": null
+        },
+        {
+          "sha": "86a461048dad6c4dd81b5c6df7c9f6b11486750b",
+          "at": "2026-12-07T22:38:34Z",
+          "label": "drop",
+          "title": "Pin ci 400431251b04",
+          "pr": null
         }
       ]
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.67"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.75"
 }
