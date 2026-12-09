@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first": "2026-11-17",
-  "last": "2026-12-08",
-  "last_collected_at": "2026-12-09T00:02:05Z",
-  "last_attempt_at": "2026-12-09T00:02:05Z",
+  "last": "2026-12-09",
+  "last_collected_at": "2026-12-09T00:02:38Z",
+  "last_attempt_at": "2026-12-09T00:02:38Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -334,6 +334,21 @@
       "hands_off": 25,
       "runs": 65,
       "runs_failed": 1
+    },
+    {
+      "date": "2026-12-09",
+      "status": "ok",
+      "partial": true,
+      "run": "https://github.com/sealhouse/ci/actions/runs/48191963990",
+      "syncs": 0,
+      "syncs_closed": 0,
+      "upstream_commits": 0,
+      "images": 0,
+      "alphas": 0,
+      "prs": 0,
+      "hands_off": 0,
+      "runs": 0,
+      "runs_failed": 0
     }
   ],
   "alphas": [
@@ -3504,13 +3519,13 @@
       "date": "2026-12-09",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 5.33
+      "age_hours": 5.34
     },
     {
       "date": "2026-12-09",
       "repo": "dex",
       "behind": 3,
-      "age_hours": 5.44
+      "age_hours": 5.45
     },
     {
       "date": "2026-12-09",
@@ -3534,7 +3549,7 @@
       "date": "2026-12-09",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 8.1
+      "age_hours": 8.11
     },
     {
       "date": "2026-12-09",
@@ -3552,7 +3567,7 @@
       "date": "2026-12-09",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 29.32
+      "age_hours": 29.33
     },
     {
       "date": "2026-12-09",
