@@ -8,10 +8,10 @@
     "to": "2026-12-10T00:00:00Z"
   },
   "run": {
-    "id": "48343424898",
-    "url": "https://github.com/sealhouse/ci/actions/runs/48343424898",
+    "id": "48356137668",
+    "url": "https://github.com/sealhouse/ci/actions/runs/48356137668",
     "ci": "7635de199e1c362761d919ee265e67a1e8ff2016",
-    "collected_at": "2026-12-09T16:02:08Z"
+    "collected_at": "2026-12-09T17:02:11Z"
   },
   "syncs": [
     {
@@ -262,6 +262,18 @@
       "author": "knrc",
       "opened_at": "2026-12-09T14:41:06Z",
       "closed_at": "2026-12-09T14:50:32Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 74,
+      "title": "Accept carry=N in replaces.lock for a change only the fork has, kept …",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-09T16:55:25Z",
+      "closed_at": "2026-12-09T17:00:28Z",
       "merged": true,
       "approved_by": [],
       "hands_off": false
@@ -2963,6 +2975,32 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-repin",
+      "id": 48356198812,
+      "event": "push",
+      "branch": "main",
+      "sha": "7ffee2f7c149a4ac09d84731e602efd46db0ad98",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-09T17:00:31Z",
+      "updated_at": "2026-12-09T17:00:38Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/48356198812"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-replaces",
+      "id": 48356203694,
+      "event": "push",
+      "branch": "main",
+      "sha": "7ffee2f7c149a4ac09d84731e602efd46db0ad98",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-09T17:00:33Z",
+      "updated_at": "2026-12-09T17:00:37Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/48356203694"
     }
   ],
   "nightly": [
@@ -3255,7 +3293,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-09T16:02:08Z",
+    "at": "2026-12-09T17:02:11Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.81",
     "behind": [
       {
