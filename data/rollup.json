@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T20:02:56Z",
-  "last_attempt_at": "2026-12-09T20:02:56Z",
+  "last_collected_at": "2026-12-09T21:03:11Z",
+  "last_attempt_at": "2026-12-09T21:03:11Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,7 +339,7 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48392501211",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48404068675",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 17,
@@ -3693,13 +3693,13 @@
       "date": "2026-12-09",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 0.21
+      "age_hours": 1.22
     },
     {
       "date": "2026-12-09",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 5.55
+      "age_hours": 6.55
     },
     {
       "date": "2026-12-09",
@@ -3741,13 +3741,13 @@
       "date": "2026-12-09",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 5.48
+      "age_hours": 6.48
     },
     {
       "date": "2026-12-09",
       "repo": "timestamp-authority",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.21
     }
   ],
   "open_prs": [

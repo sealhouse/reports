@@ -8,10 +8,10 @@
     "to": "2026-12-10T00:00:00Z"
   },
   "run": {
-    "id": "48392501211",
-    "url": "https://github.com/sealhouse/ci/actions/runs/48392501211",
+    "id": "48404068675",
+    "url": "https://github.com/sealhouse/ci/actions/runs/48404068675",
     "ci": "b413ed39bbc5d7cd71ba99fe83bae89154a79be9",
-    "collected_at": "2026-12-09T20:02:56Z"
+    "collected_at": "2026-12-09T21:03:11Z"
   },
   "syncs": [
     {
@@ -5329,7 +5329,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-09T20:02:56Z",
+    "at": "2026-12-09T21:03:11Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.87",
     "behind": [
       {
@@ -5379,8 +5379,8 @@
       },
       {
         "repo": "timestamp-authority",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-09T20:50:29Z"
       }
     ],
     "carries": [
