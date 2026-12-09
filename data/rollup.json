@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T01:01:02Z",
-  "last_attempt_at": "2026-12-09T01:01:02Z",
+  "last_collected_at": "2026-12-09T02:00:45Z",
+  "last_attempt_at": "2026-12-09T02:00:45Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,7 +339,7 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48201002875",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48209463014",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 6,
@@ -3577,6 +3577,14 @@
     }
   ],
   "open_prs": [
+    {
+      "repo": "fulcio",
+      "pr": 56,
+      "title": "UPSTREAM: <carry>: Read an in-cluster issuer's keys from the cluster'…",
+      "author": "knrc",
+      "opened_at": "2026-12-09T01:57:54Z",
+      "kind": "other"
+    },
     {
       "repo": "secure-sign-pqc-operator",
       "pr": 51,
