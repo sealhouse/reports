@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T19:02:34Z",
-  "last_attempt_at": "2026-12-09T19:02:34Z",
+  "last_collected_at": "2026-12-09T20:02:56Z",
+  "last_attempt_at": "2026-12-09T20:02:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,15 +339,15 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48380604078",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48392501211",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 17,
       "images": 17,
-      "alphas": 6,
-      "prs": 51,
-      "hands_off": 47,
-      "runs": 126,
+      "alphas": 8,
+      "prs": 52,
+      "hands_off": 48,
+      "runs": 132,
       "runs_failed": 0
     }
   ],
@@ -1225,6 +1225,35 @@
             "sync_to_image": null,
             "image_to_bump": 0.64,
             "bump_to_alpha": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.86",
+      "at": "2026-12-09T19:01:35Z",
+      "operator_commit": "4fbdd7a4f373dd8be6f7eb427f0b8e62b56cbeda",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.87",
+      "at": "2026-12-09T19:44:34Z",
+      "operator_commit": "4c7bd639de824df92a8ab9f06acb14eb581abb9d",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "2ca5284fa467aaa988ff1163bf3f566ceb6bc2dc",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-09T18:40:52Z",
+          "bump_at": "2026-12-09T19:30:12Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.82,
+            "bump_to_alpha": 0.24
           }
         }
       ]
@@ -3663,14 +3692,14 @@
     {
       "date": "2026-12-09",
       "repo": "cosign",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.21
     },
     {
       "date": "2026-12-09",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 4.54
+      "age_hours": 5.55
     },
     {
       "date": "2026-12-09",
@@ -3712,7 +3741,7 @@
       "date": "2026-12-09",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 4.47
+      "age_hours": 5.48
     },
     {
       "date": "2026-12-09",
@@ -3729,14 +3758,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 97,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 2ca5284fa467",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-09T18:41:41Z",
-      "kind": "bump"
     }
   ],
   "carries": [
@@ -4800,5 +4821,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.85"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.87"
 }
