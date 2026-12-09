@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T10:01:08Z",
-  "last_attempt_at": "2026-12-09T10:01:08Z",
+  "last_collected_at": "2026-12-09T11:01:27Z",
+  "last_attempt_at": "2026-12-09T11:01:27Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,15 +339,15 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48276552867",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48286882529",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 6,
-      "images": 2,
-      "alphas": 0,
-      "prs": 4,
-      "hands_off": 4,
-      "runs": 15,
+      "images": 6,
+      "alphas": 1,
+      "prs": 16,
+      "hands_off": 16,
+      "runs": 38,
       "runs_failed": 0
     }
   ],
@@ -1124,6 +1124,12 @@
       "at": "2026-12-08T22:10:00Z",
       "operator_commit": "625a551658a6071e47886e29edc90cda8787baa0",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.79",
+      "at": "2026-12-09T10:49:09Z",
+      "operator_commit": "4ea9571a345aa96c6f9f84288d88eb42ea8b0a89",
+      "components": []
     }
   ],
   "incidents": [
@@ -1863,7 +1869,7 @@
     },
     {
       "date": "2026-12-09",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/sealhouse/ci/actions/runs/48263857330",
       "jobs": {
         "changes": "success",
@@ -1879,8 +1885,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -2095,6 +2102,16 @@
       "sys_mib": "30.1",
       "kills": "15",
       "result": "pass"
+    },
+    {
+      "date": "2026-12-09T10:11:02Z",
+      "commit": "625a551658a6",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.78",
+      "goroutines": "170",
+      "heap_mib": "12.1",
+      "sys_mib": "30.1",
+      "kills": "15",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -2248,43 +2265,43 @@
   ],
   "pins": [
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
-      "state": "ok",
+      "state": "stale",
       "pinned": "1.27.4",
       "pinned_built": "2026-12-02T02:32:04Z",
-      "latest": "1.27.4",
-      "latest_built": "2026-12-08T01:11:55Z",
+      "latest": "1.27.5",
+      "latest_built": "2026-12-09T05:31:06Z",
+      "take": "registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:80546248b8b4d830b565cf7b06c0f6be5d90e75092c9ac2eae74f142ce992be7",
+      "problem": "HI_GO_BUILDER: registry.access.redhat.com/hi/go:1.27-fips-builder has 1.27.5, the pin 1.27.4; HI_GO_BUILDER: the pin is 7 days behind registry.access.redhat.com/hi/go:1.27-fips-builder; HI_GO_BUILDER: pin HI_GO_BUILDER=registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:80546248b8b4d830b565cf7b06c0f6be5d90e75092c9ac2eae74f142ce992be7 (secure-sign-pqc-operator:.github/workflows/sealhouse-resilience.yaml moves with GO in tools.lock)"
+    },
+    {
+      "date": "2026-12-09T10:15:37Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-12-07T21:08:52Z",
+      "latest": "2.43",
+      "latest_built": "2026-12-07T21:08:52Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
-      "pin": "HI_CORE_RUNTIME",
-      "policy": "follow",
-      "state": "stale",
-      "pinned": "2.43",
-      "pinned_built": "2026-11-28T07:44:35Z",
-      "latest": "2.43",
-      "latest_built": "2026-12-07T21:08:52Z",
-      "take": "registry.access.redhat.com/hi/core-runtime:latest@sha256:9886d01388bed8403de717dceeb1deedcbab60f736c5f2547949231036284f60",
-      "problem": "HI_CORE_RUNTIME: the pin is 9 days behind registry.access.redhat.com/hi/core-runtime:latest; HI_CORE_RUNTIME: pin HI_CORE_RUNTIME=registry.access.redhat.com/hi/core-runtime:latest@sha256:9886d01388bed8403de717dceeb1deedcbab60f736c5f2547949231036284f60"
-    },
-    {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "HI_NGINX",
       "policy": "follow",
-      "state": "stale",
+      "state": "ok",
       "pinned": "1.30.8",
-      "pinned_built": "2026-11-27T19:34:36Z",
+      "pinned_built": "2026-12-07T22:51:20Z",
       "latest": "1.30.8",
       "latest_built": "2026-12-07T22:51:20Z",
-      "take": "registry.access.redhat.com/hi/nginx:latest@sha256:131a3c0445cc2c02bddb70d4219e255c8cf2967ef3265a3db56249f3a361eb33",
-      "problem": "HI_NGINX: the pin is 10 days behind registry.access.redhat.com/hi/nginx:latest; HI_NGINX: pin HI_NGINX=registry.access.redhat.com/hi/nginx:latest@sha256:131a3c0445cc2c02bddb70d4219e255c8cf2967ef3265a3db56249f3a361eb33 (secure-sign-pqc-operator:versions/*/images.env)"
+      "take": "",
+      "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -2296,7 +2313,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -2308,7 +2325,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -2320,7 +2337,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -2332,7 +2349,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-08T10:15:40Z",
+      "date": "2026-12-09T10:15:37Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -3554,8 +3571,8 @@
     {
       "date": "2026-12-09",
       "repo": "dex",
-      "behind": 0,
-      "age_hours": null
+      "behind": 2,
+      "age_hours": 0.72
     },
     {
       "date": "2026-12-09",
@@ -3608,6 +3625,14 @@
   ],
   "open_prs": [
     {
+      "repo": "dex",
+      "pr": 42,
+      "title": "UPSTREAM: <drop>: Pin ci 3380ca0fec6a",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-09T10:20:06Z",
+      "kind": "ci-pin"
+    },
+    {
       "repo": "fulcio",
       "pr": 56,
       "title": "UPSTREAM: <carry>: Read an in-cluster issuer's keys from the cluster'…",
@@ -3622,6 +3647,14 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 91,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main b6d5fbe6f0a1",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-09T10:36:55Z",
+      "kind": "bump"
     }
   ],
   "carries": [
@@ -3675,6 +3708,13 @@
           "at": "2026-12-08T21:55:12Z",
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
+          "pr": null
+        },
+        {
+          "sha": "dae13a0d4ab22c030a42a08915fd2939353986ba",
+          "at": "2026-12-09T10:32:45Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
           "pr": null
         }
       ]
@@ -3819,6 +3859,13 @@
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
           "pr": null
+        },
+        {
+          "sha": "d98520b926c2b0f2ce12545b9c7c94e30da60ad0",
+          "at": "2026-12-09T10:32:56Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
+          "pr": null
         }
       ]
     },
@@ -3900,6 +3947,13 @@
           "at": "2026-12-08T21:55:37Z",
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
+          "pr": null
+        },
+        {
+          "sha": "6a288856d7601f18b88095efcb5fe7f6f8d11d71",
+          "at": "2026-12-09T10:33:04Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
           "pr": null
         }
       ]
@@ -3990,6 +4044,13 @@
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
           "pr": null
+        },
+        {
+          "sha": "1ab44876a9c4119751ef839e3ad51640c724457e",
+          "at": "2026-12-09T10:33:12Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
+          "pr": null
         }
       ]
     },
@@ -4022,6 +4083,13 @@
           "at": "2026-12-08T21:55:58Z",
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
+          "pr": null
+        },
+        {
+          "sha": "9c863aa50ec6907ddcfa4ece816df306e8eae13b",
+          "at": "2026-12-09T10:33:20Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
           "pr": null
         }
       ]
@@ -4127,6 +4195,13 @@
           "at": "2026-12-08T21:56:06Z",
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
+          "pr": null
+        },
+        {
+          "sha": "ca07af4c5bf18a0faf9182197acc66d2fe43a528",
+          "at": "2026-12-09T10:33:28Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
           "pr": null
         }
       ]
@@ -4287,6 +4362,13 @@
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
           "pr": null
+        },
+        {
+          "sha": "b1021725cd01c44d6fd85622066319e1bac199cc",
+          "at": "2026-12-09T10:33:36Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
+          "pr": null
         }
       ]
     },
@@ -4340,6 +4422,13 @@
           "at": "2026-12-08T21:56:22Z",
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
+          "pr": null
+        },
+        {
+          "sha": "84dfc5a994cda30519b02645f8245af96ed51a9d",
+          "at": "2026-12-09T10:33:43Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
           "pr": null
         }
       ]
@@ -4444,10 +4533,17 @@
           "label": "drop",
           "title": "Pin ci 71900dd23fe5",
           "pr": null
+        },
+        {
+          "sha": "b6d5fbe6f0a137eb5890f894f563dc1e83a76803",
+          "at": "2026-12-09T10:33:51Z",
+          "label": "drop",
+          "title": "Pin ci 3380ca0fec6a",
+          "pr": null
         }
       ]
     }
   ],
   "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.78"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.79"
 }
