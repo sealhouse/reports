@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T18:03:14Z",
-  "last_attempt_at": "2026-12-09T18:03:14Z",
+  "last_collected_at": "2026-12-09T19:02:34Z",
+  "last_attempt_at": "2026-12-09T19:02:34Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,15 +339,15 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48368506233",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48380604078",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 17,
-      "images": 15,
-      "alphas": 5,
-      "prs": 46,
-      "hands_off": 43,
-      "runs": 111,
+      "images": 17,
+      "alphas": 6,
+      "prs": 51,
+      "hands_off": 47,
+      "runs": 126,
       "runs_failed": 0
     }
   ],
@@ -1202,6 +1202,29 @@
             "sync_to_image": null,
             "image_to_bump": 0.46,
             "bump_to_alpha": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.85",
+      "at": "2026-12-09T18:19:40Z",
+      "operator_commit": "fad0da892bfa9e4ff46673f17ba825d8b3b71b51",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "964d41094d807159652117b3ce4903f8024af3e3",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-09T17:08:41Z",
+          "bump_at": "2026-12-09T17:47:21Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.64,
+            "bump_to_alpha": 0.54
           }
         }
       ]
@@ -3647,7 +3670,7 @@
       "date": "2026-12-09",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 3.55
+      "age_hours": 4.54
     },
     {
       "date": "2026-12-09",
@@ -3689,7 +3712,7 @@
       "date": "2026-12-09",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 3.48
+      "age_hours": 4.47
     },
     {
       "date": "2026-12-09",
@@ -3706,6 +3729,14 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 97,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 2ca5284fa467",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-09T18:41:41Z",
+      "kind": "bump"
     }
   ],
   "carries": [
@@ -3780,6 +3811,13 @@
           "at": "2026-12-09T17:07:16Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "6c08cf0bafc0db5b3c8bc0f1573b80ea18574407",
+          "at": "2026-12-09T18:42:16Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         }
       ]
@@ -4310,6 +4348,13 @@
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
           "pr": null
+        },
+        {
+          "sha": "2ca5284fa467aaa988ff1163bf3f566ceb6bc2dc",
+          "at": "2026-12-09T18:38:31Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
+          "pr": null
         }
       ]
     },
@@ -4565,6 +4610,13 @@
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
           "pr": null
+        },
+        {
+          "sha": "712a9aca6e8001b08efbbf74c495341c494ac61d",
+          "at": "2026-12-09T18:38:37Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
+          "pr": null
         }
       ]
     },
@@ -4693,6 +4745,60 @@
       ]
     }
   ],
-  "replaces": [],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.84"
+  "replaces": [
+    {
+      "module": "github.com/sigstore/fulcio",
+      "fork_module": "github.com/sealhouse/fulcio",
+      "version": "v1.10.3-rhtas.1",
+      "drop": "carry=56",
+      "reason": "In-cluster issuer for Rekor's identity entries",
+      "condition": {
+        "kind": "carry",
+        "number": 56,
+        "url": "https://github.com/sealhouse/fulcio/pull/56",
+        "released": null
+      },
+      "consumers": [
+        {
+          "repo": "cosign",
+          "state": "applied",
+          "files": [
+            {
+              "path": "go.mod",
+              "replaced": "github.com/sealhouse/fulcio v1.10.3-rhtas.1",
+              "state": "applied"
+            }
+          ]
+        },
+        {
+          "repo": "rekor-tiles",
+          "state": "applied",
+          "files": [
+            {
+              "path": "go.mod",
+              "replaced": "github.com/sealhouse/fulcio v1.10.3-rhtas.1",
+              "state": "applied"
+            }
+          ]
+        },
+        {
+          "repo": "sigstore-go",
+          "state": "applied",
+          "files": [
+            {
+              "path": "examples/oci-image-verification/go.mod",
+              "replaced": "github.com/sealhouse/fulcio v1.10.3-rhtas.1",
+              "state": "applied"
+            },
+            {
+              "path": "go.mod",
+              "replaced": "github.com/sealhouse/fulcio v1.10.3-rhtas.1",
+              "state": "applied"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.85"
 }
