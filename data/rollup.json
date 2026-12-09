@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-09",
-  "last_collected_at": "2026-12-09T15:02:01Z",
-  "last_attempt_at": "2026-12-09T15:02:01Z",
+  "last_collected_at": "2026-12-09T16:02:08Z",
+  "last_attempt_at": "2026-12-09T16:02:08Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -339,15 +339,15 @@
       "date": "2026-12-09",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48330771523",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48343424898",
       "syncs": 6,
       "syncs_closed": 0,
       "upstream_commits": 17,
       "images": 10,
       "alphas": 3,
-      "prs": 31,
-      "hands_off": 29,
-      "runs": 73,
+      "prs": 32,
+      "hands_off": 30,
+      "runs": 76,
       "runs_failed": 0
     }
   ],
@@ -3618,7 +3618,7 @@
       "date": "2026-12-09",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 0.53
+      "age_hours": 1.53
     },
     {
       "date": "2026-12-09",
@@ -3660,7 +3660,7 @@
       "date": "2026-12-09",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 0.46
+      "age_hours": 1.46
     },
     {
       "date": "2026-12-09",
@@ -3677,14 +3677,6 @@
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
       "kind": "other"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 92,
-      "title": "Pin ci 7635de199e1c",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-09T14:52:23Z",
-      "kind": "ci-pin"
     }
   ],
   "carries": [
