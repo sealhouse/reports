@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T16:02:10Z",
-  "last_attempt_at": "2026-12-10T16:02:10Z",
+  "last_collected_at": "2026-12-10T17:02:02Z",
+  "last_attempt_at": "2026-12-10T17:02:02Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,15 +354,15 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48587172989",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48599763300",
       "syncs": 5,
       "syncs_closed": 0,
       "upstream_commits": 7,
-      "images": 4,
+      "images": 9,
       "alphas": 4,
-      "prs": 9,
-      "hands_off": 7,
-      "runs": 42,
+      "prs": 21,
+      "hands_off": 18,
+      "runs": 66,
       "runs_failed": 0
     }
   ],
@@ -3887,7 +3887,7 @@
       "date": "2026-12-10",
       "repo": "dex",
       "behind": 4,
-      "age_hours": 9.61
+      "age_hours": 10.61
     },
     {
       "date": "2026-12-10",
@@ -3905,7 +3905,7 @@
       "date": "2026-12-10",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 1.73
+      "age_hours": 2.73
     },
     {
       "date": "2026-12-10",
@@ -3938,7 +3938,32 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 103,
+      "title": "Bump the 2.0 fulcio image to fulcio rhtas/main 05ce615b1cbe",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-10T16:50:46Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 104,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 3a096ce89a65",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-10T16:50:51Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 105,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 104bd6804d17",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-10T16:50:51Z",
+      "kind": "bump"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -3998,6 +4023,13 @@
           "label": "drop",
           "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
+        },
+        {
+          "sha": "96a2249ded804cc11cf24689ae047944a6bc2d9f",
+          "at": "2026-12-10T16:50:11Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
+          "pr": null
         }
       ]
     },
@@ -4037,6 +4069,13 @@
           "at": "2026-12-09T17:04:36Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "95ae730e9067eddf6c0e5d4bd704396197e0675d",
+          "at": "2026-12-10T16:48:34Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
@@ -4119,6 +4158,13 @@
           "at": "2026-12-09T17:04:44Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "05ce615b1cbeacaef8e6faf6f926cad92803596e",
+          "at": "2026-12-10T16:47:42Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
@@ -4222,6 +4268,13 @@
           "at": "2026-12-09T17:02:57Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "f13326db7331f89d1f0acd59071270fd78424140",
+          "at": "2026-12-10T16:45:33Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
@@ -4333,6 +4386,13 @@
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
           "pr": null
+        },
+        {
+          "sha": "c2b4c0e5e1870b31b23de9a7ef221175c4ec0d0e",
+          "at": "2026-12-10T16:47:49Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
+          "pr": null
         }
       ]
     },
@@ -4386,6 +4446,13 @@
           "at": "2026-12-09T17:03:08Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "e1dcd06421262b2cdebdb54c075e44e5073bad94",
+          "at": "2026-12-10T16:45:41Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
@@ -4456,6 +4523,13 @@
           "at": "2026-12-09T17:05:28Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "104bd6804d1762df62b0001e9d242b92d10e578e",
+          "at": "2026-12-10T16:47:56Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
@@ -4637,6 +4711,13 @@
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
           "pr": null
+        },
+        {
+          "sha": "b7f535559ae4ca6afbd5c80b94f78b3d0c219bfb",
+          "at": "2026-12-10T16:48:02Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
+          "pr": null
         }
       ]
     },
@@ -4698,6 +4779,13 @@
           "label": "drop",
           "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
+        },
+        {
+          "sha": "ac376724a83c9e25de68f9fa97b43f0024c232bb",
+          "at": "2026-12-10T16:48:08Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
+          "pr": null
         }
       ]
     },
@@ -4744,6 +4832,13 @@
           "at": "2026-12-09T17:05:58Z",
           "label": "drop",
           "title": "Pin ci 7ffee2f7c149",
+          "pr": null
+        },
+        {
+          "sha": "3a096ce89a65b658c3f55ed1e244c20ac74a7106",
+          "at": "2026-12-10T16:48:14Z",
+          "label": "drop",
+          "title": "Pin ci 67c69b524b99",
           "pr": null
         }
       ]
