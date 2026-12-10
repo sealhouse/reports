@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T17:02:02Z",
-  "last_attempt_at": "2026-12-10T17:02:02Z",
+  "last_collected_at": "2026-12-10T18:32:45Z",
+  "last_attempt_at": "2026-12-10T18:32:45Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,16 +354,16 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48599763300",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48616948810",
       "syncs": 5,
       "syncs_closed": 0,
       "upstream_commits": 7,
       "images": 9,
-      "alphas": 4,
-      "prs": 21,
-      "hands_off": 18,
-      "runs": 66,
-      "runs_failed": 0
+      "alphas": 7,
+      "prs": 24,
+      "hands_off": 21,
+      "runs": 79,
+      "runs_failed": 1
     }
   ],
   "alphas": [
@@ -1344,6 +1344,58 @@
       "at": "2026-12-10T15:17:52Z",
       "operator_commit": "093048c95403d1175f5e1653c823b0d224eef810",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.93",
+      "at": "2026-12-10T17:42:49Z",
+      "operator_commit": "033b01903bdbd501d3a803c4307e31262e50ee0b",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.94",
+      "at": "2026-12-10T18:13:38Z",
+      "operator_commit": "6b1f44f095bddbb7674718aa50b3a68b39e047e9",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "05ce615b1cbeacaef8e6faf6f926cad92803596e",
+          "upstream": null,
+          "synced_at": "2026-12-09T14:36:01Z",
+          "image_at": "2026-12-10T16:50:08Z",
+          "bump_at": "2026-12-10T17:59:11Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": 26.24,
+            "image_to_bump": 1.15,
+            "bump_to_alpha": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.95",
+      "at": "2026-12-10T18:28:56Z",
+      "operator_commit": "f206aa0f81b27ba12dafaf932df609c78ae6fc00",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "3a096ce89a65b658c3f55ed1e244c20ac74a7106",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-10T16:50:12Z",
+          "bump_at": "2026-12-10T18:11:04Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 1.35,
+            "bump_to_alpha": 0.3
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -1587,6 +1639,16 @@
       "to": "2026-12-08T22:13:10Z",
       "hours": 15.97,
       "run": "https://github.com/sealhouse/ci/actions/runs/48000676603"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "branch": "main",
+      "step": "merge / promote / Promote",
+      "from": "2026-12-10T16:58:19Z",
+      "to": "2026-12-10T18:13:27Z",
+      "hours": 1.25,
+      "run": "https://github.com/sealhouse/secure-sign-pqc-operator/actions/runs/48599387822"
     }
   ],
   "nightly": [
@@ -3880,14 +3942,14 @@
     {
       "date": "2026-12-10",
       "repo": "cosign",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.19
     },
     {
       "date": "2026-12-10",
       "repo": "dex",
       "behind": 4,
-      "age_hours": 10.61
+      "age_hours": 12.12
     },
     {
       "date": "2026-12-10",
@@ -3905,7 +3967,7 @@
       "date": "2026-12-10",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 2.73
+      "age_hours": 4.24
     },
     {
       "date": "2026-12-10",
@@ -3940,28 +4002,20 @@
   ],
   "open_prs": [
     {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 103,
-      "title": "Bump the 2.0 fulcio image to fulcio rhtas/main 05ce615b1cbe",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-10T16:50:46Z",
-      "kind": "bump"
+      "repo": "ci",
+      "pr": 77,
+      "title": "Retry GitHub API errors, pick up a branch or PR a failed run left, an…",
+      "author": "knrc",
+      "opened_at": "2026-12-10T18:25:12Z",
+      "kind": "other"
     },
     {
       "repo": "secure-sign-pqc-operator",
-      "pr": 104,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 3a096ce89a65",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-10T16:50:51Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 105,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 104bd6804d17",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-10T16:50:51Z",
-      "kind": "bump"
+      "pr": 106,
+      "title": "Promote again as a no-op when the alpha is already the candidate",
+      "author": "knrc",
+      "opened_at": "2026-12-10T18:26:39Z",
+      "kind": "other"
     }
   ],
   "carries": [
@@ -4899,5 +4953,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.92"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.95"
 }
