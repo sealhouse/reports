@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T00:03:53Z",
-  "last_attempt_at": "2026-12-10T00:03:53Z",
+  "last_collected_at": "2026-12-10T01:00:59Z",
+  "last_attempt_at": "2026-12-10T01:00:59Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,7 +354,7 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48435698923",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48444648744",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -362,7 +362,7 @@
       "alphas": 0,
       "prs": 0,
       "hands_off": 0,
-      "runs": 0,
+      "runs": 2,
       "runs_failed": 0
     }
   ],
@@ -3774,13 +3774,13 @@
       "date": "2026-12-10",
       "repo": "cosign",
       "behind": 1,
-      "age_hours": 4.23
+      "age_hours": 5.18
     },
     {
       "date": "2026-12-10",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 9.56
+      "age_hours": 10.52
     },
     {
       "date": "2026-12-10",
@@ -3810,7 +3810,7 @@
       "date": "2026-12-10",
       "repo": "rekor-tiles",
       "behind": 1,
-      "age_hours": 1.88
+      "age_hours": 2.83
     },
     {
       "date": "2026-12-10",
@@ -3822,13 +3822,13 @@
       "date": "2026-12-10",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 9.49
+      "age_hours": 10.44
     },
     {
       "date": "2026-12-10",
       "repo": "timestamp-authority",
       "behind": 1,
-      "age_hours": 3.22
+      "age_hours": 4.18
     }
   ],
   "open_prs": [
@@ -3838,6 +3838,14 @@
       "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
       "author": "fghanmi",
       "opened_at": "2026-12-02T10:12:11Z",
+      "kind": "other"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 99,
+      "title": "Gather CertificatesExpiring across components, so any component with …",
+      "author": "knrc",
+      "opened_at": "2026-12-10T00:52:23Z",
       "kind": "other"
     }
   ],

@@ -8,22 +8,69 @@
     "to": "2026-12-11T00:00:00Z"
   },
   "run": {
-    "id": "48435698923",
-    "url": "https://github.com/sealhouse/ci/actions/runs/48435698923",
+    "id": "48444648744",
+    "url": "https://github.com/sealhouse/ci/actions/runs/48444648744",
     "ci": "b413ed39bbc5d7cd71ba99fe83bae89154a79be9",
-    "collected_at": "2026-12-10T00:03:53Z"
+    "collected_at": "2026-12-10T01:00:59Z"
   },
   "syncs": [],
   "images": [],
   "prs": [],
   "alphas": [],
-  "runs": [],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 48442507739,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "b413ed39bbc5d7cd71ba99fe83bae89154a79be9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-10T00:45:09Z",
+      "updated_at": "2026-12-10T00:45:31Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/48442507739",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48442512129,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "b413ed39bbc5d7cd71ba99fe83bae89154a79be9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-10T00:45:11Z",
+      "updated_at": "2026-12-10T00:45:26Z",
+      "url": "https://github.com/sealhouse/ci/actions/runs/48442512129",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-10T00:03:53Z",
+    "at": "2026-12-10T01:00:59Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.88",
     "behind": [
       {
@@ -1145,6 +1192,14 @@
         "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
         "author": "fghanmi",
         "opened_at": "2026-12-02T10:12:11Z",
+        "kind": "other"
+      },
+      {
+        "repo": "secure-sign-pqc-operator",
+        "pr": 99,
+        "title": "Gather CertificatesExpiring across components, so any component with …",
+        "author": "knrc",
+        "opened_at": "2026-12-10T00:52:23Z",
         "kind": "other"
       }
     ]
