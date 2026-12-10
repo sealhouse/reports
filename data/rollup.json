@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T04:01:02Z",
-  "last_attempt_at": "2026-12-10T04:01:02Z",
+  "last_collected_at": "2026-12-10T05:01:16Z",
+  "last_attempt_at": "2026-12-10T05:01:16Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,15 +354,15 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48468616357",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48476169774",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 0,
-      "alphas": 0,
+      "alphas": 1,
       "prs": 1,
       "hands_off": 0,
-      "runs": 3,
+      "runs": 5,
       "runs_failed": 0
     }
   ],
@@ -1277,6 +1277,12 @@
       "csv": "secure-sign-pqc-operator.v0.1.0-alpha.88",
       "at": "2026-12-09T23:46:19Z",
       "operator_commit": "7658e2facf9ca0c2dddc9872fbe818f468682e56",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.89",
+      "at": "2026-12-10T04:09:42Z",
+      "operator_commit": "2682f5427b49a6f093db07928dcbc59c3f2a2c7d",
       "components": []
     }
   ],
@@ -3774,13 +3780,13 @@
       "date": "2026-12-10",
       "repo": "cosign",
       "behind": 3,
-      "age_hours": 8.18
+      "age_hours": 9.19
     },
     {
       "date": "2026-12-10",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 13.52
+      "age_hours": 14.52
     },
     {
       "date": "2026-12-10",
@@ -3810,7 +3816,7 @@
       "date": "2026-12-10",
       "repo": "rekor-tiles",
       "behind": 1,
-      "age_hours": 5.83
+      "age_hours": 6.83
     },
     {
       "date": "2026-12-10",
@@ -3822,13 +3828,13 @@
       "date": "2026-12-10",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 13.45
+      "age_hours": 14.45
     },
     {
       "date": "2026-12-10",
       "repo": "timestamp-authority",
       "behind": 1,
-      "age_hours": 7.18
+      "age_hours": 8.18
     }
   ],
   "open_prs": [
@@ -4902,5 +4908,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.88"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.89"
 }
