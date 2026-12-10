@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T10:01:12Z",
-  "last_attempt_at": "2026-12-10T10:01:12Z",
+  "last_collected_at": "2026-12-10T11:01:33Z",
+  "last_attempt_at": "2026-12-10T11:01:33Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,7 +354,7 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48520384432",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48530849337",
       "syncs": 5,
       "syncs_closed": 0,
       "upstream_commits": 7,
@@ -362,8 +362,8 @@
       "alphas": 3,
       "prs": 8,
       "hands_off": 7,
-      "runs": 36,
-      "runs_failed": 0
+      "runs": 37,
+      "runs_failed": 1
     }
   ],
   "alphas": [
@@ -1581,6 +1581,16 @@
       "to": "2026-12-08T22:13:10Z",
       "hours": 15.97,
       "run": "https://github.com/sealhouse/ci/actions/runs/48000676603"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "branch": "main",
+      "step": "microshift (5.0) / E2E",
+      "from": "2026-12-10T08:45:08Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/sealhouse/ci/actions/runs/48507590017"
     }
   ],
   "nightly": [
@@ -2101,7 +2111,7 @@
     },
     {
       "date": "2026-12-10",
-      "conclusion": null,
+      "conclusion": "failure",
       "url": "https://github.com/sealhouse/ci/actions/runs/48507590017",
       "jobs": {
         "changes": "success",
@@ -2117,8 +2127,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -2343,6 +2354,16 @@
       "sys_mib": "30.1",
       "kills": "15",
       "result": "pass"
+    },
+    {
+      "date": "2026-12-10T10:12:36Z",
+      "commit": "2b918a1bce59",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.91",
+      "goroutines": "170",
+      "heap_mib": "13.1",
+      "sys_mib": "34.1",
+      "kills": "13",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -2503,43 +2524,43 @@
   ],
   "pins": [
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
-      "state": "stale",
-      "pinned": "1.27.4",
-      "pinned_built": "2026-12-02T02:32:04Z",
+      "state": "ok",
+      "pinned": "1.27.5",
+      "pinned_built": "2026-12-09T05:31:06Z",
       "latest": "1.27.5",
-      "latest_built": "2026-12-09T05:31:06Z",
-      "take": "registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:80546248b8b4d830b565cf7b06c0f6be5d90e75092c9ac2eae74f142ce992be7",
-      "problem": "HI_GO_BUILDER: registry.access.redhat.com/hi/go:1.27-fips-builder has 1.27.5, the pin 1.27.4; HI_GO_BUILDER: the pin is 7 days behind registry.access.redhat.com/hi/go:1.27-fips-builder; HI_GO_BUILDER: pin HI_GO_BUILDER=registry.access.redhat.com/hi/go:1.27-fips-builder@sha256:80546248b8b4d830b565cf7b06c0f6be5d90e75092c9ac2eae74f142ce992be7 (secure-sign-pqc-operator:.github/workflows/sealhouse-resilience.yaml moves with GO in tools.lock)"
+      "latest_built": "2026-12-10T01:22:07Z",
+      "take": "",
+      "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
       "pinned": "2.43",
       "pinned_built": "2026-12-07T21:08:52Z",
       "latest": "2.43",
-      "latest_built": "2026-12-07T21:08:52Z",
+      "latest_built": "2026-12-10T03:44:13Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.30.8",
       "pinned_built": "2026-12-07T22:51:20Z",
       "latest": "1.30.8",
-      "latest_built": "2026-12-07T22:51:20Z",
+      "latest_built": "2026-12-10T09:02:58Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -2551,7 +2572,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -2563,7 +2584,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -2575,7 +2596,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -2587,13 +2608,13 @@
       "problem": ""
     },
     {
-      "date": "2026-12-09T10:15:37Z",
+      "date": "2026-12-10T10:15:33Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
-      "pinned": "1.27.4",
+      "pinned": "1.27.5",
       "pinned_built": "",
-      "latest": "1.27.4",
+      "latest": "1.27.5",
       "latest_built": "",
       "take": "",
       "problem": ""
@@ -3869,8 +3890,8 @@
     {
       "date": "2026-12-10",
       "repo": "dex",
-      "behind": 1,
-      "age_hours": 3.59
+      "behind": 3,
+      "age_hours": 4.6
     },
     {
       "date": "2026-12-10",
