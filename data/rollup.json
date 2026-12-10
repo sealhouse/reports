@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-10",
-  "last_collected_at": "2026-12-10T15:01:12Z",
-  "last_attempt_at": "2026-12-10T15:01:12Z",
+  "last_collected_at": "2026-12-10T16:02:10Z",
+  "last_attempt_at": "2026-12-10T16:02:10Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -354,16 +354,16 @@
       "date": "2026-12-10",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48574715283",
+      "run": "https://github.com/sealhouse/ci/actions/runs/48587172989",
       "syncs": 5,
       "syncs_closed": 0,
       "upstream_commits": 7,
       "images": 4,
-      "alphas": 3,
-      "prs": 8,
+      "alphas": 4,
+      "prs": 9,
       "hands_off": 7,
-      "runs": 39,
-      "runs_failed": 1
+      "runs": 42,
+      "runs_failed": 0
     }
   ],
   "alphas": [
@@ -1338,6 +1338,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.92",
+      "at": "2026-12-10T15:17:52Z",
+      "operator_commit": "093048c95403d1175f5e1653c823b0d224eef810",
+      "components": []
     }
   ],
   "incidents": [
@@ -1581,16 +1587,6 @@
       "to": "2026-12-08T22:13:10Z",
       "hours": 15.97,
       "run": "https://github.com/sealhouse/ci/actions/runs/48000676603"
-    },
-    {
-      "repo": "ci",
-      "workflow": "sealhouse-nightly",
-      "branch": "main",
-      "step": "microshift (5.0) / E2E",
-      "from": "2026-12-10T08:45:08Z",
-      "to": null,
-      "hours": null,
-      "run": "https://github.com/sealhouse/ci/actions/runs/48507590017"
     }
   ],
   "nightly": [
@@ -2111,7 +2107,7 @@
     },
     {
       "date": "2026-12-10",
-      "conclusion": "failure",
+      "conclusion": "success",
       "url": "https://github.com/sealhouse/ci/actions/runs/48507590017",
       "jobs": {
         "changes": "success",
@@ -2121,7 +2117,7 @@
         "microshift (4.20)": "success",
         "microshift (4.21)": "success",
         "microshift (4.22)": "success",
-        "microshift (5.0)": "failure",
+        "microshift (5.0)": "success",
         "rebuild (cosign)": "success",
         "rebuild (dex)": "success",
         "rebuild (fulcio)": "success",
@@ -3891,7 +3887,7 @@
       "date": "2026-12-10",
       "repo": "dex",
       "behind": 4,
-      "age_hours": 8.59
+      "age_hours": 9.61
     },
     {
       "date": "2026-12-10",
@@ -3909,7 +3905,7 @@
       "date": "2026-12-10",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 0.72
+      "age_hours": 1.73
     },
     {
       "date": "2026-12-10",
@@ -3942,16 +3938,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 51,
-      "title": "Deploy Fulcio with spec.fulcio.enabled, issuing ML-DSA certificates from an operator-managed CA",
-      "author": "fghanmi",
-      "opened_at": "2026-12-02T10:12:11Z",
-      "kind": "other"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -4817,5 +4804,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.91"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.92"
 }
