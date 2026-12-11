@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first": "2026-11-17",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "last_collected_at": "2026-12-10T19:02:05Z",
-  "last_attempt_at": "2026-12-10T19:02:05Z",
+  "last_attempt_at": "2026-12-11T02:50:17Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -364,6 +364,11 @@
       "hands_off": 32,
       "runs": 106,
       "runs_failed": 1
+    },
+    {
+      "date": "2026-12-11",
+      "status": "failed",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48700823668"
     }
   ],
   "alphas": [
