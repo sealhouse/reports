@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-11",
-  "last_collected_at": "2026-12-11T15:02:05Z",
-  "last_attempt_at": "2026-12-11T15:02:05Z",
+  "last_collected_at": "2026-12-11T17:01:36Z",
+  "last_attempt_at": "2026-12-11T17:01:36Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -369,15 +369,15 @@
       "date": "2026-12-11",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/48808513013",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48831293018",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 8,
       "images": 12,
       "alphas": 2,
-      "prs": 30,
+      "prs": 31,
       "hands_off": 24,
-      "runs": 78,
+      "runs": 79,
       "runs_failed": 3
     }
   ],
@@ -4163,7 +4163,7 @@
       "date": "2026-12-11",
       "repo": "dex",
       "behind": 1,
-      "age_hours": 1.97
+      "age_hours": 3.97
     },
     {
       "date": "2026-12-11",
@@ -4193,7 +4193,7 @@
       "date": "2026-12-11",
       "repo": "rekor-tiles",
       "behind": 2,
-      "age_hours": 7.1
+      "age_hours": 9.09
     },
     {
       "date": "2026-12-11",
@@ -4214,7 +4214,16 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 117,
+      "title": "Move shared instance and key test helpers out of install_test.go",
+      "author": "knrc",
+      "opened_at": "2026-12-11T16:47:42Z",
+      "kind": "other"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
