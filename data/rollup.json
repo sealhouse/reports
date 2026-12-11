@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-11",
-  "last_collected_at": "2026-12-11T03:25:15Z",
-  "last_attempt_at": "2026-12-11T03:25:15Z",
+  "last_collected_at": "2026-12-11T05:01:24Z",
+  "last_attempt_at": "2026-12-11T05:01:24Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -369,7 +369,7 @@
       "date": "2026-12-11",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/48705238846",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48717389745",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -2243,7 +2243,7 @@
     },
     {
       "date": "2026-12-11",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/48699405417",
       "jobs": {
         "changes": "success",
@@ -2259,8 +2259,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -2494,6 +2495,16 @@
       "heap_mib": "13.1",
       "sys_mib": "34.1",
       "kills": "13",
+      "result": "pass"
+    },
+    {
+      "date": "2026-12-11T04:02:39Z",
+      "commit": "56168b040545",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.99",
+      "goroutines": "171",
+      "heap_mib": "10.4",
+      "sys_mib": "30.3",
+      "kills": "16",
       "result": "pass"
     }
   ],
@@ -4083,13 +4094,13 @@
       "date": "2026-12-11",
       "repo": "cosign",
       "behind": 3,
-      "age_hours": 9.06
+      "age_hours": 10.67
     },
     {
       "date": "2026-12-11",
       "repo": "dex",
       "behind": 4,
-      "age_hours": 20.99
+      "age_hours": 22.6
     },
     {
       "date": "2026-12-11",
@@ -4107,7 +4118,7 @@
       "date": "2026-12-11",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 13.12
+      "age_hours": 14.72
     },
     {
       "date": "2026-12-11",
