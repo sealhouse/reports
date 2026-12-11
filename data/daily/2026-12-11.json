@@ -8,10 +8,10 @@
     "to": "2026-12-12T00:00:00Z"
   },
   "run": {
-    "id": "48842447461",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48842447461",
+    "id": "48853443712",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48853443712",
     "ci": "9a500d27d0ef80460b06e77965645b42637fecf8",
-    "collected_at": "2026-12-11T18:01:43Z"
+    "collected_at": "2026-12-11T19:02:45Z"
   },
   "syncs": [
     {
@@ -177,6 +177,56 @@
       "digest": "sha256:a3b0e9184b547ba8b4895b9320f412b21cbd23504b181bd0e44b922a1d26b053",
       "at": "2026-12-11T13:42:59Z",
       "run": "https://github.com/securesign-pqc/timestamp-authority/actions/runs/48763456463"
+    },
+    {
+      "repo": "fulcio",
+      "commit": "480932694e9c9f1289b63ea19669d7fcacccd184",
+      "branch": "rhtas/main",
+      "image": "fulcio",
+      "pushed": false,
+      "digest": null,
+      "at": "2026-12-11T18:16:37Z",
+      "run": "https://github.com/securesign-pqc/fulcio/actions/runs/48845300525"
+    },
+    {
+      "repo": "rekor-tiles",
+      "commit": "26e3a06fefdbdf90171582d38e9ddea2b7187a19",
+      "branch": "rhtas/main",
+      "image": "rekor-v3",
+      "pushed": false,
+      "digest": null,
+      "at": "2026-12-11T18:17:03Z",
+      "run": "https://github.com/securesign-pqc/rekor-tiles/actions/runs/48845348007"
+    },
+    {
+      "repo": "timestamp-authority",
+      "commit": "f66f84d7b8d0ac932f1503aeee5a6723ce188664",
+      "branch": "rhtas/main",
+      "image": "tsa",
+      "pushed": false,
+      "digest": null,
+      "at": "2026-12-11T18:17:35Z",
+      "run": "https://github.com/securesign-pqc/timestamp-authority/actions/runs/48845453946"
+    },
+    {
+      "repo": "dex",
+      "commit": "13f2fd5eb60948a0d1839898f83d3dcacc7d42b7",
+      "branch": "rhtas/main",
+      "image": "dex",
+      "pushed": false,
+      "digest": null,
+      "at": "2026-12-11T18:17:38Z",
+      "run": "https://github.com/securesign-pqc/dex/actions/runs/48845285580"
+    },
+    {
+      "repo": "cosign",
+      "commit": "f85a9aae958ca89bfd728ad4146069de9a1b86c5",
+      "branch": "rhtas/main",
+      "image": "cosign",
+      "pushed": false,
+      "digest": null,
+      "at": "2026-12-11T18:19:24Z",
+      "run": "https://github.com/securesign-pqc/cosign/actions/runs/48845732356"
     }
   ],
   "prs": [
@@ -291,6 +341,30 @@
       "hands_off": true
     },
     {
+      "repo": "cosign",
+      "pr": 72,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T17:59:19Z",
+      "closed_at": "2026-12-11T18:10:54Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "cosign",
+      "pr": 73,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:11:43Z",
+      "closed_at": "2026-12-11T18:17:55Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "dex",
       "pr": 49,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -327,6 +401,30 @@
       "hands_off": true
     },
     {
+      "repo": "dex",
+      "pr": 52,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T17:59:28Z",
+      "closed_at": "2026-12-11T18:10:57Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "dex",
+      "pr": 53,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:11:53Z",
+      "closed_at": "2026-12-11T18:15:26Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "fulcio",
       "pr": 63,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -351,6 +449,30 @@
       "hands_off": true
     },
     {
+      "repo": "fulcio",
+      "pr": 65,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T17:59:36Z",
+      "closed_at": "2026-12-11T18:11:00Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "fulcio",
+      "pr": 66,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:02Z",
+      "closed_at": "2026-12-11T18:15:32Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "go-oidc",
       "pr": 31,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -370,6 +492,30 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-11T10:20:09Z",
       "closed_at": "2026-12-11T10:21:37Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "go-oidc",
+      "pr": 33,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T17:59:45Z",
+      "closed_at": "2026-12-11T18:11:03Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "go-oidc",
+      "pr": 34,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:10Z",
+      "closed_at": "2026-12-11T18:13:23Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -411,6 +557,30 @@
       "hands_off": true
     },
     {
+      "repo": "go-tuf",
+      "pr": 52,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T17:59:53Z",
+      "closed_at": "2026-12-11T18:11:06Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "go-tuf",
+      "pr": 53,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:19Z",
+      "closed_at": "2026-12-11T18:15:39Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "protobuf-specs",
       "pr": 51,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -430,6 +600,30 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-11T10:20:27Z",
       "closed_at": "2026-12-11T10:21:45Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "protobuf-specs",
+      "pr": 53,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:01Z",
+      "closed_at": "2026-12-11T18:11:09Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "protobuf-specs",
+      "pr": 54,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:27Z",
+      "closed_at": "2026-12-11T18:13:29Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -456,6 +650,30 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-11T10:20:36Z",
       "closed_at": "2026-12-11T10:24:18Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "rekor-tiles",
+      "pr": 57,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:10Z",
+      "closed_at": "2026-12-11T18:11:12Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "rekor-tiles",
+      "pr": 58,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:36Z",
+      "closed_at": "2026-12-11T18:15:46Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -581,6 +799,42 @@
       "hands_off": false
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 118,
+      "title": "Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:45Z",
+      "closed_at": "2026-12-11T18:11:15Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 119,
+      "title": "Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:13:14Z",
+      "closed_at": "2026-12-11T18:24:24Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 120,
+      "title": "Fill the PR lane's Go cache from the merge lane",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-11T18:28:34Z",
+      "closed_at": "2026-12-11T18:42:29Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
       "repo": "sigstore",
       "pr": 48,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -600,6 +854,30 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-11T10:20:45Z",
       "closed_at": "2026-12-11T10:24:25Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "sigstore",
+      "pr": 50,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:18Z",
+      "closed_at": "2026-12-11T18:11:18Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "sigstore",
+      "pr": 51,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:45Z",
+      "closed_at": "2026-12-11T18:15:53Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -631,6 +909,30 @@
       "hands_off": true
     },
     {
+      "repo": "sigstore-go",
+      "pr": 56,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:27Z",
+      "closed_at": "2026-12-11T18:11:21Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "sigstore-go",
+      "pr": 57,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:12:55Z",
+      "closed_at": "2026-12-11T18:15:58Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
       "repo": "timestamp-authority",
       "pr": 52,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -650,6 +952,30 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-11T10:21:05Z",
       "closed_at": "2026-12-11T10:25:13Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 54,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:00:36Z",
+      "closed_at": "2026-12-11T18:11:24Z",
+      "merged": false,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "timestamp-authority",
+      "pr": 55,
+      "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+      "kind": "ci-pin",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-11T18:13:04Z",
+      "closed_at": "2026-12-11T18:16:22Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -3449,11 +3775,769 @@
       "event": "push",
       "branch": "main",
       "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:59:09Z",
+      "updated_at": "2026-12-11T18:00:48Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48842265197",
+      "jobs": [
+        "repin"
+      ],
+      "steps": {
+        "repin / Set up job": "success",
+        "repin / Scripts": "success",
+        "repin / Pin": "success",
+        "repin / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-repin",
+      "id": 48844545977,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:11:27Z",
+      "updated_at": "2026-12-11T18:13:18Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48844545977",
+      "jobs": [
+        "repin"
+      ],
+      "steps": {
+        "repin / Set up job": "success",
+        "repin / Scripts": "success",
+        "repin / Pin": "success",
+        "repin / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48844855260,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:13:09Z",
+      "updated_at": "2026-12-11T18:13:40Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48844855260",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "go-oidc",
+      "workflow": "sealhouse-merge",
+      "id": 48844905683,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "e4c53e3e035a648ee7375118921546226a500f22",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:13:26Z",
+      "updated_at": "2026-12-11T18:13:53Z",
+      "url": "https://github.com/securesign-pqc/go-oidc/actions/runs/48844905683",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "protobuf-specs",
+      "workflow": "sealhouse-merge",
+      "id": 48844925870,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "a0ee6f63af4a8ed04c466d03494e743537abe132",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:13:32Z",
+      "updated_at": "2026-12-11T18:14:04Z",
+      "url": "https://github.com/securesign-pqc/protobuf-specs/actions/runs/48844925870",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48845233582,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:13Z",
+      "updated_at": "2026-12-11T18:16:07Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48845233582",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48845277663,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-11T18:15:27Z",
+      "updated_at": "2026-12-11T18:15:37Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48845277663",
+      "jobs": [],
+      "steps": {}
+    },
+    {
+      "repo": "dex",
+      "workflow": "sealhouse-merge",
+      "id": 48845285580,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "13f2fd5eb60948a0d1839898f83d3dcacc7d42b7",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:29Z",
+      "updated_at": "2026-12-11T18:17:38Z",
+      "url": "https://github.com/securesign-pqc/dex/actions/runs/48845285580",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48845298985,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:35Z",
+      "updated_at": "2026-12-11T18:16:27Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48845298985",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "fulcio",
+      "workflow": "sealhouse-merge",
+      "id": 48845300525,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "480932694e9c9f1289b63ea19669d7fcacccd184",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:35Z",
+      "updated_at": "2026-12-11T18:16:37Z",
+      "url": "https://github.com/securesign-pqc/fulcio/actions/runs/48845300525",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "go-tuf",
+      "workflow": "sealhouse-merge",
+      "id": 48845324765,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "e2ac2b67b802fcb25407e0b494907aba5f64ff10",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:43Z",
+      "updated_at": "2026-12-11T18:16:16Z",
+      "url": "https://github.com/securesign-pqc/go-tuf/actions/runs/48845324765",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "rekor-tiles",
+      "workflow": "sealhouse-merge",
+      "id": 48845348007,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "26e3a06fefdbdf90171582d38e9ddea2b7187a19",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:49Z",
+      "updated_at": "2026-12-11T18:17:03Z",
+      "url": "https://github.com/securesign-pqc/rekor-tiles/actions/runs/48845348007",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "sigstore",
+      "workflow": "sealhouse-merge",
+      "id": 48845366068,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "3e639de174a621af7837329ff6f80a3df16f584f",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:15:55Z",
+      "updated_at": "2026-12-11T18:16:48Z",
+      "url": "https://github.com/securesign-pqc/sigstore/actions/runs/48845366068",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "sigstore-go",
+      "workflow": "sealhouse-merge",
+      "id": 48845385075,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "2ccfc2c268abef57ef54f1ad089cffc96a714886",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:16:02Z",
+      "updated_at": "2026-12-11T18:16:41Z",
+      "url": "https://github.com/securesign-pqc/sigstore-go/actions/runs/48845385075",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48845403961,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:16:08Z",
+      "updated_at": "2026-12-11T18:16:46Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48845403961",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "timestamp-authority",
+      "workflow": "sealhouse-merge",
+      "id": 48845453946,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "f66f84d7b8d0ac932f1503aeee5a6723ce188664",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:16:25Z",
+      "updated_at": "2026-12-11T18:17:35Z",
+      "url": "https://github.com/securesign-pqc/timestamp-authority/actions/runs/48845453946",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48845687231,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:17:43Z",
+      "updated_at": "2026-12-11T18:18:12Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48845687231",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "cosign",
+      "workflow": "sealhouse-merge",
+      "id": 48845732356,
+      "event": "push",
+      "branch": "rhtas/main",
+      "sha": "f85a9aae958ca89bfd728ad4146069de9a1b86c5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:17:58Z",
+      "updated_at": "2026-12-11T18:19:24Z",
+      "url": "https://github.com/securesign-pqc/cosign/actions/runs/48845732356",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Registry": "success",
+        "merge / merge / Image": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48846858097,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:24:08Z",
+      "updated_at": "2026-12-11T18:24:28Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48846858097",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 48846915187,
+      "event": "push",
+      "branch": "main",
+      "sha": "1745d551339feef590ca30166c6a66f2c37cb8db",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:24:27Z",
+      "updated_at": "2026-12-11T18:25:42Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48846915187",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / publish / Set up job": "success",
+        "merge / publish / CI scripts": "success",
+        "merge / publish / Checkout": "success",
+        "merge / publish / Go": "success",
+        "merge / publish / Toolchain": "success",
+        "merge / publish / Registry": "success",
+        "merge / publish / Publish": "success",
+        "merge / publish / Workspace removable": "success",
+        "merge / publish / Complete job": "success",
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / promote / Set up job": "success",
+        "merge / promote / CI scripts": "success",
+        "merge / promote / Checkout": "success",
+        "merge / promote / Go": "success",
+        "merge / promote / Toolchain": "success",
+        "merge / promote / Registry": "success",
+        "merge / promote / Workspace removable": "success",
+        "merge / promote / Complete job": "success",
+        "merge / promote-hand-off / Set up job": "success",
+        "merge / promote-hand-off / CI scripts": "success",
+        "merge / promote-hand-off / Hand off": "success",
+        "merge / promote-hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48847136240,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:25:39Z",
+      "updated_at": "2026-12-11T18:26:01Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48847136240",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 48850253809,
+      "event": "push",
+      "branch": "main",
+      "sha": "1b3d77d55f1b16e5d4cae90de3d9e6c2931f4b1b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:42:32Z",
+      "updated_at": "2026-12-11T18:54:56Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48850253809",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (${{ matrix.minor }})",
+        "merge / warm"
+      ],
+      "steps": {
+        "merge / warm / Set up job": "success",
+        "merge / warm / CI scripts": "success",
+        "merge / warm / Checkout": "success",
+        "merge / warm / Go": "success",
+        "merge / warm / Go cache": "success",
+        "merge / warm / Restore Go cache": "success",
+        "merge / warm / Toolchain": "success",
+        "merge / warm / Unit tests": "success",
+        "merge / warm / Vulnerabilities": "success",
+        "merge / warm / Lint": "success",
+        "merge / warm / Save Go cache": "success",
+        "merge / warm / Workspace removable": "success",
+        "merge / warm / Complete job": "success",
+        "merge / publish / Set up job": "success",
+        "merge / publish / CI scripts": "success",
+        "merge / publish / Checkout": "success",
+        "merge / publish / Go": "success",
+        "merge / publish / Toolchain": "success",
+        "merge / publish / Registry": "success",
+        "merge / publish / Publish": "success",
+        "merge / publish / Workspace removable": "success",
+        "merge / publish / Complete job": "success",
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / promote / Set up job": "success",
+        "merge / promote / CI scripts": "success",
+        "merge / promote / Checkout": "success",
+        "merge / promote / Go": "success",
+        "merge / promote / Toolchain": "success",
+        "merge / promote / Registry": "success",
+        "merge / promote / Workspace removable": "success",
+        "merge / promote / Complete job": "success",
+        "merge / promote-hand-off / Set up job": "success",
+        "merge / promote-hand-off / CI scripts": "success",
+        "merge / promote-hand-off / Hand off": "success",
+        "merge / promote-hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-resilience",
+      "id": 48850273193,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "1b3d77d55f1b16e5d4cae90de3d9e6c2931f4b1b",
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-11T17:59:09Z",
-      "updated_at": "2026-12-11T17:59:12Z",
-      "url": "https://github.com/securesign-pqc/ci/actions/runs/48842265197"
+      "created_at": "2026-12-11T18:42:38Z",
+      "updated_at": "2026-12-11T18:42:42Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48850273193"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48850486181,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:43:47Z",
+      "updated_at": "2026-12-11T18:44:05Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48850486181",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 48850738443,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:45:09Z",
+      "updated_at": "2026-12-11T18:45:33Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48850738443",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48850744088,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T18:45:11Z",
+      "updated_at": "2026-12-11T18:45:34Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48850744088",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -4003,7 +5087,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-11T18:01:43Z",
+    "at": "2026-12-11T19:02:45Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.104",
     "behind": [
       {
@@ -4123,6 +5207,13 @@
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
             "pr": null
+          },
+          {
+            "sha": "f85a9aae958ca89bfd728ad4146069de9a1b86c5",
+            "at": "2026-12-11T18:17:54Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
+            "pr": null
           }
         ]
       },
@@ -4169,6 +5260,13 @@
             "at": "2026-12-11T10:24:54Z",
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
+            "pr": null
+          },
+          {
+            "sha": "13f2fd5eb60948a0d1839898f83d3dcacc7d42b7",
+            "at": "2026-12-11T18:15:25Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
             "pr": null
           }
         ]
@@ -4279,6 +5377,13 @@
             "at": "2026-12-11T10:23:59Z",
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
+            "pr": null
+          },
+          {
+            "sha": "480932694e9c9f1289b63ea19669d7fcacccd184",
+            "at": "2026-12-11T18:15:31Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
             "pr": null
           }
         ]
@@ -4411,6 +5516,13 @@
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
             "pr": null
+          },
+          {
+            "sha": "e4c53e3e035a648ee7375118921546226a500f22",
+            "at": "2026-12-11T18:13:22Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
+            "pr": null
           }
         ]
       },
@@ -4450,6 +5562,13 @@
             "at": "2026-12-11T10:24:08Z",
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
+            "pr": null
+          },
+          {
+            "sha": "e2ac2b67b802fcb25407e0b494907aba5f64ff10",
+            "at": "2026-12-11T18:15:38Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
             "pr": null
           }
         ]
@@ -4532,6 +5651,13 @@
             "at": "2026-12-11T10:21:44Z",
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
+            "pr": null
+          },
+          {
+            "sha": "a0ee6f63af4a8ed04c466d03494e743537abe132",
+            "at": "2026-12-11T18:13:29Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
             "pr": null
           }
         ]
@@ -4630,6 +5756,13 @@
             "at": "2026-12-11T10:24:17Z",
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
+            "pr": null
+          },
+          {
+            "sha": "26e3a06fefdbdf90171582d38e9ddea2b7187a19",
+            "at": "2026-12-11T18:15:45Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
             "pr": null
           }
         ]
@@ -4839,6 +5972,13 @@
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
             "pr": null
+          },
+          {
+            "sha": "3e639de174a621af7837329ff6f80a3df16f584f",
+            "at": "2026-12-11T18:15:52Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
+            "pr": null
           }
         ]
       },
@@ -4928,6 +6068,13 @@
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
             "pr": null
+          },
+          {
+            "sha": "2ccfc2c268abef57ef54f1ad089cffc96a714886",
+            "at": "2026-12-11T18:15:58Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
+            "pr": null
           }
         ]
       },
@@ -5003,6 +6150,13 @@
             "label": "drop",
             "title": "Pin ci 60ae962e36bf",
             "pr": null
+          },
+          {
+            "sha": "f66f84d7b8d0ac932f1503aeee5a6723ce188664",
+            "at": "2026-12-11T18:16:21Z",
+            "label": "drop",
+            "title": "Pin ci 9a500d27d0ef",
+            "pr": null
           }
         ]
       }
@@ -5062,87 +6216,6 @@
         ]
       }
     ],
-    "open_prs": [
-      {
-        "repo": "cosign",
-        "pr": 72,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T17:59:19Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "dex",
-        "pr": 52,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T17:59:28Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "fulcio",
-        "pr": 65,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T17:59:36Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "go-oidc",
-        "pr": 33,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T17:59:45Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "go-tuf",
-        "pr": 52,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T17:59:53Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "protobuf-specs",
-        "pr": 53,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T18:00:01Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "rekor-tiles",
-        "pr": 57,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T18:00:10Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "sigstore",
-        "pr": 50,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T18:00:18Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "sigstore-go",
-        "pr": 56,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T18:00:27Z",
-        "kind": "ci-pin"
-      },
-      {
-        "repo": "timestamp-authority",
-        "pr": 54,
-        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
-        "author": "sealhouse-bot[bot]",
-        "opened_at": "2026-12-11T18:00:36Z",
-        "kind": "ci-pin"
-      }
-    ]
+    "open_prs": []
   }
 }
