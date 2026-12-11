@@ -8,10 +8,10 @@
     "to": "2026-12-12T00:00:00Z"
   },
   "run": {
-    "id": "48831293018",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48831293018",
-    "ci": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
-    "collected_at": "2026-12-11T17:01:36Z"
+    "id": "48842447461",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48842447461",
+    "ci": "9a500d27d0ef80460b06e77965645b42637fecf8",
+    "collected_at": "2026-12-11T18:01:43Z"
   },
   "syncs": [
     {
@@ -227,6 +227,30 @@
       "merged": true,
       "approved_by": [],
       "hands_off": true
+    },
+    {
+      "repo": "ci",
+      "pr": 83,
+      "title": "Change the title of the report to SecureSign PQC Delivery",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-11T17:23:26Z",
+      "closed_at": "2026-12-11T17:27:01Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 84,
+      "title": "Run the PR lane's static checks alongside the unit tests and restore …",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-11T17:55:57Z",
+      "closed_at": "2026-12-11T17:59:06Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
     },
     {
       "repo": "cosign",
@@ -545,6 +569,18 @@
       "hands_off": false
     },
     {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 117,
+      "title": "Move shared instance and key test helpers out of install_test.go",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-11T16:47:42Z",
+      "closed_at": "2026-12-11T17:11:56Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    },
+    {
       "repo": "sigstore",
       "pr": 48,
       "title": "UPSTREAM: <drop>: Pin ci c1c80de87ad1",
@@ -640,6 +676,27 @@
           "bump_at": "2026-12-11T10:55:07Z"
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.103",
+      "at": "2026-12-11T17:01:07Z",
+      "operator_commit": "58ce1ab09e0b38c407ebdeb63f155d61a18c536b",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "9a5fb0b709ca4923e0bbce27bd9b30e5fbad3a61",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-11T10:26:49Z",
+          "bump_at": "2026-12-11T11:09:48Z"
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.104",
+      "at": "2026-12-11T17:24:48Z",
+      "operator_commit": "bb86a6c2f08a7fc70f986d7bfb152110cc0417ef",
+      "components": []
     }
   ],
   "runs": [
@@ -3116,11 +3173,287 @@
       "event": "push",
       "branch": "main",
       "sha": "58ce1ab09e0b38c407ebdeb63f155d61a18c536b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T16:46:20Z",
+      "updated_at": "2026-12-11T17:00:53Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48828724861",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (1.33)",
+        "merge / upgrade (1.34)",
+        "merge / upgrade (1.35)",
+        "merge / upgrade (1.36)"
+      ],
+      "steps": {
+        "merge / publish / Set up job": "success",
+        "merge / publish / CI scripts": "success",
+        "merge / publish / Checkout": "success",
+        "merge / publish / Go": "success",
+        "merge / publish / Toolchain": "success",
+        "merge / publish / Registry": "success",
+        "merge / publish / Publish": "success",
+        "merge / publish / Workspace removable": "success",
+        "merge / publish / Complete job": "success",
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / upgrade (1.36) / Set up job": "success",
+        "merge / upgrade (1.36) / CI scripts": "success",
+        "merge / upgrade (1.36) / Checkout": "success",
+        "merge / upgrade (1.36) / Go": "success",
+        "merge / upgrade (1.36) / Toolchain": "success",
+        "merge / upgrade (1.36) / Registry": "success",
+        "merge / upgrade (1.36) / Upgrade test": "success",
+        "merge / upgrade (1.36) / Workspace removable": "success",
+        "merge / upgrade (1.36) / Complete job": "success",
+        "merge / upgrade (1.34) / Set up job": "success",
+        "merge / upgrade (1.34) / CI scripts": "success",
+        "merge / upgrade (1.34) / Checkout": "success",
+        "merge / upgrade (1.34) / Go": "success",
+        "merge / upgrade (1.34) / Toolchain": "success",
+        "merge / upgrade (1.34) / Registry": "success",
+        "merge / upgrade (1.34) / Upgrade test": "success",
+        "merge / upgrade (1.34) / Workspace removable": "success",
+        "merge / upgrade (1.34) / Complete job": "success",
+        "merge / upgrade (1.33) / Set up job": "success",
+        "merge / upgrade (1.33) / CI scripts": "success",
+        "merge / upgrade (1.33) / Checkout": "success",
+        "merge / upgrade (1.33) / Go": "success",
+        "merge / upgrade (1.33) / Toolchain": "success",
+        "merge / upgrade (1.33) / Registry": "success",
+        "merge / upgrade (1.33) / Upgrade test": "success",
+        "merge / upgrade (1.33) / Workspace removable": "success",
+        "merge / upgrade (1.33) / Complete job": "success",
+        "merge / upgrade (1.35) / Set up job": "success",
+        "merge / upgrade (1.35) / CI scripts": "success",
+        "merge / upgrade (1.35) / Checkout": "success",
+        "merge / upgrade (1.35) / Go": "success",
+        "merge / upgrade (1.35) / Toolchain": "success",
+        "merge / upgrade (1.35) / Registry": "success",
+        "merge / upgrade (1.35) / Upgrade test": "success",
+        "merge / upgrade (1.35) / Workspace removable": "success",
+        "merge / upgrade (1.35) / Complete job": "success",
+        "merge / promote / Set up job": "success",
+        "merge / promote / CI scripts": "success",
+        "merge / promote / Checkout": "success",
+        "merge / promote / Go": "success",
+        "merge / promote / Toolchain": "success",
+        "merge / promote / Registry": "success",
+        "merge / promote / Promote": "success",
+        "merge / promote / Workspace removable": "success",
+        "merge / promote / Complete job": "success",
+        "merge / promote-hand-off / Set up job": "success",
+        "merge / promote-hand-off / CI scripts": "success",
+        "merge / promote-hand-off / Hand off": "success",
+        "merge / promote-hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 48831426254,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:00:49Z",
+      "updated_at": "2026-12-11T17:01:11Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48831426254",
+      "jobs": [
+        "catalog"
+      ],
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48831432931,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:00:51Z",
+      "updated_at": "2026-12-11T17:03:01Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48831432931",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 48833541660,
+      "event": "push",
+      "branch": "main",
+      "sha": "bb86a6c2f08a7fc70f986d7bfb152110cc0417ef",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:11:59Z",
+      "updated_at": "2026-12-11T17:24:35Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48833541660",
+      "jobs": [
+        "merge / hand-off",
+        "merge / merge",
+        "merge / promote",
+        "merge / promote-hand-off",
+        "merge / publish",
+        "merge / upgrade (1.33)",
+        "merge / upgrade (1.34)",
+        "merge / upgrade (1.35)",
+        "merge / upgrade (1.36)"
+      ],
+      "steps": {
+        "merge / publish / Set up job": "success",
+        "merge / publish / CI scripts": "success",
+        "merge / publish / Checkout": "success",
+        "merge / publish / Go": "success",
+        "merge / publish / Toolchain": "success",
+        "merge / publish / Registry": "success",
+        "merge / publish / Publish": "success",
+        "merge / publish / Workspace removable": "success",
+        "merge / publish / Complete job": "success",
+        "merge / merge / Set up job": "success",
+        "merge / merge / CI scripts": "success",
+        "merge / merge / Checkout": "success",
+        "merge / merge / Go": "success",
+        "merge / merge / Toolchain": "success",
+        "merge / merge / Vulnerabilities": "success",
+        "merge / merge / Workspace removable": "success",
+        "merge / merge / Complete job": "success",
+        "merge / upgrade (1.33) / Set up job": "success",
+        "merge / upgrade (1.33) / CI scripts": "success",
+        "merge / upgrade (1.33) / Checkout": "success",
+        "merge / upgrade (1.33) / Go": "success",
+        "merge / upgrade (1.33) / Toolchain": "success",
+        "merge / upgrade (1.33) / Registry": "success",
+        "merge / upgrade (1.33) / Upgrade test": "success",
+        "merge / upgrade (1.33) / Workspace removable": "success",
+        "merge / upgrade (1.33) / Complete job": "success",
+        "merge / upgrade (1.36) / Set up job": "success",
+        "merge / upgrade (1.36) / CI scripts": "success",
+        "merge / upgrade (1.36) / Checkout": "success",
+        "merge / upgrade (1.36) / Go": "success",
+        "merge / upgrade (1.36) / Toolchain": "success",
+        "merge / upgrade (1.36) / Registry": "success",
+        "merge / upgrade (1.36) / Upgrade test": "success",
+        "merge / upgrade (1.36) / Workspace removable": "success",
+        "merge / upgrade (1.36) / Complete job": "success",
+        "merge / upgrade (1.35) / Set up job": "success",
+        "merge / upgrade (1.35) / CI scripts": "success",
+        "merge / upgrade (1.35) / Checkout": "success",
+        "merge / upgrade (1.35) / Go": "success",
+        "merge / upgrade (1.35) / Toolchain": "success",
+        "merge / upgrade (1.35) / Registry": "success",
+        "merge / upgrade (1.35) / Upgrade test": "success",
+        "merge / upgrade (1.35) / Workspace removable": "success",
+        "merge / upgrade (1.35) / Complete job": "success",
+        "merge / upgrade (1.34) / Set up job": "success",
+        "merge / upgrade (1.34) / CI scripts": "success",
+        "merge / upgrade (1.34) / Checkout": "success",
+        "merge / upgrade (1.34) / Go": "success",
+        "merge / upgrade (1.34) / Toolchain": "success",
+        "merge / upgrade (1.34) / Registry": "success",
+        "merge / upgrade (1.34) / Upgrade test": "success",
+        "merge / upgrade (1.34) / Workspace removable": "success",
+        "merge / upgrade (1.34) / Complete job": "success",
+        "merge / promote / Set up job": "success",
+        "merge / promote / CI scripts": "success",
+        "merge / promote / Checkout": "success",
+        "merge / promote / Go": "success",
+        "merge / promote / Toolchain": "success",
+        "merge / promote / Registry": "success",
+        "merge / promote / Promote": "success",
+        "merge / promote / Workspace removable": "success",
+        "merge / promote / Complete job": "success",
+        "merge / promote-hand-off / Set up job": "success",
+        "merge / promote-hand-off / CI scripts": "success",
+        "merge / promote-hand-off / Hand off": "success",
+        "merge / promote-hand-off / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-catalog",
+      "id": 48835903368,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:24:32Z",
+      "updated_at": "2026-12-11T17:24:52Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48835903368",
+      "jobs": [
+        "catalog"
+      ],
+      "steps": {
+        "catalog / Set up job": "success",
+        "catalog / Scripts": "success",
+        "catalog / Toolchain": "success",
+        "catalog / Record": "success",
+        "catalog / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 48835908519,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T17:24:34Z",
+      "updated_at": "2026-12-11T17:24:48Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48835908519",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-repin",
+      "id": 48842265197,
+      "event": "push",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-11T16:46:20Z",
-      "updated_at": "2026-12-11T17:00:06Z",
-      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48828724861"
+      "created_at": "2026-12-11T17:59:09Z",
+      "updated_at": "2026-12-11T17:59:12Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48842265197"
     }
   ],
   "nightly": [
@@ -3670,8 +4003,8 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-11T17:01:36Z",
-    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.101",
+    "at": "2026-12-11T18:01:43Z",
+    "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.104",
     "behind": [
       {
         "repo": "cosign",
@@ -3680,7 +4013,7 @@
       },
       {
         "repo": "dex",
-        "behind": 1,
+        "behind": 2,
         "oldest_at": "2026-12-11T13:03:36Z"
       },
       {
@@ -4731,12 +5064,84 @@
     ],
     "open_prs": [
       {
-        "repo": "secure-sign-pqc-operator",
-        "pr": 117,
-        "title": "Move shared instance and key test helpers out of install_test.go",
-        "author": "knrc",
-        "opened_at": "2026-12-11T16:47:42Z",
-        "kind": "other"
+        "repo": "cosign",
+        "pr": 72,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T17:59:19Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "dex",
+        "pr": 52,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T17:59:28Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "fulcio",
+        "pr": 65,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T17:59:36Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "go-oidc",
+        "pr": 33,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T17:59:45Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "go-tuf",
+        "pr": 52,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T17:59:53Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "protobuf-specs",
+        "pr": 53,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T18:00:01Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "rekor-tiles",
+        "pr": 57,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T18:00:10Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "sigstore",
+        "pr": 50,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T18:00:18Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "sigstore-go",
+        "pr": 56,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T18:00:27Z",
+        "kind": "ci-pin"
+      },
+      {
+        "repo": "timestamp-authority",
+        "pr": 54,
+        "title": "UPSTREAM: <drop>: Pin ci 9a500d27d0ef",
+        "author": "sealhouse-bot[bot]",
+        "opened_at": "2026-12-11T18:00:36Z",
+        "kind": "ci-pin"
       }
     ]
   }
