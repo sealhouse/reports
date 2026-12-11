@@ -3,9 +3,9 @@
   "date": "2026-12-11",
   "status": "failed",
   "run": {
-    "id": "48700823668",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48700823668",
+    "id": "48702519227",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48702519227",
     "ci": "c1c80de87ad1b18aec50a6fa8b8fee9cbeb4dcf1",
-    "collected_at": "2026-12-11T02:50:17Z"
+    "collected_at": "2026-12-11T03:02:29Z"
   }
 }
