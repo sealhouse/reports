@@ -8,10 +8,10 @@
     "to": "2026-12-12T00:00:00Z"
   },
   "run": {
-    "id": "48787683693",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48787683693",
+    "id": "48797669527",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48797669527",
     "ci": "60ae962e36bf7a39d6cf36f5d836590aaac68396",
-    "collected_at": "2026-12-11T13:02:28Z"
+    "collected_at": "2026-12-11T14:02:02Z"
   },
   "syncs": [
     {
@@ -167,6 +167,16 @@
       "digest": "sha256:ede8279dbb11ad6a29516a16e341ae9869d7977899f397832563c882abf04d80",
       "at": "2026-12-11T10:30:35Z",
       "run": "https://github.com/securesign-pqc/cosign/actions/runs/48763656022"
+    },
+    {
+      "repo": "timestamp-authority",
+      "commit": "a493874cab2eb88c2c7c31911eed763601f78218",
+      "branch": "rhtas/main",
+      "image": "tsa",
+      "pushed": true,
+      "digest": "sha256:a3b0e9184b547ba8b4895b9320f412b21cbd23504b181bd0e44b922a1d26b053",
+      "at": "2026-12-11T13:42:59Z",
+      "run": "https://github.com/securesign-pqc/timestamp-authority/actions/runs/48763456463"
     }
   ],
   "prs": [
@@ -2500,9 +2510,9 @@
       "branch": "rhtas/main",
       "sha": "a493874cab2eb88c2c7c31911eed763601f78218",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "created_at": "2026-12-11T10:25:16Z",
-      "updated_at": "2026-12-11T10:27:32Z",
+      "updated_at": "2026-12-11T13:42:59Z",
       "url": "https://github.com/securesign-pqc/timestamp-authority/actions/runs/48763456463",
       "jobs": [
         "merge / hand-off",
@@ -2520,9 +2530,13 @@
         "merge / merge / Toolchain": "success",
         "merge / merge / Vulnerabilities": "success",
         "merge / merge / Registry": "success",
-        "merge / merge / Image": "failure",
+        "merge / merge / Image": "success",
         "merge / merge / Workspace removable": "success",
-        "merge / merge / Complete job": "success"
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
       }
     },
     {
@@ -2980,7 +2994,7 @@
       "status": "completed",
       "conclusion": "failure",
       "created_at": "2026-12-11T11:09:52Z",
-      "updated_at": "2026-12-11T11:14:01Z",
+      "updated_at": "2026-12-11T13:45:43Z",
       "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48770484975",
       "jobs": [
         "merge / hand-off",
@@ -3055,6 +3069,19 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-resilience",
+      "id": 48795145298,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "48d22f640b1f879b0da54787d9ef4ffb5e6f6f7e",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-11T13:45:10Z",
+      "updated_at": "2026-12-11T13:45:15Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48795145298"
     }
   ],
   "nightly": [
@@ -3604,7 +3631,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-11T13:02:28Z",
+    "at": "2026-12-11T14:02:02Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.101",
     "behind": [
       {
@@ -3614,8 +3641,8 @@
       },
       {
         "repo": "dex",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-11T13:03:36Z"
       },
       {
         "repo": "fulcio",
