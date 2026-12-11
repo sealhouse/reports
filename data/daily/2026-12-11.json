@@ -8,10 +8,10 @@
     "to": "2026-12-12T00:00:00Z"
   },
   "run": {
-    "id": "48853443712",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48853443712",
+    "id": "48864143400",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48864143400",
     "ci": "9a500d27d0ef80460b06e77965645b42637fecf8",
-    "collected_at": "2026-12-11T19:02:45Z"
+    "collected_at": "2026-12-11T20:02:06Z"
   },
   "syncs": [
     {
@@ -4464,11 +4464,26 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "1b3d77d55f1b16e5d4cae90de3d9e6c2931f4b1b",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-11T18:42:38Z",
-      "updated_at": "2026-12-11T18:42:42Z",
-      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48850273193"
+      "updated_at": "2026-12-11T19:05:36Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48850273193",
+      "jobs": [
+        "resilience"
+      ],
+      "steps": {
+        "resilience / Set up job": "success",
+        "resilience / Initialize containers": "success",
+        "resilience / Checkout": "success",
+        "resilience / Tree before": "success",
+        "resilience / Toolchain": "success",
+        "resilience / Tools": "success",
+        "resilience / Resilience scenarios": "success",
+        "resilience / Generated and formatted files unchanged": "success",
+        "resilience / Stop containers": "success",
+        "resilience / Complete job": "success"
+      }
     },
     {
       "repo": "ci",
@@ -5087,7 +5102,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-11T19:02:45Z",
+    "at": "2026-12-11T20:02:06Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.104",
     "behind": [
       {
@@ -5102,8 +5117,8 @@
       },
       {
         "repo": "fulcio",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2026-12-11T19:18:02Z"
       },
       {
         "repo": "go-oidc",
