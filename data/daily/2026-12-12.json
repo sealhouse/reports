@@ -8,10 +8,10 @@
     "to": "2026-12-13T00:00:00Z"
   },
   "run": {
-    "id": "48960713325",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48960713325",
+    "id": "48966160386",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/48966160386",
     "ci": "9a500d27d0ef80460b06e77965645b42637fecf8",
-    "collected_at": "2026-12-12T10:00:50Z"
+    "collected_at": "2026-12-12T11:00:55Z"
   },
   "syncs": [
     {
@@ -519,11 +519,143 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "failure",
       "created_at": "2026-12-12T08:45:07Z",
-      "updated_at": "2026-12-12T08:45:31Z",
-      "url": "https://github.com/securesign-pqc/ci/actions/runs/48953926592"
+      "updated_at": "2026-12-12T10:13:10Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48953926592",
+      "jobs": [
+        "changes",
+        "kind (1.33)",
+        "kind (1.34)",
+        "kind (1.35)",
+        "microshift (4.20)",
+        "microshift (4.21)",
+        "microshift (4.22)",
+        "microshift (5.0)",
+        "rebuild (cosign)",
+        "rebuild (dex)",
+        "rebuild (fulcio)",
+        "rebuild (rekor-tiles)",
+        "rebuild (timestamp-authority)",
+        "record",
+        "report",
+        "soak",
+        "vulns"
+      ],
+      "steps": {
+        "vulns / Set up job": "success",
+        "vulns / Scripts": "success",
+        "vulns / Toolchain": "success",
+        "vulns / Scan": "success",
+        "vulns / Record": "success",
+        "vulns / Fix": "success",
+        "vulns / Complete job": "success",
+        "report / Set up job": "success",
+        "report / Scripts": "success",
+        "report / Fresh": "success",
+        "report / Complete job": "success",
+        "changes / Set up job": "success",
+        "changes / Scripts": "success",
+        "changes / Toolchain": "success",
+        "changes / Inputs": "success",
+        "changes / Plan": "success",
+        "changes / Complete job": "success",
+        "kind (1.35) / Set up job": "success",
+        "kind (1.35) / Scripts": "success",
+        "kind (1.35) / Toolchain": "success",
+        "kind (1.35) / Alpha head": "success",
+        "kind (1.35) / Cluster": "success",
+        "kind (1.35) / UIDs": "success",
+        "kind (1.35) / E2E": "success",
+        "kind (1.35) / Complete job": "success",
+        "microshift (5.0) / Set up job": "success",
+        "microshift (5.0) / Scripts": "success",
+        "microshift (5.0) / Toolchain": "success",
+        "microshift (5.0) / Alpha head": "success",
+        "microshift (5.0) / Cluster": "success",
+        "microshift (5.0) / E2E": "success",
+        "microshift (5.0) / Complete job": "success",
+        "rebuild (rekor-tiles) / Set up job": "success",
+        "rebuild (rekor-tiles) / Scripts": "success",
+        "rebuild (rekor-tiles) / Toolchain": "success",
+        "rebuild (rekor-tiles) / Registry": "success",
+        "rebuild (rekor-tiles) / Rebuild": "success",
+        "rebuild (rekor-tiles) / Complete job": "success",
+        "kind (1.33) / Set up job": "success",
+        "kind (1.33) / Scripts": "success",
+        "kind (1.33) / Toolchain": "success",
+        "kind (1.33) / Alpha head": "success",
+        "kind (1.33) / Cluster": "success",
+        "kind (1.33) / UIDs": "success",
+        "kind (1.33) / E2E": "success",
+        "kind (1.33) / Complete job": "success",
+        "kind (1.34) / Set up job": "success",
+        "kind (1.34) / Scripts": "success",
+        "kind (1.34) / Toolchain": "success",
+        "kind (1.34) / Alpha head": "success",
+        "kind (1.34) / Cluster": "success",
+        "kind (1.34) / UIDs": "success",
+        "kind (1.34) / E2E": "success",
+        "kind (1.34) / Complete job": "success",
+        "rebuild (cosign) / Set up job": "success",
+        "rebuild (cosign) / Scripts": "success",
+        "rebuild (cosign) / Toolchain": "success",
+        "rebuild (cosign) / Registry": "success",
+        "rebuild (cosign) / Rebuild": "success",
+        "rebuild (cosign) / Complete job": "success",
+        "microshift (4.21) / Set up job": "success",
+        "microshift (4.21) / Scripts": "success",
+        "microshift (4.21) / Toolchain": "success",
+        "microshift (4.21) / Alpha head": "success",
+        "microshift (4.21) / Cluster": "success",
+        "microshift (4.21) / E2E": "success",
+        "microshift (4.21) / Complete job": "success",
+        "rebuild (timestamp-authority) / Set up job": "success",
+        "rebuild (timestamp-authority) / Scripts": "success",
+        "rebuild (timestamp-authority) / Toolchain": "success",
+        "rebuild (timestamp-authority) / Registry": "success",
+        "rebuild (timestamp-authority) / Rebuild": "success",
+        "rebuild (timestamp-authority) / Complete job": "success",
+        "rebuild (dex) / Set up job": "success",
+        "rebuild (dex) / Scripts": "success",
+        "rebuild (dex) / Toolchain": "success",
+        "rebuild (dex) / Registry": "success",
+        "rebuild (dex) / Rebuild": "success",
+        "rebuild (dex) / Complete job": "success",
+        "rebuild (fulcio) / Set up job": "success",
+        "rebuild (fulcio) / Scripts": "success",
+        "rebuild (fulcio) / Toolchain": "success",
+        "rebuild (fulcio) / Registry": "success",
+        "rebuild (fulcio) / Rebuild": "failure",
+        "rebuild (fulcio) / Complete job": "success",
+        "microshift (4.22) / Set up job": "success",
+        "microshift (4.22) / Scripts": "success",
+        "microshift (4.22) / Toolchain": "success",
+        "microshift (4.22) / Alpha head": "success",
+        "microshift (4.22) / Cluster": "success",
+        "microshift (4.22) / E2E": "success",
+        "microshift (4.22) / Complete job": "success",
+        "soak / Set up job": "success",
+        "soak / Scripts": "success",
+        "soak / Toolchain": "success",
+        "soak / Alpha head": "success",
+        "soak / Trend": "success",
+        "soak / Soak": "success",
+        "soak / Record": "success",
+        "soak / Complete job": "success",
+        "microshift (4.20) / Set up job": "success",
+        "microshift (4.20) / Scripts": "success",
+        "microshift (4.20) / Toolchain": "success",
+        "microshift (4.20) / Alpha head": "success",
+        "microshift (4.20) / Cluster": "success",
+        "microshift (4.20) / E2E": "success",
+        "microshift (4.20) / Complete job": "success",
+        "record / Set up job": "success",
+        "record / Scripts": "success",
+        "record / Record": "success",
+        "record / Complete job": "success"
+      }
     },
     {
       "repo": "secure-sign-pqc-operator",
@@ -532,17 +664,58 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "1f50b37c100c49da2904f8d52811c528fc44588e",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-12T09:45:10Z",
-      "updated_at": "2026-12-12T09:45:14Z",
-      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48959391302"
+      "updated_at": "2026-12-12T10:06:38Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48959391302",
+      "jobs": [
+        "resilience"
+      ],
+      "steps": {
+        "resilience / Set up job": "success",
+        "resilience / Initialize containers": "success",
+        "resilience / Checkout": "success",
+        "resilience / Tree before": "success",
+        "resilience / Toolchain": "success",
+        "resilience / Tools": "success",
+        "resilience / Resilience scenarios": "success",
+        "resilience / Generated and formatted files unchanged": "success",
+        "resilience / Stop containers": "success",
+        "resilience / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-watch",
+      "id": 48962094498,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T10:15:07Z",
+      "updated_at": "2026-12-12T10:15:50Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/48962094498",
+      "jobs": [
+        "watch"
+      ],
+      "steps": {
+        "watch / Set up job": "success",
+        "watch / Scripts": "success",
+        "watch / Toolchain": "success",
+        "watch / Go findings": "success",
+        "watch / Pins": "success",
+        "watch / PRs": "success",
+        "watch / Record": "success",
+        "watch / Complete job": "success"
+      }
     }
   ],
   "nightly": [
     {
       "id": 48953926592,
-      "conclusion": null,
+      "conclusion": "failure",
       "created_at": "2026-12-12T08:45:07Z",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/48953926592",
       "jobs": [
@@ -599,12 +772,16 @@
           "conclusion": "success"
         },
         {
+          "name": "record",
+          "conclusion": "success"
+        },
+        {
           "name": "report",
           "conclusion": "success"
         },
         {
           "name": "soak",
-          "conclusion": null
+          "conclusion": "success"
         },
         {
           "name": "vulns",
@@ -613,7 +790,18 @@
       ]
     }
   ],
-  "soak": [],
+  "soak": [
+    {
+      "date": "2026-12-12T10:12:51Z",
+      "commit": "1f50b37c100c",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.109",
+      "goroutines": "170",
+      "heap_mib": "10.4",
+      "sys_mib": "30.1",
+      "kills": "16",
+      "result": "pass"
+    }
+  ],
   "vulns": [
     {
       "date": "2026-12-12T08:45:33Z",
@@ -751,9 +939,106 @@
       "due": "2026-12-15"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.5",
+      "pinned_built": "2026-12-09T05:31:06Z",
+      "latest": "1.27.5",
+      "latest_built": "2026-12-10T23:17:26Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-12-07T21:08:52Z",
+      "latest": "2.43",
+      "latest_built": "2026-12-10T23:03:58Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.9",
+      "pinned_built": "2026-12-10T23:54:31Z",
+      "latest": "1.30.9",
+      "latest_built": "2026-12-10T23:54:31Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-12T10:15:30Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.5",
+      "pinned_built": "",
+      "latest": "1.27.5",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    }
+  ],
   "snapshot": {
-    "at": "2026-12-12T10:00:50Z",
+    "at": "2026-12-12T11:00:55Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.109",
     "behind": [
       {
