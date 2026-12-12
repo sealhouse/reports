@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-12",
-  "last_collected_at": "2026-12-12T01:00:41Z",
-  "last_attempt_at": "2026-12-12T01:00:41Z",
+  "last_collected_at": "2026-12-12T07:00:47Z",
+  "last_attempt_at": "2026-12-12T07:00:47Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -384,16 +384,16 @@
       "date": "2026-12-12",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/48909800718",
-      "syncs": 0,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48944560817",
+      "syncs": 1,
       "syncs_closed": 0,
-      "upstream_commits": 0,
-      "images": 0,
-      "alphas": 0,
-      "prs": 0,
-      "hands_off": 0,
-      "runs": 2,
-      "runs_failed": 0
+      "upstream_commits": 2,
+      "images": 1,
+      "alphas": 1,
+      "prs": 2,
+      "hands_off": 2,
+      "runs": 13,
+      "runs_failed": 2
     }
   ],
   "alphas": [
@@ -1525,6 +1525,33 @@
       "at": "2026-12-11T22:40:07Z",
       "operator_commit": "5e54992a817119991bd16eb369ad15051bed9847",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.109",
+      "at": "2026-12-12T06:44:57Z",
+      "operator_commit": "1f50b37c100c49da2904f8d52811c528fc44588e",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "1852578a91992f109e4cbc4f996fc6e30b59a579",
+          "upstream": {
+            "count": 2,
+            "newest_at": "2026-12-11T07:57:09Z",
+            "oldest_at": "2026-12-11T07:56:08Z"
+          },
+          "synced_at": "2026-12-12T06:20:45Z",
+          "image_at": "2026-12-12T06:23:37Z",
+          "bump_at": "2026-12-12T06:32:25Z",
+          "hours": {
+            "newest_to_alpha": 22.8,
+            "oldest_to_alpha": 22.81,
+            "upstream_to_sync": 22.39,
+            "sync_to_image": 0.05,
+            "image_to_bump": 0.15,
+            "bump_to_alpha": 0.21
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -1808,6 +1835,16 @@
       "to": "2026-12-11T19:05:36Z",
       "hours": 5.34,
       "run": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/48795145298"
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "branch": "main",
+      "step": "sync / Finish green syncs",
+      "from": "2026-12-12T06:20:28Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48941009036"
     }
   ],
   "nightly": [
@@ -4279,13 +4316,13 @@
       "date": "2026-12-12",
       "repo": "dex",
       "behind": 2,
-      "age_hours": 11.95
+      "age_hours": 17.95
     },
     {
       "date": "2026-12-12",
       "repo": "fulcio",
       "behind": 1,
-      "age_hours": 5.71
+      "age_hours": 11.71
     },
     {
       "date": "2026-12-12",
@@ -4308,8 +4345,8 @@
     {
       "date": "2026-12-12",
       "repo": "rekor-tiles",
-      "behind": 2,
-      "age_hours": 17.08
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-12",
@@ -4330,7 +4367,24 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "dex",
+      "pr": 54,
+      "title": "Sync upstream master 68029d97",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-12T06:15:46Z",
+      "kind": "sync"
+    },
+    {
+      "repo": "fulcio",
+      "pr": 67,
+      "title": "Sync upstream main a804507",
+      "author": "sealhouse-sync[bot]",
+      "opened_at": "2026-12-12T06:16:12Z",
+      "kind": "sync"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -4856,42 +4910,42 @@
       "repo": "rekor-tiles",
       "commits": [
         {
-          "sha": "d81cb1cee57a8ffb54aee7dab1b25f8f070ff2de",
+          "sha": "86b99f03e058936cd4246a8c5e225177cfb312a0",
           "at": "2026-10-31T15:26:12Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for rekor-server (POSIX) and sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "e8855abb1587e13dd33e952d319038ed2a0d56af",
+          "sha": "e8bc4ab20a24b131f18eab71dc6cb769e7f289a2",
           "at": "2026-11-05T14:15:04Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "b6de66311df12f028777e90d43d7281f275dd4f7",
+          "sha": "6416dde95610ef1e8fe7c94b6daa49351d70918f",
           "at": "2026-11-06T00:09:31Z",
           "label": "carry",
           "title": "Hand the PR lane off to ci",
           "pr": null
         },
         {
-          "sha": "f8abda931fc1b6cb02a886e3cdcfeba40223f1b7",
+          "sha": "5c3f35e5617c7031175951f651a0378bd06dfdce",
           "at": "2026-11-23T20:38:39Z",
           "label": "drop",
           "title": "Fix GO-2026-6865",
           "pr": null
         },
         {
-          "sha": "13c309a046f964527f5f0c56d085d45e5d927999",
+          "sha": "fb5f32f3a2cfea79ea41b6a19e99d4c10e775a0a",
           "at": "2026-11-27T18:11:39Z",
           "label": "drop",
           "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         },
         {
-          "sha": "2d615a11e31e6aa157482f515a01031762974b6a",
+          "sha": "051f03942c7aa7099d24b192eae57a1151d566e4",
           "at": "2026-12-04T14:32:30Z",
           "label": "1036",
           "title": "Support ML-DSA signed OIDC tokens (#36)",
@@ -4907,49 +4961,14 @@
           }
         },
         {
-          "sha": "54ef974706e824a327dc8f9059cdd3d271b29546",
+          "sha": "2d1d3fe1d0922b9c16551da671d7d3e45d847203",
           "at": "2026-12-07T17:02:12Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#42)",
           "pr": null
         },
         {
-          "sha": "66da0659f96157f0a7e6917b90b5767814813d1d",
-          "at": "2026-12-09T17:05:28Z",
-          "label": "drop",
-          "title": "Pin ci 7ffee2f7c149",
-          "pr": null
-        },
-        {
-          "sha": "104bd6804d1762df62b0001e9d242b92d10e578e",
-          "at": "2026-12-10T16:47:56Z",
-          "label": "drop",
-          "title": "Pin ci 67c69b524b99",
-          "pr": null
-        },
-        {
-          "sha": "3f57fa204f236e8d9567c025961f6ecd06f769a1",
-          "at": "2026-12-10T18:46:17Z",
-          "label": "drop",
-          "title": "Pin ci 8c1b76c74a1d",
-          "pr": null
-        },
-        {
-          "sha": "a362c79f2b0fc8b0e313ce8fe09c6114326e6bbd",
-          "at": "2026-12-11T00:35:39Z",
-          "label": "drop",
-          "title": "Pin ci c1c80de87ad1",
-          "pr": null
-        },
-        {
-          "sha": "9a5fb0b709ca4923e0bbce27bd9b30e5fbad3a61",
-          "at": "2026-12-11T10:24:17Z",
-          "label": "drop",
-          "title": "Pin ci 60ae962e36bf",
-          "pr": null
-        },
-        {
-          "sha": "26e3a06fefdbdf90171582d38e9ddea2b7187a19",
+          "sha": "1852578a91992f109e4cbc4f996fc6e30b59a579",
           "at": "2026-12-11T18:15:45Z",
           "label": "drop",
           "title": "Pin ci 9a500d27d0ef",
@@ -5406,5 +5425,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.108"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.109"
 }
