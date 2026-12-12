@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-12",
-  "last_collected_at": "2026-12-12T18:01:20Z",
-  "last_attempt_at": "2026-12-12T18:01:20Z",
+  "last_collected_at": "2026-12-12T19:01:00Z",
+  "last_attempt_at": "2026-12-12T19:01:00Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -384,16 +384,16 @@
       "date": "2026-12-12",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49007182699",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49013395655",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 3,
       "images": 2,
-      "alphas": 1,
+      "alphas": 2,
       "prs": 4,
       "hands_off": 4,
-      "runs": 25,
-      "runs_failed": 5
+      "runs": 29,
+      "runs_failed": 6
     }
   ],
   "alphas": [
@@ -1549,6 +1549,33 @@
             "sync_to_image": 0.05,
             "image_to_bump": 0.15,
             "bump_to_alpha": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.110",
+      "at": "2026-12-12T18:05:43Z",
+      "operator_commit": "486d4af4dc18e17fb013fcf466a4bb766c94f78e",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "cc8145e3e3e463c84c9a2b467b493a58615fbc77",
+          "upstream": {
+            "count": 1,
+            "newest_at": "2026-12-11T19:18:02Z",
+            "oldest_at": "2026-12-11T19:18:02Z"
+          },
+          "synced_at": "2026-12-12T15:49:58Z",
+          "image_at": "2026-12-12T17:44:42Z",
+          "bump_at": "2026-12-12T17:53:26Z",
+          "hours": {
+            "newest_to_alpha": 22.79,
+            "oldest_to_alpha": 22.79,
+            "upstream_to_sync": 20.53,
+            "sync_to_image": 1.91,
+            "image_to_bump": 0.15,
+            "bump_to_alpha": 0.2
           }
         }
       ]
@@ -4367,7 +4394,7 @@
       "date": "2026-12-12",
       "repo": "dex",
       "behind": 2,
-      "age_hours": 28.96
+      "age_hours": 29.96
     },
     {
       "date": "2026-12-12",
@@ -5419,5 +5446,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.109"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.110"
 }
