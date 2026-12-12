@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-12",
-  "last_collected_at": "2026-12-12T13:01:13Z",
-  "last_attempt_at": "2026-12-12T13:01:13Z",
+  "last_collected_at": "2026-12-12T16:01:14Z",
+  "last_attempt_at": "2026-12-12T16:01:14Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -384,16 +384,16 @@
       "date": "2026-12-12",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/48977180528",
-      "syncs": 1,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/48994798517",
+      "syncs": 2,
       "syncs_closed": 0,
-      "upstream_commits": 2,
+      "upstream_commits": 3,
       "images": 1,
       "alphas": 1,
-      "prs": 2,
-      "hands_off": 2,
-      "runs": 19,
-      "runs_failed": 4
+      "prs": 3,
+      "hands_off": 3,
+      "runs": 22,
+      "runs_failed": 6
     }
   ],
   "alphas": [
@@ -1855,6 +1855,16 @@
       "to": null,
       "hours": null,
       "run": "https://github.com/securesign-pqc/ci/actions/runs/48953926592"
+    },
+    {
+      "repo": "fulcio",
+      "workflow": "sealhouse-merge",
+      "branch": "rhtas/main",
+      "step": "merge / merge / Image",
+      "from": "2026-12-12T15:50:00Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/securesign-pqc/fulcio/actions/runs/48993792991"
     }
   ],
   "nightly": [
@@ -4367,13 +4377,13 @@
       "date": "2026-12-12",
       "repo": "dex",
       "behind": 2,
-      "age_hours": 23.96
+      "age_hours": 26.96
     },
     {
       "date": "2026-12-12",
       "repo": "fulcio",
-      "behind": 1,
-      "age_hours": 17.72
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-12",
@@ -4425,14 +4435,6 @@
       "title": "Sync upstream master 68029d97",
       "author": "sealhouse-sync[bot]",
       "opened_at": "2026-12-12T06:15:46Z",
-      "kind": "sync"
-    },
-    {
-      "repo": "fulcio",
-      "pr": 67,
-      "title": "Sync upstream main a804507",
-      "author": "sealhouse-sync[bot]",
-      "opened_at": "2026-12-12T06:16:12Z",
       "kind": "sync"
     }
   ],
@@ -4570,112 +4572,63 @@
       "repo": "fulcio",
       "commits": [
         {
-          "sha": "6d93dfaf0ade1be463068a7e8656b7478803db39",
+          "sha": "6084eddee9894d53974c943f0d2d7bddff9129db",
           "at": "2026-10-31T15:24:51Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for fulcio-server",
           "pr": null
         },
         {
-          "sha": "a99ab0a804fe1deef193f81176f52e96ebf59789",
+          "sha": "fc13e97512e1a7daec128215327772d86fb40a3e",
           "at": "2026-10-31T15:24:51Z",
           "label": "carry",
           "title": "sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "afe6327317156dfa43282c42dad9565d75726608",
+          "sha": "19d193b8bfa1a163883dba13d549875ce358c3ad",
           "at": "2026-11-05T14:14:47Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "7988be47dbb41ef2edd9296852c9dc1e1bdd1803",
+          "sha": "65399efd098b6f1389c0a49c2912eb309799affb",
           "at": "2026-11-06T00:09:19Z",
           "label": "carry",
           "title": "Hand the PR lane off to ci",
           "pr": null
         },
         {
-          "sha": "fed28ec4419f27d6ef5a55756a0b397f8e873849",
+          "sha": "4d6358a0e03946075200007a218bf62c3c73935c",
           "at": "2026-11-24T22:41:05Z",
           "label": "carry",
           "title": "Smoke-test the image with an ML-DSA CA (#31)",
           "pr": null
         },
         {
-          "sha": "2211179636e37a43624dab1359d547a5b981bcc4",
+          "sha": "c61e4c54a6689186dbae770d1a21ac3fb7bff4c5",
           "at": "2026-12-04T22:57:13Z",
           "label": "drop",
           "title": "Take github.com/coreos/go-oidc/v3 v3.22.0",
           "pr": null
         },
         {
-          "sha": "63ee905de7c2f031012ff90b119cea9e3a002ee1",
+          "sha": "94f44588ac587e21633023c466e5499df17c12ab",
           "at": "2026-12-07T17:02:03Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#50)",
           "pr": null
         },
         {
-          "sha": "ef164c7df263aa245d46fa201b2458b7b9b4cb43",
-          "at": "2026-12-09T10:32:56Z",
-          "label": "drop",
-          "title": "Pin ci 3380ca0fec6a",
-          "pr": null
-        },
-        {
-          "sha": "a9ab0735ab511ea7325cfa56f75d302632896bca",
+          "sha": "6ae6e4764159300c460890331bfe6a989e11328d",
           "at": "2026-12-09T14:01:14Z",
           "label": "carry",
           "title": "Read an in-cluster issuer's keys from the cluster's API server and send the token to no other issuer (#56)",
           "pr": null
         },
         {
-          "sha": "53193b826a59a3a39ab2d0d2959b58cee3825cef",
-          "at": "2026-12-09T14:54:20Z",
-          "label": "drop",
-          "title": "Pin ci 7635de199e1c",
-          "pr": null
-        },
-        {
-          "sha": "2b5cae68c9b379a2848355cf6e35b9872b6fcdc7",
-          "at": "2026-12-09T17:04:44Z",
-          "label": "drop",
-          "title": "Pin ci 7ffee2f7c149",
-          "pr": null
-        },
-        {
-          "sha": "05ce615b1cbeacaef8e6faf6f926cad92803596e",
-          "at": "2026-12-10T16:47:42Z",
-          "label": "drop",
-          "title": "Pin ci 67c69b524b99",
-          "pr": null
-        },
-        {
-          "sha": "e07ac43e87f22d8e3a2502f8c7a63dd0f0c994c6",
-          "at": "2026-12-10T18:46:07Z",
-          "label": "drop",
-          "title": "Pin ci 8c1b76c74a1d",
-          "pr": null
-        },
-        {
-          "sha": "04896e081a607b5b5ac33d6949b7864402c7800a",
-          "at": "2026-12-11T00:42:05Z",
-          "label": "drop",
-          "title": "Pin ci c1c80de87ad1",
-          "pr": null
-        },
-        {
-          "sha": "cf90a29b7b19377e1cf333c9f028209a60163811",
-          "at": "2026-12-11T10:23:59Z",
-          "label": "drop",
-          "title": "Pin ci 60ae962e36bf",
-          "pr": null
-        },
-        {
-          "sha": "480932694e9c9f1289b63ea19669d7fcacccd184",
+          "sha": "cc8145e3e3e463c84c9a2b467b493a58615fbc77",
           "at": "2026-12-11T18:15:31Z",
           "label": "drop",
           "title": "Pin ci 9a500d27d0ef",
