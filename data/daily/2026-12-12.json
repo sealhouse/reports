@@ -8,10 +8,10 @@
     "to": "2026-12-13T00:00:00Z"
   },
   "run": {
-    "id": "48994798517",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/48994798517",
+    "id": "49007182699",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/49007182699",
     "ci": "9a500d27d0ef80460b06e77965645b42637fecf8",
-    "collected_at": "2026-12-12T16:01:14Z"
+    "collected_at": "2026-12-12T18:01:20Z"
   },
   "syncs": [
     {
@@ -53,6 +53,16 @@
       "digest": "sha256:2b241a79bd3e663ddb0121af35aeee560a1a40fcfb2c61e4b2dcb00a4c03cd79",
       "at": "2026-12-12T06:23:37Z",
       "run": "https://github.com/securesign-pqc/rekor-tiles/actions/runs/48941038264"
+    },
+    {
+      "repo": "fulcio",
+      "commit": "cc8145e3e3e463c84c9a2b467b493a58615fbc77",
+      "branch": "rhtas/main",
+      "image": "fulcio",
+      "pushed": true,
+      "digest": "sha256:25c564141e41c626e0e8fdc75330c189d4affc921e3f8ed53e31ba237f5fa26a",
+      "at": "2026-12-12T17:44:42Z",
+      "run": "https://github.com/securesign-pqc/fulcio/actions/runs/48993792991"
     }
   ],
   "prs": [
@@ -88,6 +98,18 @@
       "author": "sealhouse-bot[bot]",
       "opened_at": "2026-12-12T06:24:34Z",
       "closed_at": "2026-12-12T06:32:26Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": true
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 124,
+      "title": "Bump the 2.0 fulcio image to fulcio rhtas/main cc8145e3e3e4",
+      "kind": "bump",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-12T17:45:30Z",
+      "closed_at": "2026-12-12T17:53:27Z",
       "merged": true,
       "approved_by": [],
       "hands_off": true
@@ -814,9 +836,9 @@
       "branch": "rhtas/main",
       "sha": "cc8145e3e3e463c84c9a2b467b493a58615fbc77",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "created_at": "2026-12-12T15:50:00Z",
-      "updated_at": "2026-12-12T15:51:12Z",
+      "updated_at": "2026-12-12T17:44:42Z",
       "url": "https://github.com/securesign-pqc/fulcio/actions/runs/48993792991",
       "jobs": [
         "merge / hand-off",
@@ -835,9 +857,13 @@
         "merge / merge / Toolchain": "success",
         "merge / merge / Vulnerabilities": "success",
         "merge / merge / Registry": "success",
-        "merge / merge / Image": "failure",
+        "merge / merge / Image": "success",
         "merge / merge / Workspace removable": "success",
-        "merge / merge / Complete job": "success"
+        "merge / merge / Complete job": "success",
+        "merge / hand-off / Set up job": "success",
+        "merge / hand-off / CI scripts": "success",
+        "merge / hand-off / Hand off": "success",
+        "merge / hand-off / Complete job": "success"
       }
     },
     {
@@ -862,6 +888,65 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump",
+      "id": 49005623049,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:44:39Z",
+      "updated_at": "2026-12-12T17:45:36Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49005623049",
+      "jobs": [
+        "bump"
+      ],
+      "steps": {
+        "bump / Set up job": "success",
+        "bump / Scripts": "success",
+        "bump / Toolchain": "success",
+        "bump / Bump": "success",
+        "bump / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 49006500791,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "9a500d27d0ef80460b06e77965645b42637fecf8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:53:13Z",
+      "updated_at": "2026-12-12T17:53:31Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49006500791",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "id": 49006528228,
+      "event": "push",
+      "branch": "main",
+      "sha": "486d4af4dc18e17fb013fcf466a4bb766c94f78e",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:53:30Z",
+      "updated_at": "2026-12-12T17:57:20Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/49006528228"
     }
   ],
   "nightly": [
@@ -1190,7 +1275,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-12T16:01:14Z",
+    "at": "2026-12-12T18:01:20Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.109",
     "behind": [
       {

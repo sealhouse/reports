@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-12",
-  "last_collected_at": "2026-12-12T16:01:14Z",
-  "last_attempt_at": "2026-12-12T16:01:14Z",
+  "last_collected_at": "2026-12-12T18:01:20Z",
+  "last_attempt_at": "2026-12-12T18:01:20Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -384,16 +384,16 @@
       "date": "2026-12-12",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/48994798517",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49007182699",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 3,
-      "images": 1,
+      "images": 2,
       "alphas": 1,
-      "prs": 3,
-      "hands_off": 3,
-      "runs": 22,
-      "runs_failed": 6
+      "prs": 4,
+      "hands_off": 4,
+      "runs": 25,
+      "runs_failed": 5
     }
   ],
   "alphas": [
@@ -1855,16 +1855,6 @@
       "to": null,
       "hours": null,
       "run": "https://github.com/securesign-pqc/ci/actions/runs/48953926592"
-    },
-    {
-      "repo": "fulcio",
-      "workflow": "sealhouse-merge",
-      "branch": "rhtas/main",
-      "step": "merge / merge / Image",
-      "from": "2026-12-12T15:50:00Z",
-      "to": null,
-      "hours": null,
-      "run": "https://github.com/securesign-pqc/fulcio/actions/runs/48993792991"
     }
   ],
   "nightly": [
@@ -4377,7 +4367,7 @@
       "date": "2026-12-12",
       "repo": "dex",
       "behind": 2,
-      "age_hours": 26.96
+      "age_hours": 28.96
     },
     {
       "date": "2026-12-12",
